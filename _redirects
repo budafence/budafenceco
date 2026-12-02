@@ -1,6 +1,8 @@
 # =============================================
 # Buda Fence Co — Netlify Redirects
 # =============================================
+# Netlify reads this file top to bottom and uses the FIRST rule that matches,
+# so specific rules must stay above the catch-all at the bottom.
 
 # Homepage duplicate fix (Google Search Console "alternate page" issue)
 /index.html                                  /                                       301!
@@ -23,7 +25,39 @@
 /contact.html                                /contact                                301!
 /about.html                                  /about                                  301!
 
-# Catch-all .html removal
+# ---------------------------------------------
+# BLOG — merge the duplicate wood-vs-metal article into one URL
+# (must stay ABOVE the blog .html lines below)
+# ---------------------------------------------
+/blog/wood-vs-metal-fence-comparison.html    /blog/wood-vs-metal-fence-austin        301!
+/blog/wood-vs-metal-fence-comparison         /blog/wood-vs-metal-fence-austin        301!
+
+# BLOG — old names and typos Google has found
+/blog/cedar-or-pine-fence-austin.html        /blog/cedar-vs-pine-fence-austin        301!
+/blog/cedri-vs-pine-fence-austin.html        /blog/cedar-vs-pine-fence-austin        301!
+
+# BLOG — broken links that were written without https://
+/blog/budafenceco.com/blog/*                 /blog/:splat                            301!
+/blog/budafenceco-blog/*                     /blog/:splat                            301!
+
+# BLOG — remove .html extensions (one line per post; the catch-all below does not reach these)
+/blog/fence-installation-cost-austin.html    /blog/fence-installation-cost-austin    301!
+/blog/wood-vs-metal-fence-austin.html        /blog/wood-vs-metal-fence-austin        301!
+/blog/austin-fence-permit-guide.html         /blog/austin-fence-permit-guide         301!
+/blog/privacy-fence-styles-austin.html       /blog/privacy-fence-styles-austin       301!
+/blog/hoa-fence-approval-tips.html           /blog/hoa-fence-approval-tips           301!
+/blog/fence-maintenance-central-texas.html   /blog/fence-maintenance-central-texas   301!
+/blog/metal-fence-styles-guide.html          /blog/metal-fence-styles-guide          301!
+/blog/cedar-vs-pine-fence-austin.html        /blog/cedar-vs-pine-fence-austin        301!
+/blog/storm-damage-fence-repair-texas.html   /blog/storm-damage-fence-repair-texas   301!
+/blog/best-fence-for-dogs-texas.html         /blog/best-fence-for-dogs-texas         301!
+/blog/fence-repair-vs-replace.html           /blog/fence-repair-vs-replace           301!
+/blog/how-to-stain-wood-fence.html           /blog/how-to-stain-wood-fence           301!
+/blog/chain-link-fence-guide-texas.html      /blog/chain-link-fence-guide-texas      301!
+
+# Catch-all .html removal (kept as a safety net; Netlify only treats * as a
+# wildcard at the END of a path, so this line may never match — every page
+# that matters has its own line above)
 /*.html                                      /:splat                                 301!
 
 # Old Squarespace URLs
