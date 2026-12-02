@@ -397,6 +397,19 @@
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does a cedar fence cost in Austin, TX?","acceptedAnswer":{"@type":"Answer","text":"Fence costs vary based on material, linear footage, terrain, and gate needs. We offer free estimates — call, text, or email today to schedule yours. We walk your property, measure the line, and hand you a written quote the same day as the estimate. Call (512) 710-7116 or visit budafenceco.com/contact."}},{"@type":"Question","name":"How long does fence installation take?","acceptedAnswer":{"@type":"Answer","text":"Most residential fence projects are completed in one day. We show up, install the fence, clean up all debris including hauling away your old fence, and do a final walkthrough with you before we leave."}},{"@type":"Question","name":"Do you offer free estimates?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no-obligation estimates on all fence installation and repair projects. Call, text, or email today to schedule your free estimate. We'll walk your property and hand you a written quote the same day as the visit. (512) 710-7116."}},{"@type":"Question","name":"Are you licensed and insured?","acceptedAnswer":{"@type":"Answer","text":"Texas does not require a state license for fence contractors. Buda Fence Company carries $1,000,000 in liability insurance and backs every fence installation with a 5-year workmanship warranty."}},{"@type":"Question","name":"What areas do you serve?","acceptedAnswer":{"@type":"Answer","text":"We serve all communities within approximately 25 miles of Buda, TX including Austin, Kyle, Dripping Springs, San Marcos, Wimberley, Driftwood, Westlake Hills, and surrounding Central Texas communities."}}]}
     </script>
+  <!-- site-fix:start -->
+  <style>
+    /* Hidden "skip to content" link: fully off-screen until a keyboard user tabs to it */
+    .skip-link { top: -100px !important; }
+    .skip-link:focus { top: 0 !important; }
+    @media (max-width: 767px) {
+      /* Phones: the scroll header has no menu button, so keep the main bar (logo, Free Quote, menu) instead */
+      .sticky-header { display: none !important; }
+      /* Phones: the open menu scrolls inside itself so every link can be reached */
+      #mobile-menu.active { overflow-y: auto !important; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    }
+  </style>
+  <!-- site-fix:end -->
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -884,7 +897,7 @@
         <div class="container">
             <div class="grid md:grid-cols-4 gap-8" style="margin-bottom:2rem;">
                 <div>
-                    <img src="/images/buda-fence-logo-white.webp" alt="Buda Fence Company" class="h-12 w-auto" style="margin-bottom:1rem;" width="97" height="48" loading="lazy" decoding="async">
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" style="margin-bottom:1rem;" width="97" height="48" loading="lazy" decoding="async">
                     <p style="color:#9ca3af;font-size:0.875rem;">Professional fence installation and repair in Austin, Buda, and Central Texas. Family-owned and operated since 2016.</p>
                 </div>
                 <div>
@@ -1062,5 +1075,31 @@
             });
         });
     </script>
+  <!-- site-fix:start -->
+  <script>
+    /* Mobile menu: size the open menu to the screen and leave room for the bottom call bar */
+    (function () {
+      var btn = document.getElementById('mobile-menu-button') || document.querySelector('[aria-controls="mobile-menu"]');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      function fit() {
+        var open = menu.classList.contains('active') || (!menu.classList.contains('hidden') && window.getComputedStyle(menu).display !== 'none');
+        if (!open || window.innerWidth >= 768) {
+          menu.style.maxHeight = ''; menu.style.paddingBottom = ''; menu.style.overflowY = ''; return;
+        }
+        var top = Math.max(0, menu.getBoundingClientRect().top);
+        var bar = document.querySelector('.mobile-cta-bar');
+        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
+        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
+        menu.style.overflowY = 'auto';
+        menu.style.paddingBottom = (barH + 16) + 'px';
+      }
+      btn.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      menu.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      window.addEventListener('resize', fit);
+      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
+    })();
+  </script>
+  <!-- site-fix:end -->
 </body>
 </html>

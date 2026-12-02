@@ -94,6 +94,19 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","serviceType":"Wood Fence Installation","provider":{"@type":"LocalBusiness","@id":"https://budafenceco.com/#organization"},"areaServed":[{"@type":"City","name":"Austin"},{"@type":"City","name":"Buda"},{"@type":"City","name":"Kyle"},{"@type":"City","name":"Dripping Springs"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Wood Fence Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Cedar Fence Installation","description":"Premium Western Red Cedar fence installation with natural rot resistance"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pine Fence Installation","description":"Budget-friendly pressure-treated pine fence installation"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Fence Staining","description":"Professional wood fence staining and sealing services"}}]}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does a cedar fence last in Texas?","acceptedAnswer":{"@type":"Answer","text":"A well-built cedar fence can last 20-25 years in the Central Texas climate. Using steel posts can significantly extend the life by preventing rot at the base."}},{"@type":"Question","name":"How long does wood fence installation take?","acceptedAnswer":{"@type":"Answer","text":"Most residential wood fence projects under 100 linear feet are completed in one day. Larger projects may take 2-3 days."}},{"@type":"Question","name":"Do I need to stain my wood fence?","acceptedAnswer":{"@type":"Answer","text":"While not required, staining protects from UV rays and moisture, significantly extending lifespan. We recommend staining within the first year."}},{"@type":"Question","name":"What is the difference between cedar and treated pine?","acceptedAnswer":{"@type":"Answer","text":"Cedar is naturally rot-resistant with a premium appearance. Treated pine is more budget-friendly with chemical preservatives. Both are excellent for Texas climate."}},{"@type":"Question","name":"Do you remove and haul away old fences?","acceptedAnswer":{"@type":"Answer","text":"Yes! We demo and haul away your old existing fence at no extra charge."}},{"@type":"Question","name":"Do you handle permits?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. Any permits required by your municipality are handled by Buda Fence Company."}},{"@type":"Question","name":"What is your installation guarantee?","acceptedAnswer":{"@type":"Answer","text":"Every wood fence installation is backed by our 5-year installation guarantee covering workmanship and structural integrity."}}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://budafenceco.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://budafenceco.com/services"},{"@type":"ListItem","position":3,"name":"Wood Fence Installation","item":"https://budafenceco.com/services/wood-fence-installation"}]}</script>
+  <!-- site-fix:start -->
+  <style>
+    /* Hidden "skip to content" link: fully off-screen until a keyboard user tabs to it */
+    .skip-link { top: -100px !important; }
+    .skip-link:focus { top: 0 !important; }
+    @media (max-width: 767px) {
+      /* Phones: the scroll header has no menu button, so keep the main bar (logo, Free Quote, menu) instead */
+      .sticky-header { display: none !important; }
+      /* Phones: the open menu scrolls inside itself so every link can be reached */
+      #mobile-menu.active { overflow-y: auto !important; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    }
+  </style>
+  <!-- site-fix:end -->
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -403,5 +416,31 @@
         document.addEventListener('keydown', function(e) { if (e.key==='Escape') closeAllDropdowns(); });
     });
     </script>
+  <!-- site-fix:start -->
+  <script>
+    /* Mobile menu: size the open menu to the screen and leave room for the bottom call bar */
+    (function () {
+      var btn = document.getElementById('mobile-menu-button') || document.querySelector('[aria-controls="mobile-menu"]');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      function fit() {
+        var open = menu.classList.contains('active') || (!menu.classList.contains('hidden') && window.getComputedStyle(menu).display !== 'none');
+        if (!open || window.innerWidth >= 768) {
+          menu.style.maxHeight = ''; menu.style.paddingBottom = ''; menu.style.overflowY = ''; return;
+        }
+        var top = Math.max(0, menu.getBoundingClientRect().top);
+        var bar = document.querySelector('.mobile-cta-bar');
+        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
+        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
+        menu.style.overflowY = 'auto';
+        menu.style.paddingBottom = (barH + 16) + 'px';
+      }
+      btn.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      menu.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      window.addEventListener('resize', fit);
+      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
+    })();
+  </script>
+  <!-- site-fix:end -->
 </body>
 </html>

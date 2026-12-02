@@ -81,6 +81,19 @@
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://budafenceco.com/"},{"@type":"ListItem","position":2,"name":"Service Areas","item":"https://budafenceco.com/service-areas"},{"@type":"ListItem","position":3,"name":"Kyle, TX","item":"https://budafenceco.com/service-areas/kyle"}]}
     </script>
+  <!-- site-fix:start -->
+  <style>
+    /* Hidden "skip to content" link: fully off-screen until a keyboard user tabs to it */
+    .skip-link { top: -100px !important; }
+    .skip-link:focus { top: 0 !important; }
+    @media (max-width: 767px) {
+      /* Phones: the scroll header has no menu button, so keep the main bar (logo, Free Quote, menu) instead */
+      .sticky-header { display: none !important; }
+      /* Phones: the open menu scrolls inside itself so every link can be reached */
+      #mobile-menu.active { overflow-y: auto !important; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    }
+  </style>
+  <!-- site-fix:end -->
 </head>
 <body class="bg-gray-50">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -451,5 +464,31 @@
         document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeAll(); });
     })();
     </script>
+  <!-- site-fix:start -->
+  <script>
+    /* Mobile menu: size the open menu to the screen and leave room for the bottom call bar */
+    (function () {
+      var btn = document.getElementById('mobile-menu-button') || document.querySelector('[aria-controls="mobile-menu"]');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      function fit() {
+        var open = menu.classList.contains('active') || (!menu.classList.contains('hidden') && window.getComputedStyle(menu).display !== 'none');
+        if (!open || window.innerWidth >= 768) {
+          menu.style.maxHeight = ''; menu.style.paddingBottom = ''; menu.style.overflowY = ''; return;
+        }
+        var top = Math.max(0, menu.getBoundingClientRect().top);
+        var bar = document.querySelector('.mobile-cta-bar');
+        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
+        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
+        menu.style.overflowY = 'auto';
+        menu.style.paddingBottom = (barH + 16) + 'px';
+      }
+      btn.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      menu.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      window.addEventListener('resize', fit);
+      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
+    })();
+  </script>
+  <!-- site-fix:end -->
 </body>
 </html>

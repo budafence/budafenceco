@@ -69,6 +69,19 @@
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How quickly can you repair my fence?","acceptedAnswer":{"@type":"Answer","text":"Most small to medium fence repairs can be completed within 48 hours of your call. We offer same-day and emergency repair services with proper notice."}},{"@type":"Question","name":"What types of fence damage do you repair?","acceptedAnswer":{"@type":"Answer","text":"We repair all types of fence damage including storm damage, broken or rotted posts, leaning fence sections, damaged pickets and panels, sagging gates, and rot or insect damage."}},{"@type":"Question","name":"Can you repair a fence that another company installed?","acceptedAnswer":{"@type":"Answer","text":"Yes, absolutely. We can repair any type of wood, metal, or chain link fence, regardless of who originally installed it."}},{"@type":"Question","name":"Is it better to repair or replace my fence?","acceptedAnswer":{"@type":"Answer","text":"If less than 25% of your fence is damaged, a repair is usually the most cost-effective solution. If the damage is more widespread, replacement might be better. We'll give you an honest recommendation."}},{"@type":"Question","name":"Do you offer emergency fence repair?","acceptedAnswer":{"@type":"Answer","text":"Yes, we offer same-day and emergency fence repair services. Call us at (512) 710-7116 for urgent repairs."}},{"@type":"Question","name":"How much does fence repair cost?","acceptedAnswer":{"@type":"Answer","text":"Fence repair costs vary depending on the extent of damage. We provide free, no-obligation quotes for all repair work."}}]}
     </script>
+  <!-- site-fix:start -->
+  <style>
+    /* Hidden "skip to content" link: fully off-screen until a keyboard user tabs to it */
+    .skip-link { top: -100px !important; }
+    .skip-link:focus { top: 0 !important; }
+    @media (max-width: 767px) {
+      /* Phones: the scroll header has no menu button, so keep the main bar (logo, Free Quote, menu) instead */
+      .sticky-header { display: none !important; }
+      /* Phones: the open menu scrolls inside itself so every link can be reached */
+      #mobile-menu.active { overflow-y: auto !important; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    }
+  </style>
+  <!-- site-fix:end -->
 </head>
 <body class="bg-gray-50">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -383,5 +396,31 @@
         document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeAllDD(); });
     })();
     </script>
+  <!-- site-fix:start -->
+  <script>
+    /* Mobile menu: size the open menu to the screen and leave room for the bottom call bar */
+    (function () {
+      var btn = document.getElementById('mobile-menu-button') || document.querySelector('[aria-controls="mobile-menu"]');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      function fit() {
+        var open = menu.classList.contains('active') || (!menu.classList.contains('hidden') && window.getComputedStyle(menu).display !== 'none');
+        if (!open || window.innerWidth >= 768) {
+          menu.style.maxHeight = ''; menu.style.paddingBottom = ''; menu.style.overflowY = ''; return;
+        }
+        var top = Math.max(0, menu.getBoundingClientRect().top);
+        var bar = document.querySelector('.mobile-cta-bar');
+        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
+        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
+        menu.style.overflowY = 'auto';
+        menu.style.paddingBottom = (barH + 16) + 'px';
+      }
+      btn.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      menu.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      window.addEventListener('resize', fit);
+      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
+    })();
+  </script>
+  <!-- site-fix:end -->
 </body>
 </html>

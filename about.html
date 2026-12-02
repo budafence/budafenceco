@@ -226,6 +226,19 @@
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What types of fences does Buda Fence Company install?","acceptedAnswer":{"@type":"Answer","text":"We install wood privacy fences, cedar fences (vertical board-on-board and horizontal), ornamental iron fences, metal fences, chain link fences, ranch fences, split rail cedar fences, agricultural fencing, and commercial perimeter fencing across Buda, Austin, Kyle, Dripping Springs, San Marcos, and surrounding Central Texas."}},{"@type":"Question","name":"How much does fence installation cost in Austin, TX?","acceptedAnswer":{"@type":"Answer","text":"Fence costs vary based on material, linear footage, terrain, and gate needs. We offer free, same-day estimates. Call (512) 710-7116 or visit our website for a detailed pricing guide."}},{"@type":"Question","name":"Do you offer free estimates?","acceptedAnswer":{"@type":"Answer","text":"Yes. We offer free, no-obligation estimates on all fence installation and repair projects. Visit budafenceco.com or call (512) 710-7116."}},{"@type":"Question","name":"Are you licensed and insured?","acceptedAnswer":{"@type":"Answer","text":"Texas does not require a state license for fence contractors. Buda Fence Company carries $1,000,000 in liability insurance and backs every fence installation with a 5-year workmanship warranty."}},{"@type":"Question","name":"How long does a typical fence install take?","acceptedAnswer":{"@type":"Answer","text":"Many standard residential fence projects can be completed in one day. We'll give you a clear timeline before we start."}},{"@type":"Question","name":"Which areas do you serve?","acceptedAnswer":{"@type":"Answer","text":"We serve all communities within approximately 25 miles of Buda, TX including Austin, Kyle, Dripping Springs, San Marcos, Driftwood, Wimberley, New Braunfels, Westlake Hills, and surrounding Central Texas."}}]}
     </script>
+  <!-- site-fix:start -->
+  <style>
+    /* Hidden "skip to content" link: fully off-screen until a keyboard user tabs to it */
+    .skip-link { top: -100px !important; }
+    .skip-link:focus { top: 0 !important; }
+    @media (max-width: 767px) {
+      /* Phones: the scroll header has no menu button, so keep the main bar (logo, Free Quote, menu) instead */
+      .sticky-header { display: none !important; }
+      /* Phones: the open menu scrolls inside itself so every link can be reached */
+      #mobile-menu.active { overflow-y: auto !important; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    }
+  </style>
+  <!-- site-fix:end -->
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -651,5 +664,31 @@
         document.addEventListener('keydown', function(e) { if (e.key==='Escape') closeAllDropdowns(); });
     });
     </script>
+  <!-- site-fix:start -->
+  <script>
+    /* Mobile menu: size the open menu to the screen and leave room for the bottom call bar */
+    (function () {
+      var btn = document.getElementById('mobile-menu-button') || document.querySelector('[aria-controls="mobile-menu"]');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      function fit() {
+        var open = menu.classList.contains('active') || (!menu.classList.contains('hidden') && window.getComputedStyle(menu).display !== 'none');
+        if (!open || window.innerWidth >= 768) {
+          menu.style.maxHeight = ''; menu.style.paddingBottom = ''; menu.style.overflowY = ''; return;
+        }
+        var top = Math.max(0, menu.getBoundingClientRect().top);
+        var bar = document.querySelector('.mobile-cta-bar');
+        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
+        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
+        menu.style.overflowY = 'auto';
+        menu.style.paddingBottom = (barH + 16) + 'px';
+      }
+      btn.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      menu.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      window.addEventListener('resize', fit);
+      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
+    })();
+  </script>
+  <!-- site-fix:end -->
 </body>
 </html>
