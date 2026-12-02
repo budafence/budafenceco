@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -547,7 +548,7 @@
     "@type": "LocalBusiness",
     "name": "Buda Fence Company",
     "image": "https://budafenceco.com/images/buda-fence-logo.webp",
-    "@id": "https://budafenceco.com",
+    "@id": "https://budafenceco.com/#organization",
     "url": "https://budafenceco.com",
     "telephone": "(512) 710-7116",
     "email": "info@budafenceco.com",
@@ -578,7 +579,7 @@
         "closes": "14:00"
       }
     ],
-    "foundingDate": "2015",
+    "foundingDate": "2016",
     "areaServed": [
       {"@type": "City", "name": "Buda"},
       {"@type": "City", "name": "Austin"},
@@ -720,8 +721,8 @@
   <section class="trust-badges">
     <div class="trust-badges-grid">
       <div class="trust-badge-item">
-        <div class="trust-badge-icon" aria-hidden="true">⭐</div>
-        <div class="trust-badge-text">148 Five-Star<br>Google Reviews</div>
+        <div class="trust-badge-icon" aria-hidden="true">🤝</div>
+        <div class="trust-badge-text">Buda Chamber<br>Member</div>
       </div>
       <div class="trust-badge-item">
         <div class="trust-badge-icon" aria-hidden="true">✅</div>
@@ -749,6 +750,8 @@
           <p class="form-subtitle">Fill out the form below and we'll contact you within 24 hours to schedule your free on-site estimate.</p>
           
           <form action="https://formspree.io/f/xdkdgqlg" method="POST" id="estimate-form">
+            <input type="hidden" name="_subject" value="New estimate request — budafenceco.com">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
             
             <!-- Name Fields -->
             <div class="form-grid">
@@ -805,6 +808,23 @@
               </select>
             </div>
 
+            <!-- How They Found Us -->
+            <div class="form-group">
+              <label for="lead-source" class="form-label">How did you find us? <span style="font-weight:400;color:#9ca3af;">(optional)</span></label>
+              <select id="lead-source" name="lead_source" class="form-select">
+                <option value="">Select one</option>
+                <option value="Google search">Google search</option>
+                <option value="Google Maps / Google reviews">Google Maps / Google reviews</option>
+                <option value="AI assistant (ChatGPT, Gemini, etc.)">AI assistant (ChatGPT, Gemini, etc.)</option>
+                <option value="Facebook">Facebook</option>
+                <option value="Nextdoor">Nextdoor</option>
+                <option value="Friend, neighbor or referral">Friend, neighbor or referral</option>
+                <option value="Saw a yard sign or our truck">Saw a yard sign or our truck</option>
+                <option value="Past customer">Past customer</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
             <!-- Additional Details -->
             <div class="form-group">
               <label for="details" class="form-label">Anything else we should know? <span style="font-weight:400;color:#9ca3af;">(optional)</span></label>
@@ -813,7 +833,7 @@
 
             <!-- Submit Button -->
             <div>
-              <button type="submit" class="form-submit">
+              <button type="submit" class="form-submit" id="form-submit-btn">
                 <svg style="width:1.25rem;height:1.25rem;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 Get My Free Estimate
               </button>
@@ -918,11 +938,11 @@
           <div class="why-choose-list">
             <div class="why-choose-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span style="color:#374151;"><strong>10+ Years Experience</strong> in Central Texas</span>
+              <span style="color:#374151;"><strong>Serving Central Texas</strong> since 2016</span>
             </div>
             <div class="why-choose-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span style="color:#374151;"><strong>148 Five-Star Google Reviews</strong> from satisfied customers</span>
+              <span style="color:#374151;"><strong>5,000+ Fences Installed</strong> across Central Texas</span>
             </div>
             <div class="why-choose-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
@@ -959,7 +979,7 @@
       <div class="footer-grid">
         <div class="footer-col">
           <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" style="height:3rem;width:auto;margin-bottom:1rem;" width="97" height="48" loading="lazy">
-          <p>Professional fence installation and repair in Austin, Buda, and Central Texas. Family-owned and operated since 2015.</p>
+          <p>Professional fence installation and repair in Austin, Buda, and Central Texas. Family-owned and operated since 2016.</p>
         </div>
         <div class="footer-col">
           <h3>Contact Us</h3>
@@ -1154,17 +1174,39 @@
       var formContainer = document.getElementById('form-container');
       var formSuccess = document.getElementById('form-success');
       
-      if (form && formContainer && formSuccess) {
+      if (form && formContainer && formSuccess && window.fetch && window.FormData) {
+        var submitBtn = document.getElementById('form-submit-btn');
+        var sending = false;
         form.addEventListener('submit', function(e) {
-          // Let Formspree handle the actual submission
-          // After a brief delay, show success message
-          setTimeout(function() {
-            formContainer.style.display = 'none';
-            formSuccess.style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }, 1000);
+          e.preventDefault();
+          if (sending) return;
+          sending = true;
+          if (submitBtn) { submitBtn.disabled = true; submitBtn.style.opacity = '0.7'; submitBtn.lastChild.textContent = ' Sending...'; }
+          fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+            .then(function(res) {
+              if (!res.ok) throw new Error('Form service returned ' + res.status);
+              // Confirmed received: show the thank-you message and record the lead
+              formContainer.style.display = 'none';
+              formSuccess.style.display = 'block';
+              formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              if (typeof gtag === 'function') {
+                var src = document.getElementById('lead-source');
+                gtag('event', 'generate_lead', { form_name: 'estimate_request', lead_source: src && src.value ? src.value : 'not given' });
+              }
+            })
+            .catch(function() {
+              // Anything unexpected: send the form the normal way so the request is never lost
+              form.submit();
+            });
         });
       }
+
+      // ===== PHONE CALL TRACKING =====
+      document.querySelectorAll('a[href^="tel:"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag === 'function') gtag('event', 'phone_call_click', { page: 'contact' });
+        });
+      });
     });
   </script>
 </body>
