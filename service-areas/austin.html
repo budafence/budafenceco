@@ -3,200 +3,348 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- FIX #9: Title shortened to ~58 chars for full Google display -->
-    <title>Fence Installation Austin TX | Buda Fence Company</title>
-    <!-- FIX #10: Meta description tightened to ~155 chars with strongest selling points -->
-    <meta name="description" content="Austin's trusted fence company. Wood, metal & chain link installation with HOA approval assistance. 500+ fences installed. Free same-day estimates — (512) 710-7116">
-    <meta name="keywords" content="fence installation austin, fence company austin, austin fence company, fence repair austin, austin fence repair, fence contractors austin tx, wood fence austin, metal fence austin, HOA fence approval austin, Circle C fence, Westlake fence, Steiner Ranch fence">
+    <!-- Preconnect to GA (connection ready when script loads) -->
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <!-- Google Analytics — deferred until after first paint for mobile performance -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      // Delay GA loading until browser is idle (after LCP)
+      function loadGA() {
+        var s = document.createElement('script');
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-HNRJYMYZ44';
+        s.async = true;
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-HNRJYMYZ44');
+      }
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadGA, { timeout: 3000 });
+      } else {
+        setTimeout(loadGA, 2000);
+      }
+    </script>
+    <!-- Primary Meta Tags -->
+    <title>Austin, TX Fence Company &amp; Installation | Buda Fence Co.</title>
+    <meta name="description" content="Austin fence company serving South, Central &amp; East Austin, Westlake and Bee Cave. Cedar, metal &amp; chain link fences and repair. Free estimates: (512) 710-7116.">
     <meta name="author" content="Buda Fence Company">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://budafenceco.com/service-areas/austin">
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://budafenceco.com/service-areas/austin">
-    <meta property="og:title" content="Fence Installation Austin TX | Buda Fence Company">
-    <meta property="og:description" content="Austin's trusted fence company. Wood, metal & chain link installation. HOA approval assistance. 500+ fences installed. Free same-day estimates!">
+    <meta property="og:title" content="Austin Fence Company &amp; Installation | Buda Fence Company">
+    <meta property="og:description" content="Cedar, metal and chain link fence installation and repair across Austin. Written quotes, permits pulled, 5-year workmanship warranty.">
     <meta property="og:image" content="https://budafenceco.com/images/austin-og-image.webp">
-    <!-- FIX #21: JPG fallback for social platforms that struggle with WebP -->
-    <meta property="og:image:alt" content="Professional fence installation in Austin, TX by Buda Fence Company">
+    <meta property="og:image:alt" content="Buda Fence Company — fence installation in Austin, TX">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Buda Fence Company">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Austin Fence Company &amp; Installation | Buda Fence Company">
+    <meta name="twitter:description" content="Cedar, metal and chain link fence installation and repair across Austin. Free written estimates.">
+    <meta name="twitter:image" content="https://budafenceco.com/images/austin-og-image.webp">
+    <!-- Local SEO -->
     <meta name="geo.region" content="US-TX">
     <meta name="geo.placename" content="Austin, Texas">
-    <meta name="geo.position" content="30.2672;-97.7431">
-    <meta name="ICBM" content="30.2672, -97.7431">
+    <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <!-- FIX #16: Preconnect hints for external origins -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://www.googletagmanager.com">
-    <link rel="preload" href="/images/austin-skyline.webp" as="image" type="image/webp" fetchpriority="high">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- TODO: Replace Tailwind CDN with purged production build (see audit item #1) -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- LocalBusiness Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://budafenceco.com/service-areas/austin#localbusiness",
-      "name": "Buda Fence Company - Austin Fence Installation",
-      "alternateName": "Buda Fence Co Austin",
-      "description": "Professional fence installation and repair services in Austin, TX. Specializing in wood cedar fences, metal fences, and chain link fencing for residential and commercial properties. HOA approval assistance available.",
-      "image": "https://budafenceco.com/images/buda-fence-logo.webp",
-      "logo": "https://budafenceco.com/images/buda-fence-logo.webp",
-      "url": "https://budafenceco.com/service-areas/austin",
-      "telephone": "+1-512-710-7116",
-      "email": "info@budafenceco.com",
-      "foundingDate": "2015",
-      "founder": {"@type": "Person", "name": "William Espich"},
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "308 Wincliff Dr",
-        "addressLocality": "Buda",
-        "addressRegion": "TX",
-        "postalCode": "78610",
-        "addressCountry": "US"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "30.0849",
-        "longitude": "-97.8400"
-      },
-      "areaServed": [
-        {"@type": "City", "name": "Austin", "sameAs": "https://en.wikipedia.org/wiki/Austin,_Texas"},
-        {"@type": "Place", "name": "Circle C Ranch, Austin"},
-        {"@type": "Place", "name": "Westlake Hills, Austin"},
-        {"@type": "Place", "name": "Steiner Ranch, Austin"}
-      ],
-      "openingHoursSpecification": [
-        {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "06:00", "closes": "18:00"},
-        {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}
-      ],
-      "priceRange": "$$",
-      "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "122", "bestRating": "5", "worstRating": "1"}
-    }
-    </script>
-
-    <!-- Service Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "serviceType": "Fence Installation",
-      "name": "Austin Fence Installation Services",
-      "description": "Professional fence installation services in Austin, TX.",
-      "provider": {"@type": "LocalBusiness", "name": "Buda Fence Company", "telephone": "+1-512-710-7116"},
-      "areaServed": {"@type": "City", "name": "Austin", "containedInPlace": {"@type": "State", "name": "Texas"}}
-    }
-    </script>
-
-    <!-- Breadcrumb Schema — FIXED: removed trailing slash from service-areas URL -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://budafenceco.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://budafenceco.com/service-areas"},
-        {"@type": "ListItem", "position": 3, "name": "Austin", "item": "https://budafenceco.com/service-areas/austin"}
-      ]
-    }
-    </script>
-
-    <!-- FIX #11: FAQ Schema for rich snippets -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much does fence installation cost in Austin, TX?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Fence installation costs in Austin vary by material and project scope. Visit our Austin fence pricing guide for detailed local pricing on cedar, metal, chain link, and gates."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need a permit to build a fence in Austin?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most residential fences in Austin do not require a permit if they are under 8 feet tall. However, fences in floodplains, near easements, or in certain zoning districts may need approval. We handle permit research and applications for every project."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does fence installation take in Austin?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most residential fence installations in Austin are completed in 1-3 days depending on the size and material. We provide a timeline during your free on-site estimate."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Buda Fence Company help with HOA fence approval in Austin?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. We review your HOA guidelines, provide detailed fence plans and specs, recommend compliant materials and styles, and can submit documentation on your behalf. Many Austin neighborhoods like Circle C, Steiner Ranch, and Westlake have strict HOA requirements that we navigate regularly."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What type of wood fence is best for Austin's climate?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Western Red Cedar is the best wood choice for Austin's hot, humid climate. It naturally resists rot, insects, and warping. We pair cedar pickets with steel posts for maximum durability and longevity."
-          }
-        }
-      ]
-    }
-    </script>
-
-    <!-- FIX #12: Review Schema with real review examples -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Buda Fence Company",
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-          "author": {"@type": "Person", "name": "Sarah M."},
-          "reviewBody": "William and his team built our 6ft cedar privacy fence in Circle C. They handled our HOA approval paperwork and the fence was approved on the first submission. Incredible craftsmanship and communication throughout the project."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-          "author": {"@type": "Person", "name": "Jason R."},
-          "reviewBody": "We needed a wrought iron pool fence for our Steiner Ranch home. Buda Fence Company was professional from estimate to final walkthrough. The fence looks amazing and passed city inspection with no issues."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
-          "author": {"@type": "Person", "name": "Maria L."},
-          "reviewBody": "After a bad storm damaged our fence in Oak Hill, Buda Fence came out same day for an estimate and had the repair done within the week. Fair pricing, great work. Highly recommend."
-        }
-      ]
-    }
-    </script>
-
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <!-- Preload hero image -->
+    <link rel="preload" href="/images/hero-section-640.webp" as="image" type="image/webp" fetchpriority="high">
     <style>
-        .bg-buda-primary { background-color: #1e293b; }
-        .text-buda-primary { color: #1e293b; }
-        .bg-buda-secondary { background-color: #dc2626; }
-        .text-buda-secondary { color: #dc2626; }
-        .border-buda-secondary { border-color: #dc2626; }
-        .mobile-menu { display: none; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
-        .mobile-menu.active { display: block; max-height: 500px; }
-        .hero-bg { background-image: linear-gradient(rgba(30, 58, 95, 0.85), rgba(30, 58, 95, 0.85)), url('/images/austin-skyline.webp'); background-size: cover; background-position: center; background-repeat: no-repeat; }
-        html { scroll-behavior: smooth; }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; color: #1e293b; background-color: #f9fafb; overflow-x: hidden; }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; }
+        button { font-family: inherit; cursor: pointer; border: none; background: none; }
+        /* Brand colors */
+        /* Layout */
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+        /* Typography helpers */
+        .font-bold { font-weight: 700; }
+        ul { list-style: none; }
+        /* Accessibility */
         a:focus, button:focus { outline: 2px solid #dc2626; outline-offset: 2px; }
-        .skip-link { position: absolute; top: -40px; left: 0; background: #dc2626; color: white; padding: 8px; z-index: 100; }
+        .skip-link { position: absolute; top: -40px; left: 0; background: #dc2626; color: #fff; padding: 8px; z-index: 100; border-radius: 0 0 4px 0; }
         .skip-link:focus { top: 0; }
         .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+        /* Buttons */
+        .btn { display: inline-block; padding: 1rem 2rem; border-radius: .5rem; font-weight: 600; text-align: center; transition: all .2s ease; cursor: pointer; }
+        .btn-primary { background-color: #dc2626; color: #fff; }
+        .btn-primary:hover { background-color: #b91c1c; }
+        /* ===== STICKY HEADER ===== */
+        .sticky-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: #ffffff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 0.75rem 0;
+            transform: translateY(-100%);
+            transition: transform 0.3s ease;
+        }
+        .sticky-header.visible { transform: translateY(0); }
+        .sticky-header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .sticky-header-phone {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #dc2626;
+            text-decoration: none;
+        }
+        .sticky-header-phone:hover { color: #b91c1c; }
+        @media (max-width: 767px) {
+            .sticky-header-phone { font-size: 1rem; }
+        }
+        /* Mobile header elements */
+        .mobile-only {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        @media(min-width:768px){
+            .mobile-only { display: none !important; }
+        }
+        /* ===== NAVIGATION ===== */
+        nav { background-color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1); position: sticky; top: 0; z-index: 50; }
+        nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; padding-bottom: 1rem; }
+        .desktop-nav { display: none; }
+        @media(min-width:768px){ .desktop-nav { display: flex; align-items: center; gap: 2rem; } }
+        .mobile-menu { display: none; background-color: #fff; border-top: 1px solid #e5e7eb; }
+        .mobile-menu.active { display: block; }
+        .dropdown { position: relative; }
+        .dropdown button { background: none !important; border: none !important; padding: 0 !important; margin: 0 !important; font: inherit !important; color: inherit !important; cursor: pointer; line-height: inherit !important; }
+        .dropdown-menu { position: absolute; top: 100%; left: 0; background-color: #fff; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); border-radius: .5rem; padding: .5rem 0; min-width: max-content; z-index: 50; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all .2s ease; }
+        .dropdown:hover .dropdown-menu, .dropdown-menu.active { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-menu a { display: block; padding: .5rem 1rem; white-space: nowrap; color: #374151; transition: background-color .2s ease; }
+        .dropdown-menu a:hover, .dropdown-menu a:focus { background-color: #f3f4f6; color: #dc2626; }
+        /* ===== HERO (HYBRID: SEO + CONVERSION) ===== */
+        .hero-bg {
+            background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-640.webp');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #fff;
+            padding: 4rem 1.5rem;
+        }
+        @media(min-width:640px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-960.webp'); } }
+        @media(min-width:768px){ .hero-bg { padding: 5rem 1.5rem; } }
+        @media(min-width:1024px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-1280.webp'); } }
+        @media(min-width:1280px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-1440.webp'); } }
+        .hero-inner { max-width: 1280px; margin: 0 auto; display: grid; gap: 3rem; align-items: center; }
+        @media(min-width:1024px){ .hero-inner { grid-template-columns: 1fr 1fr; } }
+        
+        .hero-badge { display: inline-flex; align-items: center; gap: .5rem; background: rgba(234,179,8,.15); border: 1px solid rgba(234,179,8,.4); color: #fde68a; font-size: .8125rem; font-weight: 600; padding: .375rem 1rem; border-radius: 9999px; margin-bottom: 1.25rem; }
+        .hero-h1 { font-size: 2.25rem; font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
+        @media(min-width:768px){ .hero-h1 { font-size: 3rem; } }
+        .hero-sub { font-size: 1.125rem; color: #e2e8f0; margin-bottom: 1.5rem; line-height: 1.6; }
+        
+        /* HUGE PHONE NUMBER - CONVERSION OPTIMIZED */
+        .hero-phone {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #dc2626;
+            background: #ffffff;
+            padding: 0.875rem 1.75rem;
+            border-radius: .5rem;
+            display: inline-block;
+            margin-bottom: 1.25rem;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all .2s ease;
+        }
+        .hero-phone:hover {
+            background: #fef2f2;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+            transform: translateY(-2px);
+        }
+        @media(min-width:768px){ .hero-phone { font-size: 2rem; } }
+        
+        /* SINGLE CTA - CONVERSION OPTIMIZED */
+        .hero-cta {
+            background: #dc2626;
+            color: #fff;
+            padding: 1rem 2.5rem;
+            border-radius: .5rem;
+            font-weight: 700;
+            font-size: 1.0625rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: background .2s;
+            border: 2px solid rgba(255,255,255,.3);
+            margin-bottom: 1.5rem;
+        }
+        .hero-cta:hover { background: #b91c1c; }
+        @media (max-width: 767px) {
+            .hero-cta {
+                display: block;
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+        .hero-trust { display: flex; flex-wrap: wrap; gap: .75rem; }
+        .hero-trust-item { display: flex; align-items: center; gap: .375rem; font-size: .8125rem; color: #cbd5e1; }
+        .hero-trust-item svg { width: 1rem; height: 1rem; color: #4ade80; flex-shrink: 0; }
+        /* SEO CONTENT PANEL - RESTORED */
+        .hero-panel { background: rgba(255,255,255,.08); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.15); border-radius: .75rem; padding: 2rem; }
+        @supports not (backdrop-filter:blur(8px)){ .hero-panel { background: rgba(255,255,255,.15); } }
+        /* Disable expensive blur on mobile for GPU performance */
+        @media(max-width:767px){ .hero-panel { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(30,41,59,.92); } }
+        .hero-panel h2 { font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 1.25rem; }
+        .hero-panel-item { display: flex; align-items: flex-start; gap: .875rem; margin-bottom: 1.125rem; }
+        .hero-panel-item:last-child { margin-bottom: 0; }
+        .hero-panel-icon { width: 2.25rem; height: 2.25rem; background: rgba(220,38,38,.2); border-radius: .375rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .hero-panel-icon svg { width: 1.25rem; height: 1.25rem; color: #fca5a5; }
+        .hero-panel-title { font-weight: 700; color: #fff; font-size: .9375rem; }
+        .hero-panel-desc { font-size: .8125rem; color: #94a3b8; margin-top: .1rem; }
+        /* ===== TRUST BADGES ===== */
+        .trust-badges {
+            background: #fff;
+            padding: 2rem 1.5rem;
+            border-bottom: 3px solid #dc2626;
+        }
+        .trust-badges-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            text-align: center;
+        }
+        @media(min-width:640px){ .trust-badges-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(min-width:1024px){ .trust-badges-grid { grid-template-columns: repeat(5, 1fr); } }
+        .trust-badge-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: .5rem;
+        }
+        .trust-badge-icon { font-size: 2rem; }
+        .trust-badge-text {
+            font-weight: 700;
+            color: #1e293b;
+            font-size: .9375rem;
+            line-height: 1.3;
+        }
+        /* ===== STATS BAR ===== */
+        /* Below-fold rendering optimization — skip layout/paint until scrolled into view */
+        .stats-bar, .quote-strip, .services-section, .materials-section, .areas-section, .reviews-section, .resources-section, .faq-section, .cta-section {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 500px;
+        }
+        .stats-bar { background: #dc2626; color: #fff; padding: 1.25rem 0; }
+        .stats-inner { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; text-align: center; }
+        @media(min-width:640px){ .stats-inner { grid-template-columns: repeat(4,1fr); } }
+        .stat-num { font-size: 1.75rem; font-weight: 700; }
+        .stat-lbl { font-size: .8125rem; opacity: .9; }
+        /* ===== QUOTE STRIP ===== */
+        .quote-strip { background: #1e293b; padding: 2.5rem 1.5rem; }
+        .quote-strip-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+        .quote-strip blockquote { font-size: 1.375rem; font-style: italic; color: #e2e8f0; line-height: 1.6; margin-bottom: 1rem; }
+        @media(min-width:768px){ .quote-strip blockquote { font-size: 1.625rem; } }
+        .quote-strip blockquote::before { content: '\201C'; font-size: 3rem; color: #dc2626; line-height: 0; vertical-align: -.5rem; margin-right: .25rem; }
+        .quote-strip blockquote::after { content: '\201D'; font-size: 3rem; color: #dc2626; line-height: 0; vertical-align: -.5rem; margin-left: .25rem; }
+        .quote-strip cite { color: #94a3b8; font-size: .9rem; font-style: normal; font-weight: 600; }
+        /* ===== SERVICES ===== */
+        .services-section { background: #fff; padding: 5rem 0; }
+        .section-heading { font-size: 2rem; font-weight: 700; color: #111827; margin-bottom: .5rem; }
+        .section-sub { font-size: 1.0625rem; color: #6b7280; max-width: 48rem; }
+        .services-grid { display: grid; gap: 1.5rem; }
+        @media(min-width:640px){ .services-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .services-grid { grid-template-columns: repeat(4,1fr); } }
+        .service-card { background: #fff; border-radius: .625rem; border: 2px solid #e5e7eb; overflow: hidden; transition: all .3s ease; display: flex; flex-direction: column; }
+        .service-card:hover { border-color: #dc2626; box-shadow: 0 12px 28px rgba(0,0,0,.12); transform: translateY(-3px); }
+        .service-card img { width: 100%; height: 13rem; object-fit: cover; }
+        .service-card-body { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+        .service-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: .625rem; }
+        .service-card p { color: #4b5563; font-size: .9rem; margin-bottom: 1rem; line-height: 1.55; flex: 1; }
+        .service-card ul { margin-bottom: 1.25rem; }
+        .service-card li { color: #374151; font-size: .85rem; padding: .2rem 0; }
+        .service-card a.card-link { color: #dc2626; font-weight: 600; font-size: .9rem; }
+        .service-card a.card-link:hover { text-decoration: underline; }
+        /* ===== MATERIALS ===== */
+        .materials-section { background: #1e293b; padding: 5rem 0; }
+        .materials-section .section-heading { color: #fff; }
+        .materials-section .section-sub { color: #94a3b8; }
+        .materials-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .materials-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .materials-grid { grid-template-columns: repeat(4,1fr); } }
+        .material-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: .625rem; padding: 1.5rem; transition: background .2s, border-color .2s; }
+        .material-card:hover { background: rgba(255,255,255,.1); border-color: rgba(220,38,38,.5); }
+        .material-tag { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: .2rem .625rem; border-radius: 9999px; margin-bottom: .75rem; }
+        .tag-standard { background: #166534; color: #bbf7d0; }
+        .tag-recommended { background: #1e40af; color: #bfdbfe; }
+        .material-icon { font-size: 2rem; margin-bottom: .75rem; }
+        .material-card h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: .5rem; }
+        .material-card p { font-size: .875rem; color: #94a3b8; line-height: 1.6; }
+        /* ===== SERVICE AREAS ===== */
+        .areas-section { background: #f9fafb; padding: 5rem 0; }
+        .areas-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .areas-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .areas-grid { grid-template-columns: repeat(4,1fr); } }
+        .area-card { background: #fff; border-radius: .625rem; box-shadow: 0 2px 8px rgba(0,0,0,.07); padding: 1.5rem; text-align: center; display: block; text-decoration: none; transition: box-shadow .2s, transform .2s; }
+        .area-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.12); transform: translateY(-2px); }
+        .area-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: .375rem; }
+        .area-card p { font-size: .875rem; color: #6b7280; margin-bottom: .75rem; }
+        .area-card span { color: #dc2626; font-weight: 600; font-size: .875rem; }
+        .area-note { background: #fff; border-radius: .5rem; box-shadow: 0 1px 4px rgba(0,0,0,.06); padding: 1.25rem 2rem; margin-top: 1.5rem; text-align: center; }
+        .area-note p { color: #374151; font-size: .9375rem; }
+        .area-note a { color: #dc2626; font-weight: 600; }
+        /* ===== REVIEWS ===== */
+        .reviews-section { background: #fff; padding: 5rem 0; }
+        .reviews-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:768px){ .reviews-grid { grid-template-columns: repeat(3,1fr); } }
+        .review-card { background: #f9fafb; border-radius: .625rem; padding: 1.75rem; border-left: 4px solid #dc2626; position: relative; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+        .review-badge { position: absolute; top: 1rem; right: 1rem; background: #f0fdf4; color: #15803d; font-size: .7rem; font-weight: 700; padding: .2rem .625rem; border-radius: 9999px; border: 1px solid #bbf7d0; }
+        .review-stars { color: #f59e0b; font-size: 1.1rem; letter-spacing: .1em; margin-bottom: .75rem; }
+        .review-text { color: #374151; font-size: .9375rem; line-height: 1.7; margin-bottom: 1rem; font-style: italic; }
+        .review-author { font-weight: 700; color: #1e293b; font-size: .9rem; }
+        .review-location { color: #6b7280; font-size: .8rem; }
+        .reviews-aggregate { text-align: center; margin-top: 2rem; }
+        .reviews-aggregate p { color: #6b7280; font-size: .9375rem; }
+        /* ===== BLOG RESOURCES ===== */
+        .resources-section { background: #f1f5f9; padding: 5rem 0; }
+        .resources-grid { display: grid; gap: 1rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .resources-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .resources-grid { grid-template-columns: repeat(3,1fr); } }
+        .resource-card { background: #fff; border: 1px solid #e5e7eb; border-radius: .5rem; padding: 1.25rem; display: flex; align-items: flex-start; gap: .875rem; transition: border-color .2s, box-shadow .2s; text-decoration: none; color: inherit; }
+        .resource-card:hover { border-color: #dc2626; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+        .resource-icon { font-size: 1.5rem; flex-shrink: 0; }
+        .resource-card h3 { font-size: .9rem; font-weight: 700; color: #1e293b; margin-bottom: .2rem; }
+        .resource-card p { font-size: .8rem; color: #6b7280; line-height: 1.4; }
+        /* ===== FAQ ===== */
+        .faq-section { background: #fff; padding: 5rem 0; }
+        .faq-list { max-width: 56rem; margin: 2.5rem auto 0; display: grid; gap: .75rem; }
+        details { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: .5rem; padding: 1.125rem; }
+        details[open] { border-color: #dc2626; background: #fff; }
+        summary { cursor: pointer; font-weight: 700; color: #111827; list-style: none; padding-right: 1.5rem; position: relative; font-size: 1rem; }
+        summary::-webkit-details-marker { display: none; }
+        summary::after { content: '+'; position: absolute; right: 0; top: 0; color: #dc2626; font-weight: 700; font-size: 1.25rem; line-height: 1; }
+        details[open] summary::after { content: '\2212'; }
+        details p { margin-top: .75rem; color: #374151; font-size: .9375rem; line-height: 1.7; }
+        details a { color: #dc2626; font-weight: 600; }
+        /* ===== CTA ===== */
+        .cta-section { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); padding: 5rem 0; text-align: center; }
+        .cta-section h2 { font-size: 2.25rem; font-weight: 700; color: #fff; margin-bottom: 1rem; }
+        .cta-section p { font-size: 1.0625rem; color: #e2e8f0; max-width: 42rem; margin: 0 auto 1rem; }
+        .cta-urgency { display: inline-block; background: rgba(220,38,38,.2); border: 1px solid rgba(220,38,38,.4); color: #fca5a5; font-size: .875rem; font-weight: 600; padding: .375rem 1.125rem; border-radius: 9999px; margin-bottom: 2rem; }
+        .cta-buttons { display: flex; flex-direction: column; gap: 1rem; justify-content: center; }
+        @media(min-width:640px){ .cta-buttons { flex-direction: row; } }
+        .cta-btn-call { background: #fff; color: #1e293b; padding: 1rem 2.25rem; border-radius: .375rem; font-weight: 700; font-size: 1.0625rem; text-decoration: none; transition: background .2s; }
+        .cta-btn-call:hover { background: #f3f4f6; }
+        .cta-btn-quote { background: #dc2626; color: #fff; padding: 1rem 2.25rem; border-radius: .375rem; font-weight: 700; font-size: 1.0625rem; text-decoration: none; transition: background .2s; border: 2px solid rgba(255,255,255,.25); }
+        .cta-btn-quote:hover { background: #b91c1c; }
+        /* Mobile CTA bar */
         .mobile-cta-bar { display: none; }
         @media (max-width: 767px) {
             .mobile-cta-bar {
@@ -220,24 +368,73 @@
                 font-size: 15px;
                 text-decoration: none;
             }
+            .mobile-cta-bar .cta-call { background: #dc2626; color: #fff; }
+            .mobile-cta-bar .cta-quote { background: #fff; color: #1e293b; }
             footer { padding-bottom: 80px; }
         }
-        .dropdown-menu { display: none; position: absolute; background: white; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); border-radius: 8px; padding: 8px 0; min-width: max-content; z-index: 50; }
-        .dropdown-menu.open { display: block; }
-        .group:hover .dropdown-menu { display: block; }
-        .process-connector { position: relative; }
-        .process-connector::after { content: ''; position: absolute; top: 50%; right: -16px; width: 32px; height: 2px; background: #dc2626; }
-        @media (max-width: 767px) { .process-connector::after { display: none; } }
-        .process-connector:last-child::after { display: none; }
+        /* Responsive */
+        @media(max-width:767px){ .md\:hidden { display: block !important; } .mobile-menu.active { display: block; } }
+        @media(min-width:768px){ .md\:flex { display: flex; } .md\:hidden { display: none; } }
+        .grid { display: grid; gap: 2rem; }
+        @media(min-width:768px){ .md\:grid-cols-4 { grid-template-columns: repeat(4,1fr); } }
+        .h-12 { height: 3rem; }
+        .w-auto { width: auto; }
+        .gap-8 { gap: 2rem; }
+    
+        /* ===== AUSTIN PAGE ===== */
+        .crumbs { font-size: .875rem; color: #cbd5e1; margin-bottom: .75rem; }
+        .crumbs a { color: #e2e8f0; text-decoration: underline; text-underline-offset: 2px; }
+        .crumbs a:hover { color: #fff; }
+        .hero-panel-desc a { color: #fca5a5; text-decoration: underline; }
+        .container.narrow { max-width: 56rem; }
+        .austin-intro { background: #fff; padding: 4rem 0 3rem; }
+        .austin-intro p { font-size: 1.0625rem; color: #334155; margin-top: 1rem; line-height: 1.75; }
+        .austin-intro .section-heading { text-align: left; }
+        .austin-prices { background: #fff; padding: 4.5rem 0; }
+        .austin-prices .section-sub, .austin-rules .section-sub { margin-bottom: 1.75rem; }
+        .table-wrap { overflow-x: auto; border: 1px solid #e5e7eb; border-radius: .625rem; }
+        .price-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+        .price-table th { background: #1e293b; color: #fff; text-align: left; padding: .85rem 1rem; font-weight: 600; }
+        .price-table td { padding: .8rem 1rem; border-top: 1px solid #e5e7eb; color: #1e293b; }
+        .price-table td:last-child { font-weight: 600; white-space: nowrap; }
+        .price-table tbody tr:nth-child(even) { background: #f9fafb; }
+        @media (max-width: 480px) { .price-table td:last-child { white-space: normal; } .price-table td, .price-table th { padding: .7rem .75rem; } }
+        .note { margin-top: 1.25rem; color: #334155; font-size: .975rem; line-height: 1.7; }
+        .note a, .austin-intro a, .rule-card a { color: #dc2626; font-weight: 600; }
+        .hood-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media (min-width: 640px) { .hood-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .hood-grid { grid-template-columns: repeat(3, 1fr); } }
+        .hood-card { background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.5rem; }
+        .hood-card h3 { font-size: 1.2rem; font-weight: 700; color: #1e293b; }
+        .hood-card .hood-places { color: #dc2626; font-weight: 600; font-size: .9rem; margin: .35rem 0 .6rem; }
+        .hood-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .austin-rules { background: #f9fafb; padding: 4.5rem 0; }
+        .rules-grid { display: grid; gap: 1.25rem; }
+        @media (min-width: 768px) { .rules-grid { grid-template-columns: repeat(2, 1fr); } }
+        .rule-card { background: #fff; border: 1px solid #e5e7eb; border-left: 4px solid #dc2626; border-radius: .5rem; padding: 1.25rem 1.35rem; }
+        .rule-card h3 { font-size: 1.1rem; font-weight: 700; color: #1e293b; margin-bottom: .4rem; }
+        .rule-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .resources-grid .resource-card h3 { margin: 0; }
     </style>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNRJYMYZ44"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HNRJYMYZ44');
+    <!-- LocalBusiness Schema (identical to homepage) -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://budafenceco.com/#organization", "name": "Buda Fence Company", "alternateName": "Buda Fence Co", "description": "Professional fence installation and repair in Austin, Buda, Kyle, and Central Texas. Western Red Cedar, steel posts, 5-year workmanship warranty. Family-owned since 2016.", "image": "https://budafenceco.com/images/buda-fence-logo.webp", "logo": "https://budafenceco.com/images/buda-fence-logo.webp", "url": "https://budafenceco.com", "telephone": "+1-512-710-7116", "email": "info@budafenceco.com", "foundingDate": "2016", "founder": {"@type": "Person", "name": "William Espich"}, "address": {"@type": "PostalAddress", "streetAddress": "308 Wincliff Dr", "addressLocality": "Buda", "addressRegion": "TX", "postalCode": "78610", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "30.09939", "longitude": "-97.86756"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "06:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}], "priceRange": "$$", "areaServed": [{"@type": "City", "name": "Austin", "sameAs": "https://en.wikipedia.org/wiki/Austin,_Texas"}, {"@type": "City", "name": "Buda", "sameAs": "https://en.wikipedia.org/wiki/Buda,_Texas"}, {"@type": "City", "name": "Kyle", "sameAs": "https://en.wikipedia.org/wiki/Kyle,_Texas"}, {"@type": "City", "name": "Dripping Springs", "sameAs": "https://en.wikipedia.org/wiki/Dripping_Springs,_Texas"}, {"@type": "City", "name": "San Marcos"}, {"@type": "City", "name": "Wimberley"}, {"@type": "City", "name": "New Braunfels"}], "sameAs": ["https://www.facebook.com/budafenceco", "https://www.google.com/maps/place/Buda+Fence+Company"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Fence Installation Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wood Fence Installation", "description": "Premium Western Red Cedar fence installation with steel posts"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal Fence Installation", "description": "Wrought iron and aluminum fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chain Link Fence Installation", "description": "Galvanized and vinyl-coated chain link fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence Repair", "description": "Storm damage repair, post replacement, gate repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deck Construction", "description": "Custom deck building and construction services"}}]}}
+    </script>
+    <!-- Austin Service Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Service", "@id": "https://budafenceco.com/service-areas/austin#service", "name": "Fence installation and repair in Austin, TX", "serviceType": "Fence installation", "url": "https://budafenceco.com/service-areas/austin", "provider": {"@id": "https://budafenceco.com/#organization"}, "areaServed": [{"@type": "City", "name": "Austin", "sameAs": "https://en.wikipedia.org/wiki/Austin,_Texas"}, {"@type": "Place", "name": "South Austin, Austin, TX"}, {"@type": "Place", "name": "Southwest Austin, Austin, TX"}, {"@type": "Place", "name": "Central Austin, Austin, TX"}, {"@type": "Place", "name": "East Austin, Austin, TX"}, {"@type": "Place", "name": "Circle C Ranch, Austin, TX"}, {"@type": "Place", "name": "Shady Hollow, Austin, TX"}, {"@type": "Place", "name": "Oak Hill, Austin, TX"}, {"@type": "Place", "name": "Travis Country, Austin, TX"}, {"@type": "City", "name": "Sunset Valley, TX"}, {"@type": "City", "name": "West Lake Hills, TX"}, {"@type": "City", "name": "Rollingwood, TX"}, {"@type": "City", "name": "Bee Cave, TX"}, {"@type": "City", "name": "Lakeway, TX"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Austin fence services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cedar privacy fence installation"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "30.00", "priceCurrency": "USD", "unitText": "linear foot"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cedar privacy fence with steel posts"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "33.00", "priceCurrency": "USD", "unitText": "linear foot"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chain link fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence post replacement"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "175.00", "priceCurrency": "USD", "unitText": "post"}}]}}
+    </script>
+    <!-- WebPage Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://budafenceco.com/service-areas/austin#webpage", "url": "https://budafenceco.com/service-areas/austin", "name": "Austin, TX Fence Company & Installation | Buda Fence Co.", "description": "Austin fence company serving South, Central & East Austin, Westlake and Bee Cave. Cedar, metal & chain link fences and repair. Free estimates: (512) 710-7116.", "about": {"@id": "https://budafenceco.com/service-areas/austin#service"}, "isPartOf": {"@type": "WebSite", "name": "Buda Fence Company", "url": "https://budafenceco.com"}, "dateModified": "2026-12-01", "inLanguage": "en-US"}
+    </script>
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a fence cost in Austin, TX?", "acceptedAnswer": {"@type": "Answer", "text": "A Western Red Cedar privacy fence from Buda Fence Company costs $30 per linear foot with wood posts or $33 with steel posts. Board-on-board is $42 per foot and horizontal cedar is $39 per foot, both with steel posts. A typical 150-foot backyard with steel posts and one walk gate runs about $5,100–$5,250. See the full Austin cost guide."}}, {"@type": "Question", "name": "How tall can a fence be in Austin?", "acceptedAnswer": {"@type": "Answer", "text": "The City of Austin allows a 6-foot fence along a property line, measured from natural grade. Where the ground changes by at least 1 foot along the fence, that section can be 7 feet. Fences up to 8 feet are allowed only in limited cases, such as next to commercial property. Your HOA may set a lower limit."}}, {"@type": "Question", "name": "Do I need a permit to build a fence in Austin?", "acceptedAnswer": {"@type": "Answer", "text": "Most backyard fences of 6 feet or less do not need a City of Austin permit. You do need one if the fence is in a floodplain, is taller than 7 feet anywhere, or is taller than 6 feet along a public street. When your fence needs a permit, we pull it for you. Details are in our Austin fence permit guide."}}, {"@type": "Question", "name": "Who installs cedar fences in Austin?", "acceptedAnswer": {"@type": "Answer", "text": "Buda Fence Company installs Western Red Cedar fences across South, Southwest, Central and East Austin, Sunset Valley, Westlake and Lake Travis. We build privacy, board-on-board and horizontal styles, recommend galvanized steel posts, and back every fence with a 5-year workmanship warranty."}}, {"@type": "Question", "name": "Who does fence repair in Austin?", "acceptedAnswer": {"@type": "Answer", "text": "We do. Buda Fence Company repairs fences in Austin — rotted or leaning posts, storm and tree damage, broken pickets and sagging gates. Post replacement is $175 per post, with discounts when several posts are replaced at once. If replacing makes more sense than repairing, we'll tell you."}}, {"@type": "Question", "name": "Can you build a fence on rocky ground in West Austin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Southwest Austin, Westlake and the Lake Travis area often have limestone just below the surface. When we hit rock, we drill or jackhammer the post holes to the proper depth instead of setting posts short. Rock and steep slopes add work, so we account for them in your written quote."}}, {"@type": "Question", "name": "What does Austin's Safe Fencing rule mean for my new fence?", "acceptedAnswer": {"@type": "Answer", "text": "For residential fences built since July 31, 2023, Austin prohibits spikes above the top rail, pickets above the top rail spaced between 2 and 9 inches apart, razor wire, and barbed wire on top of fences 6 feet or taller. If you replace more than half of an existing fence, the new fence must comply. Flat-top wood, metal and chain link designs meet the rule, and that's how we build in Austin."}}, {"@type": "Question", "name": "Do you serve Westlake, Bee Cave, Lakeway and Sunset Valley?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We build fences in West Lake Hills, Rollingwood, Bee Cave, Lakeway and Sunset Valley. Each is its own city with its own fence rules, and many neighborhoods there have HOAs, so we check both before we build."}}, {"@type": "Question", "name": "How soon can you install a fence in Austin?", "acceptedAnswer": {"@type": "Answer", "text": "We are typically booked about a month out. Smaller projects — 250 linear feet or less — can often be scheduled within 1–2 weeks. Most residential fences are installed in a single day. Call (512) 710-7116 to get on the schedule."}}]}
+    </script>
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://budafenceco.com/"}, {"@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://budafenceco.com/service-areas"}, {"@type": "ListItem", "position": 3, "name": "Austin, TX", "item": "https://budafenceco.com/service-areas/austin"}]}
     </script>
   <!-- site-fix:start -->
   <style>
@@ -252,604 +449,637 @@
     }
   </style>
   <!-- site-fix:end -->
-  <!-- site-nav-css:start -->
-  <style>
-    /* Menu bar — identical to the homepage on every page */
-    html { overflow-x: visible !important; } /* lets the bar stay pinned (page sideways-scroll is still blocked by body) */
-    nav.site-nav { background-color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1); position: -webkit-sticky; position: sticky; top: 0; z-index: 90; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #1e293b; text-align: left; letter-spacing: normal; }
-    nav.site-nav *, nav.site-nav *::before, nav.site-nav *::after { box-sizing: border-box; margin: 0; padding: 0; max-width: none; }
-    nav.site-nav a { text-decoration: none; color: inherit; }
-    nav.site-nav img { max-width: 100%; height: auto; display: block; }
-    nav.site-nav svg { display: inline; vertical-align: baseline; }
-    nav.site-nav button { font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; border: none; background: none; text-transform: none; -webkit-appearance: none; appearance: none; }
-    nav.site-nav #sn-menu-button { font-size: 13.3333px; line-height: normal; } /* same box as the homepage button */
-    nav.site-nav p { font-size: inherit; line-height: inherit; }
-    nav.site-nav .sn-wrap { max-width: 1280px; margin: 0 auto; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
-    nav.site-nav .sn-desktop { display: none; }
-    @media (min-width: 768px) { nav.site-nav .sn-desktop { display: flex; align-items: center; gap: 2rem; } }
-    nav.site-nav .sn-mobile-only { display: flex; align-items: center; gap: 0.5rem; }
-    @media (min-width: 768px) { nav.site-nav .sn-mobile-only { display: none !important; } }
-    nav.site-nav .sn-dd { position: relative; }
-    nav.site-nav .sn-dd button { padding: 0; margin: 0; }
-    nav.site-nav .sn-dd-menu { position: absolute; top: 100%; left: 0; background-color: #fff; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); border-radius: .5rem; padding: .5rem 0; min-width: max-content; z-index: 50; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all .2s ease; }
-    nav.site-nav .sn-dd:hover .sn-dd-menu, nav.site-nav .sn-dd-menu.sn-open { opacity: 1; visibility: visible; transform: translateY(0); }
-    nav.site-nav .sn-dd-menu a { display: block; padding: .5rem 1rem; white-space: nowrap; color: #374151; transition: background-color .2s ease; }
-    nav.site-nav .sn-dd-menu a:hover, nav.site-nav .sn-dd-menu a:focus { background-color: #f3f4f6; color: #dc2626; }
-    nav.site-nav .sn-mobile-menu { display: none; background-color: #fff; border-top: 1px solid #e5e7eb; }
-    nav.site-nav .sn-mobile-menu.sn-open { display: block; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
-    @media (min-width: 768px) { nav.site-nav .sn-mobile-menu { display: none !important; } }
-  </style>
-  <!-- site-nav-css:end -->
+
 </head>
-<body class="bg-gray-50">
+<body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <!-- site-nav:start (same menu bar as the homepage) -->
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="sn-wrap">
-      <div style="display:flex;align-items:center;">
-        <a href="/" aria-label="Buda Fence Company Home">
-          <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" style="height:3rem;width:auto;" width="97" height="48" loading="eager">
-        </a>
-      </div>
-      <div class="sn-desktop">
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/">Home</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/about">About</a>
-        <div class="sn-dd">
-          <button style="color:#374151;font-weight:500;" aria-haspopup="true" aria-expanded="false">Services <span aria-hidden="true">▾</span></button>
-          <div class="sn-dd-menu" role="menu">
-            <a href="/services" role="menuitem" style="font-weight:600;">All Services</a>
-            <a href="/services/deck-construction" role="menuitem">Deck Construction</a>
-            <a href="/services/wood-fence-installation" role="menuitem">Wood Fence Installation</a>
-            <a href="/services/metal-fence-installation" role="menuitem">Metal Fence Installation</a>
-            <a href="/services/chain-link-fence-installation" role="menuitem">Chain Link Fence Installation</a>
-            <a href="/services/fence-repair" role="menuitem">Fence Repair</a>
-          </div>
+    <!-- STICKY HEADER -->
+    <div class="sticky-header" id="sticky-header">
+        <div class="sticky-header-inner">
+            <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" style="height:2.5rem;width:auto;" width="97" height="48" loading="eager">
+            <a href="tel:5127107116" class="sticky-header-phone">📞 (512) 710-7116</a>
+            <a href="/contact" class="btn btn-primary" style="padding:0.75rem 1.5rem;">Free Estimate</a>
         </div>
-        <div class="sn-dd">
-          <button style="color:#dc2626;font-weight:500;" aria-haspopup="true" aria-expanded="false">Service Areas <span aria-hidden="true">▾</span></button>
-          <div class="sn-dd-menu" role="menu">
-            <a href="/service-areas" role="menuitem" style="color:#dc2626;font-weight:600;">All Service Areas</a>
-            <a href="/service-areas/austin" role="menuitem" aria-current="page" style="color:#dc2626;">Austin</a>
-            <a href="/service-areas/buda" role="menuitem">Buda</a>
-            <a href="/service-areas/kyle" role="menuitem">Kyle</a>
-            <a href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
-          </div>
-        </div>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/gallery">Gallery</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/blog">Blog</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/contact">Contact</a>
-      </div>
-      <div class="sn-desktop">
-        <a href="tel:5127107116" style="color:#1e293b;font-weight:600;">(512) 710-7116</a>
-        <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.375rem;font-weight:600;">Free Quote</a>
-      </div>
-      <div class="sn-mobile-only">
-        <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.25rem;font-size:0.875rem;font-weight:600;">Free Quote</a>
-        <button id="sn-menu-button" style="padding:0.5rem;" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="sn-menu">
-          <svg style="width:1.5rem;height:1.5rem;color:#374151;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-        </button>
-      </div>
     </div>
-    <div id="sn-menu" class="sn-mobile-menu" role="menu">
-      <div style="padding:0.5rem;">
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/" role="menuitem">Home</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/about" role="menuitem">About</a>
-        <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Services">
-          <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Services</p>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services" role="menuitem">All Services</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/deck-construction" role="menuitem">Deck Construction</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/wood-fence-installation" role="menuitem">Wood Fence</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/metal-fence-installation" role="menuitem">Metal Fence</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/chain-link-fence-installation" role="menuitem">Chain Link</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/fence-repair" role="menuitem">Fence Repair</a>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div style="display:flex;align-items:center;">
+                <a href="/" aria-label="Buda Fence Company Home">
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" width="97" height="48" loading="eager">
+                </a>
+            </div>
+            <div class="desktop-nav">
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/">Home</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/about">About</a>
+                <div class="dropdown" data-dropdown>
+                    <button style="color:#374151;font-weight:500;" aria-haspopup="true" aria-expanded="false" data-dropdown-trigger>Services <span aria-hidden="true">▾</span></button>
+                    <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                        <a href="/services" role="menuitem" style="font-weight:600;">All Services</a>
+                        <a href="/services/deck-construction" role="menuitem">Deck Construction</a>
+                        <a href="/services/wood-fence-installation" role="menuitem">Wood Fence Installation</a>
+                        <a href="/services/metal-fence-installation" role="menuitem">Metal Fence Installation</a>
+                        <a href="/services/chain-link-fence-installation" role="menuitem">Chain Link Fence Installation</a>
+                        <a href="/services/fence-repair" role="menuitem">Fence Repair</a>
+                    </div>
+                </div>
+                <div class="dropdown" data-dropdown>
+                    <button style="color:#dc2626;font-weight:500;" aria-haspopup="true" aria-expanded="false" data-dropdown-trigger>Service Areas <span aria-hidden="true">▾</span></button>
+                    <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                        <a href="/service-areas" role="menuitem" style="color:#dc2626;font-weight:600;">All Service Areas</a>
+                        <a href="/service-areas/austin" role="menuitem" aria-current="page" style="color:#dc2626;">Austin</a>
+                        <a href="/service-areas/buda" role="menuitem">Buda</a>
+                        <a href="/service-areas/kyle" role="menuitem">Kyle</a>
+                        <a href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+                    </div>
+                </div>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/gallery">Gallery</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/blog">Blog</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/contact">Contact</a>
+            </div>
+            <div class="desktop-nav">
+                <a href="tel:5127107116" style="color:#1e293b;font-weight:600;">(512) 710-7116</a>
+                <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.375rem;font-weight:600;">Free Quote</a>
+            </div>
+            <div class="mobile-only">
+                <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.25rem;font-size:0.875rem;font-weight:600;">Free Quote</a>
+                <button id="mobile-menu-button" style="padding:0.5rem;" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg style="width:1.5rem;height:1.5rem;color:#374151;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
         </div>
-        <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Service Areas">
-          <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Service Areas</p>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/service-areas" role="menuitem">All Service Areas</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;" href="/service-areas/austin" role="menuitem" aria-current="page">Austin</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/buda" role="menuitem">Buda</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/kyle" role="menuitem">Kyle</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+        <div id="mobile-menu" class="mobile-menu" role="menu">
+            <div style="padding:0.5rem;">
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/" role="menuitem">Home</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/about" role="menuitem">About</a>
+                <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Services">
+                    <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Services</p>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services" role="menuitem">All Services</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/deck-construction" role="menuitem">Deck Construction</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/wood-fence-installation" role="menuitem">Wood Fence</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/metal-fence-installation" role="menuitem">Metal Fence</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/chain-link-fence-installation" role="menuitem">Chain Link</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/fence-repair" role="menuitem">Fence Repair</a>
+                </div>
+                <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Service Areas">
+                    <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Service Areas</p>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/service-areas" role="menuitem">All Service Areas</a>
+                    color:#dc2626;font-weight:600; aria-current="page">Austin</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/buda" role="menuitem">Buda</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/kyle" role="menuitem">Kyle</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+                </div>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/gallery" role="menuitem">Gallery</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/blog" role="menuitem">Blog</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/contact" role="menuitem">Contact</a>
+                <div style="border-top:1px solid #e5e7eb;padding:0.5rem 0.75rem;margin-top:0.5rem;">
+                    <a href="tel:5127107116" style="display:block;padding:0.5rem 0;color:#dc2626;font-weight:600;">(512) 710-7116</a>
+                </div>
+            </div>
         </div>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/gallery" role="menuitem">Gallery</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/blog" role="menuitem">Blog</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/contact" role="menuitem">Contact</a>
-        <div style="border-top:1px solid #e5e7eb;padding:0.5rem 0.75rem;margin-top:0.5rem;">
-          <a href="tel:5127107116" style="display:block;padding:0.5rem 0;color:#dc2626;font-weight:600;">(512) 710-7116</a>
-        </div>
-      </div>
-    </div>
-  </nav>
-  <!-- site-nav:end -->
-
+    </nav>
     <main id="main-content">
-        <!-- Hero -->
-        <section class="hero-bg text-white py-20" aria-label="Austin fence installation services">
-            <div class="max-w-7xl mx-auto px-4">
-                <div class="max-w-3xl">
-                    <nav aria-label="Breadcrumb" class="mb-6">
-                        <ol class="flex items-center space-x-2 text-sm text-gray-200">
-                            <li><a href="/" class="hover:text-white py-2 inline-block">Home</a></li>
-                            <li><span aria-hidden="true">/</span></li>
-                            <li><a href="/service-areas" class="hover:text-white py-2 inline-block">Service Areas</a></li>
-                            <li><span aria-hidden="true">/</span></li>
-                            <li class="text-white font-medium py-2">Austin</li>
-                        </ol>
-                    </nav>
-                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Fence Installation Company in Austin, TX</h1>
-                    <p class="text-xl mb-8 text-white">Trusted by homeowners in Circle C, Westlake, Steiner Ranch, and neighborhoods across Austin. Quality <strong>fence installation</strong> with HOA approval assistance.</p>
-                    <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="tel:5127107116" class="bg-buda-secondary text-white px-6 py-3 rounded-lg text-center font-semibold hover:bg-red-700 transition-colors">
-                            <span aria-hidden="true">📞</span> Call (512) 710-7116
-                        </a>
-                        <a href="/contact" class="bg-white text-buda-primary px-6 py-3 rounded-lg text-center font-semibold hover:bg-gray-100 transition-colors">Get Your Free Same-Day Estimate</a>
+        <!-- ===== HERO ===== -->
+        <section class="hero-bg" aria-label="Buda Fence Company — fence installation and repair in Austin, TX">
+            <div class="hero-inner">
+                <div>
+                    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/service-areas">Service Areas</a> <span aria-hidden="true">›</span> <span aria-current="page">Austin</span></div>
+                    <div class="hero-badge">
+                        <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Serving Austin since 2016 &nbsp;·&nbsp; Based in Buda, TX
                     </div>
-                    <div class="mt-8 flex flex-wrap gap-6 text-sm">
-                        <div class="flex items-center">
-                            <span class="text-2xl mr-2" aria-hidden="true">🏆</span>
-                            <div><div class="font-semibold text-white">10+</div><div class="text-gray-200">Years Serving Austin</div></div>
+                    <h1 class="hero-h1">Fence Company in Austin, TX</h1>
+                    <p class="hero-sub">Fence installation and repair across South, Southwest, Central and East Austin, Sunset Valley, Westlake and Lake Travis. Western Red Cedar, steel posts, metal and chain link — most yards installed in one day.</p>
+                    <a href="tel:5127107116" class="hero-phone">📞 (512) 710-7116</a>
+                    <div>
+                        <a href="/contact" class="hero-cta">Get Free Austin Estimate →</a>
+                    </div>
+                    <div class="hero-trust" role="list" aria-label="Trust indicators">
+                        <span class="hero-trust-item" role="listitem">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            $1M Liability Insurance
+                        </span>
+                        <span class="hero-trust-item" role="listitem">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            5-Year Workmanship Warranty
+                        </span>
+                        <span class="hero-trust-item" role="listitem">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                            We Pull Austin Permits
+                        </span>
+                    </div>
+                </div>
+                <!-- Quick answers panel: the facts people (and AI search) look for first -->
+                <div class="hero-panel" aria-labelledby="facts-heading">
+                    <h2 id="facts-heading">Austin Fence Quick Facts</h2>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                        <div>
+                            <p class="hero-panel-title">Cedar privacy from $30 per foot</p>
+                            <p class="hero-panel-desc">$33 per linear foot with steel posts. A typical 150-foot backyard with steel posts and one walk gate runs about $5,100–$5,250. <a href="#austin-prices">See all Austin prices</a>.</p>
                         </div>
-                        <div class="flex items-center">
-                            <span class="text-2xl mr-2" aria-hidden="true">⭐</span>
-                            <div><div class="font-semibold text-white">500+</div><div class="text-gray-200">Austin Fences Installed</div></div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></div>
+                        <div>
+                            <p class="hero-panel-title">Installed in one day on most yards</p>
+                            <p class="hero-panel-desc">We're typically booked about a month out. Smaller jobs (250 feet or less) can often fit in within 1–2 weeks.</p>
                         </div>
-                        <div class="flex items-center">
-                            <span class="text-2xl mr-2" aria-hidden="true">✅</span>
-                            <div><div class="font-semibold text-white">HOA</div><div class="text-gray-200">Approval Assistance</div></div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+                        <div>
+                            <p class="hero-panel-title">Permits and HOA paperwork handled</p>
+                            <p class="hero-panel-desc">Most Austin fences of 7 feet or less need no city permit. When yours does, we pull it. We also supply the drawings and specs your HOA asks for.</p>
+                        </div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg></div>
+                        <div>
+                            <p class="hero-panel-title">Local, owner on every job</p>
+                            <p class="hero-panel-desc">We're based in Buda, about 20 minutes south of downtown Austin. William, the owner, is on every job.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-
-        <!-- Seasonal callout -->
-        <section class="bg-amber-50 border-b border-amber-200" aria-label="Seasonal notice">
-            <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-center text-center">
-                <span aria-hidden="true" class="mr-2">☀️</span>
-                <p class="text-sm text-amber-800 font-medium">Spring is peak fence season in Austin — <a href="/contact" class="underline font-semibold hover:text-amber-900">book your free estimate now</a> to secure your spot before summer.</p>
+        <!-- ===== TRUST BADGES ===== -->
+        <section class="trust-badges" aria-label="Trust badges and credentials">
+            <div class="trust-badges-grid">
+                <div class="trust-badge-item">
+                    <div class="trust-badge-icon" aria-hidden="true">🤝</div>
+                    <div class="trust-badge-text">Buda Chamber<br>Member</div>
+                </div>
+                <div class="trust-badge-item">
+                    <div class="trust-badge-icon" aria-hidden="true">✅</div>
+                    <div class="trust-badge-text">$1M Insured</div>
+                </div>
+                <div class="trust-badge-item">
+                    <div class="trust-badge-icon" aria-hidden="true">🛡️</div>
+                    <div class="trust-badge-text">5-Year Workmanship<br>Warranty</div>
+                </div>
+                <div class="trust-badge-item">
+                    <div class="trust-badge-icon" aria-hidden="true">📋</div>
+                    <div class="trust-badge-text">Austin Permits<br>Pulled for You</div>
+                </div>
+                <div class="trust-badge-item">
+                    <div class="trust-badge-icon" aria-hidden="true">⚡</div>
+                    <div class="trust-badge-text">Same-Day<br>Completion Available</div>
+                </div>
             </div>
         </section>
 
-        <!-- Main Content Grid -->
-        <section class="py-16">
-            <div class="max-w-7xl mx-auto px-4">
-                <div class="grid md:grid-cols-3 gap-8">
-                    <div class="md:col-span-2">
+        <!-- ===== INTRO (answer-first) ===== -->
+        <section class="austin-intro" aria-labelledby="intro-heading">
+            <div class="container narrow">
+                <h2 id="intro-heading" class="section-heading">Austin Fence Installation From a Local, Owner-Run Crew</h2>
+                <p><strong>Buda Fence Company is a fence contractor that installs and repairs wood, metal and chain link fences for Austin homeowners.</strong> Since 2016 we've built fences across Central Texas — over 5,000 of them — from our base in Buda, just south of the city. In Austin we work in South Austin, Southwest Austin, Central and East Austin, Sunset Valley, and west toward Westlake, Rollingwood, Bee Cave and Lakeway.</p>
+                <p>Every wood fence we build uses <strong>Western Red Cedar</strong>, and for most Austin yards we recommend <strong>steel post fence installation</strong> — galvanized steel posts set in concrete, which hold up to Austin's shifting clay and rocky limestone far better than wood posts. You get a written quote — usually the same day we walk your property — and a <strong>5-year workmanship warranty</strong> on the finished fence.</p>
+            </div>
+        </section>
 
-                        <!-- Introduction -->
-                        <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                            <h2 class="text-3xl font-bold text-buda-primary mb-6">Austin's Trusted Fence Installation Experts</h2>
-                            <p class="text-gray-700 mb-4">Looking for a reliable <strong>fence company in Austin, TX</strong>? Buda Fence Company has been serving Austin homeowners for over 10 years, installing beautiful, durable fences that enhance property value and provide security for your family, pets, and property.</p>
-                            <p class="text-gray-700 mb-4">We specialize in <strong>wood fence installation</strong>, <strong>metal fence installation</strong>, and <strong>chain link fencing</strong> throughout the Austin metro area. From Circle C to Steiner Ranch, we've built a reputation for quality craftsmanship and exceptional customer service.</p>
-                            <p class="text-gray-700">Our team understands Austin's unique requirements, including HOA guidelines, permit processes, and the best materials to withstand Central Texas weather. We also serve <a href="/service-areas/buda" class="text-buda-secondary hover:underline font-medium">Buda</a>, <a href="/service-areas/kyle" class="text-buda-secondary hover:underline font-medium">Kyle</a>, and <a href="/service-areas/dripping-springs" class="text-buda-secondary hover:underline font-medium">Dripping Springs</a>. Not sure what your fence will cost? See our <a href="/blog/fence-installation-cost-austin" class="text-buda-secondary hover:underline font-medium">2026 Austin fence pricing guide</a> for real numbers.</p>
-                        </div>
-
-                        <!-- How It Works -->
-                        <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                            <h2 class="text-2xl font-bold text-buda-primary mb-2">How It Works</h2>
-                            <p class="text-gray-600 mb-6">From first call to finished fence — here's what to expect.</p>
-                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                                <div class="text-center process-connector">
-                                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-3">
-                                        <span class="text-buda-secondary text-2xl font-bold">1</span>
-                                    </div>
-                                    <h3 class="font-semibold text-buda-primary text-sm mb-1">Free Estimate</h3>
-                                    <p class="text-xs text-gray-500">We visit your property and provide a detailed quote — usually same day.</p>
-                                </div>
-                                <div class="text-center process-connector">
-                                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-3">
-                                        <span class="text-buda-secondary text-2xl font-bold">2</span>
-                                    </div>
-                                    <h3 class="font-semibold text-buda-primary text-sm mb-1">Design & Approval</h3>
-                                    <p class="text-xs text-gray-500">We design your fence, handle HOA submissions, and pull permits if needed.</p>
-                                </div>
-                                <div class="text-center process-connector">
-                                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-3">
-                                        <span class="text-buda-secondary text-2xl font-bold">3</span>
-                                    </div>
-                                    <h3 class="font-semibold text-buda-primary text-sm mb-1">Professional Install</h3>
-                                    <p class="text-xs text-gray-500">Our crew builds your fence with premium materials and expert craftsmanship.</p>
-                                </div>
-                                <div class="text-center">
-                                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-3">
-                                        <span class="text-buda-secondary text-2xl font-bold">4</span>
-                                    </div>
-                                    <h3 class="font-semibold text-buda-primary text-sm mb-1">Walkthrough & Warranty</h3>
-                                    <p class="text-xs text-gray-500">Final walkthrough together, backed by our 5-year workmanship guarantee.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Services Grid -->
-                        <h2 class="text-2xl font-bold text-buda-primary mb-6">Our Austin Fence Services</h2>
-                        <div class="grid md:grid-cols-2 gap-6 mb-8">
-                            <div class="bg-white rounded-lg shadow-md overflow-hidden">
-                                <img src="/images/horizontal-cedar-fence.webp" alt="Horizontal cedar privacy fence installed by Buda Fence Company in an Austin, TX backyard" class="w-full h-48 object-cover" width="400" height="192" loading="lazy">
-                                <div class="p-6">
-                                    <h3 class="text-xl font-semibold text-buda-primary mb-2">Wood Fences</h3>
-                                    <p class="text-gray-600 mb-4">Premium Western Red Cedar fences with steel posts for maximum durability. Perfect for Austin's climate.</p>
-                                    <ul class="text-sm text-gray-600 space-y-1 mb-4">
-                                        <li><span aria-hidden="true">✓</span> Western Red Cedar Standard</li>
-                                        <li><span aria-hidden="true">✓</span> Privacy, Board-on-Board & Horizontal Styles</li>
-                                        <li><span aria-hidden="true">✓</span> Steel Posts Standard</li>
-                                    </ul>
-                                    <a href="/services/wood-fence-installation" class="text-buda-secondary font-medium hover:underline">Learn More <span aria-hidden="true">→</span></a>
-                                </div>
-                            </div>
-                            <div class="bg-white rounded-lg shadow-md overflow-hidden">
-                                <img src="/images/black-metal-fence-6ft-tall.webp" alt="6-foot black wrought iron fence installed in an Austin neighborhood by Buda Fence Company" class="w-full h-48 object-cover" width="400" height="192" loading="lazy">
-                                <div class="p-6">
-                                    <h3 class="text-xl font-semibold text-buda-primary mb-2">Metal Fences</h3>
-                                    <p class="text-gray-600 mb-4">Elegant wrought iron and aluminum fences. Low maintenance with superior durability.</p>
-                                    <ul class="text-sm text-gray-600 space-y-1 mb-4">
-                                        <li><span aria-hidden="true">✓</span> Wrought Iron & Aluminum</li>
-                                        <li><span aria-hidden="true">✓</span> Pool Fence Specialist</li>
-                                        <li><span aria-hidden="true">✓</span> Rust-Resistant Powder Coating</li>
-                                    </ul>
-                                    <a href="/services/metal-fence-installation" class="text-buda-secondary font-medium hover:underline">Learn More <span aria-hidden="true">→</span></a>
-                                </div>
-                            </div>
-                            <div class="bg-white rounded-lg shadow-md overflow-hidden">
-                                <img src="/images/black-vinyl-chainlink-backyard.webp" alt="Black vinyl-coated chain link fence installed in an Austin, TX backyard by Buda Fence Company" class="w-full h-48 object-cover" width="400" height="192" loading="lazy">
-                                <div class="p-6">
-                                    <h3 class="text-xl font-semibold text-buda-primary mb-2">Chain Link Fences</h3>
-                                    <p class="text-gray-600 mb-4">Affordable and durable. Galvanized or vinyl-coated options for any property.</p>
-                                    <ul class="text-sm text-gray-600 space-y-1 mb-4">
-                                        <li><span aria-hidden="true">✓</span> Galvanized & Vinyl-Coated</li>
-                                        <li><span aria-hidden="true">✓</span> Most Affordable Option</li>
-                                        <li><span aria-hidden="true">✓</span> Commercial Grade Available</li>
-                                    </ul>
-                                    <a href="/services/chain-link-fence-installation" class="text-buda-secondary font-medium hover:underline">Learn More <span aria-hidden="true">→</span></a>
-                                </div>
-                            </div>
-                            <div class="bg-white rounded-lg shadow-md overflow-hidden">
-                                <img src="/images/cedar-fence-after.webp" alt="Completed cedar fence repair in Austin, TX — new pickets and posts installed by Buda Fence Company" class="w-full h-48 object-cover" width="400" height="192" loading="lazy">
-                                <div class="p-6">
-                                    <h3 class="text-xl font-semibold text-buda-primary mb-2">Fence Repair</h3>
-                                    <p class="text-gray-600 mb-4">Storm damage? Broken posts? We repair all fence types quickly and affordably.</p>
-                                    <ul class="text-sm text-gray-600 space-y-1 mb-4">
-                                        <li><span aria-hidden="true">✓</span> Storm Damage Repair</li>
-                                        <li><span aria-hidden="true">✓</span> Post Replacement</li>
-                                        <li><span aria-hidden="true">✓</span> Gate Repair & Installation</li>
-                                    </ul>
-                                    <a href="/services/fence-repair" class="text-buda-secondary font-medium hover:underline">Learn More <span aria-hidden="true">→</span></a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Testimonials -->
-                        <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                            <div class="flex items-center justify-between mb-6">
-                                <div>
-                                    <h2 class="text-2xl font-bold text-buda-primary">What Austin Homeowners Say</h2>
-                                    <p class="text-gray-500 text-sm mt-1">4.9 out of 5 stars from 122+ verified reviews</p>
-                                </div>
-                                <div class="hidden sm:flex items-center space-x-1 text-yellow-400 text-xl" aria-hidden="true">
-                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                                </div>
-                            </div>
-                            <div class="grid md:grid-cols-3 gap-6">
-                                <blockquote class="bg-gray-50 rounded-lg p-5">
-                                    <div class="flex items-center text-yellow-400 text-sm mb-3" aria-label="5 out of 5 stars">
-                                        <span aria-hidden="true">★★★★★</span>
-                                    </div>
-                                    <p class="text-gray-700 text-sm mb-4">"William and his team built our 6ft cedar privacy fence in Circle C. They handled our HOA approval paperwork and the fence was approved on the first submission. Incredible craftsmanship."</p>
-                                    <footer class="text-sm">
-                                        <cite class="not-italic font-semibold text-buda-primary">Sarah M.</cite>
-                                        <span class="text-gray-400 block text-xs">Circle C Ranch, Austin</span>
-                                    </footer>
-                                </blockquote>
-                                <blockquote class="bg-gray-50 rounded-lg p-5">
-                                    <div class="flex items-center text-yellow-400 text-sm mb-3" aria-label="5 out of 5 stars">
-                                        <span aria-hidden="true">★★★★★</span>
-                                    </div>
-                                    <p class="text-gray-700 text-sm mb-4">"We needed a wrought iron pool fence for our Steiner Ranch home. Professional from estimate to final walkthrough. The fence looks amazing and passed city inspection with no issues."</p>
-                                    <footer class="text-sm">
-                                        <cite class="not-italic font-semibold text-buda-primary">Jason R.</cite>
-                                        <span class="text-gray-400 block text-xs">Steiner Ranch, Austin</span>
-                                    </footer>
-                                </blockquote>
-                                <blockquote class="bg-gray-50 rounded-lg p-5">
-                                    <div class="flex items-center text-yellow-400 text-sm mb-3" aria-label="5 out of 5 stars">
-                                        <span aria-hidden="true">★★★★★</span>
-                                    </div>
-                                    <p class="text-gray-700 text-sm mb-4">"After a bad storm damaged our fence in Oak Hill, Buda Fence came out same day for an estimate and had the repair done within the week. Fair pricing, great work. Highly recommend."</p>
-                                    <footer class="text-sm">
-                                        <cite class="not-italic font-semibold text-buda-primary">Maria L.</cite>
-                                        <span class="text-gray-400 block text-xs">Oak Hill, Austin</span>
-                                    </footer>
-                                </blockquote>
-                            </div>
-                            <div class="mt-6 text-center">
-                                <a href="/gallery" class="text-buda-secondary font-medium hover:underline text-sm">See Our Work in Austin <span aria-hidden="true">→</span></a>
-                            </div>
-                        </div>
-
-                        <!-- Neighborhoods -->
-                        <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                            <h2 class="text-2xl font-bold text-buda-primary mb-6">Austin Neighborhoods We Serve</h2>
-                            <p class="text-gray-700 mb-4">We provide <strong>fence installation in Austin</strong> and surrounding communities, including:</p>
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-gray-600">
-                                <div>
-                                    <h3 class="font-semibold text-buda-primary">South Austin</h3>
-                                    <ul class="text-sm space-y-1 mt-2">
-                                        <li>• Circle C Ranch</li>
-                                        <li>• Shady Hollow</li>
-                                        <li>• Sunset Valley</li>
-                                        <li>• Oak Hill</li>
-                                    </ul>
-                                </div>
-                                <div>
-                                    <h3 class="font-semibold text-buda-primary">West Austin</h3>
-                                    <ul class="text-sm space-y-1 mt-2">
-                                        <li>• Westlake Hills</li>
-                                        <li>• Rollingwood</li>
-                                        <li>• Bee Cave</li>
-                                        <li>• Lakeway</li>
-                                    </ul>
-                                </div>
-                                <div>
-                                    <h3 class="font-semibold text-buda-primary">Northwest Austin</h3>
-                                    <ul class="text-sm space-y-1 mt-2">
-                                        <li>• Steiner Ranch</li>
-                                        <li>• River Place</li>
-                                        <li>• Great Hills</li>
-                                        <li>• Arboretum</li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <p class="text-gray-600 text-sm mt-6 pt-4 border-t border-gray-100">We also serve areas south of Austin including <a href="/service-areas/buda" class="text-buda-secondary hover:underline font-medium">Buda</a>, <a href="/service-areas/kyle" class="text-buda-secondary hover:underline font-medium">Kyle</a>, and <a href="/service-areas/dripping-springs" class="text-buda-secondary hover:underline font-medium">Dripping Springs</a>.</p>
-                        </div>
-
-                        <!-- HOA Section -->
-                        <div class="bg-slate-800 text-white rounded-lg p-8 mb-8">
-                            <h2 class="text-2xl font-bold text-white mb-4">Austin HOA Fence Approval Assistance</h2>
-                            <p class="mb-4 text-white">Many Austin neighborhoods have strict HOA requirements for fencing. We help you navigate the approval process:</p>
-                            <ul class="space-y-2 mb-6 text-white">
-                                <li class="flex items-start"><span class="text-green-400 mr-2" aria-hidden="true">✓</span><span>Review your HOA guidelines and restrictions</span></li>
-                                <li class="flex items-start"><span class="text-green-400 mr-2" aria-hidden="true">✓</span><span>Provide detailed fence plans and specifications</span></li>
-                                <li class="flex items-start"><span class="text-green-400 mr-2" aria-hidden="true">✓</span><span>Recommend HOA-compliant materials and styles</span></li>
-                                <li class="flex items-start"><span class="text-green-400 mr-2" aria-hidden="true">✓</span><span>Handle permit applications when required</span></li>
+        <!-- ===== SERVICES ===== -->
+        <section class="services-section" aria-labelledby="services-heading">
+            <div class="container">
+                <div style="text-align:center;margin-bottom:2rem;">
+                    <h2 id="services-heading" class="section-heading">Fence Installation & Repair Services in Austin</h2>
+                    <p class="section-sub" style="margin:0 auto;">One crew for new fences, replacements, gates and repairs — anywhere we serve in Austin.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <img src="/images/horizontal-cedar-fence.webp" alt="Horizontal Western Red Cedar privacy fence with steel posts" width="600" height="400" loading="lazy" decoding="async">
+                        <div class="service-card-body">
+                            <h3>Cedar & Wood Fences</h3>
+                            <p>Austin's most-requested fence. Cedar privacy, board-on-board and modern horizontal styles, stained with Ready Seal if you want it.</p>
+                            <ul>
+                                <li><span aria-hidden="true">✓</span> Western Red Cedar pickets</li>
+                                <li><span aria-hidden="true">✓</span> Steel posts recommended</li>
+                                <li><span aria-hidden="true">✓</span> Privacy, board-on-board, horizontal</li>
+                                <li><span aria-hidden="true">✓</span> HOA-friendly designs</li>
                             </ul>
-                            <a href="/blog/hoa-fence-approval-tips" class="inline-block bg-white text-buda-primary px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">Read Our HOA Guide <span aria-hidden="true">→</span></a>
+                            <a href="/services/wood-fence-installation" class="card-link">Cedar fence installation <span aria-hidden="true">→</span></a>
                         </div>
-
-                        <!-- FAQ Section -->
-                        <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                            <h2 class="text-2xl font-bold text-buda-primary mb-6">Frequently Asked Questions</h2>
-                            <div class="space-y-4">
-                                <details class="border border-gray-200 rounded-lg" open>
-                                    <summary class="px-5 py-4 cursor-pointer font-semibold text-buda-primary hover:text-buda-secondary transition-colors">How much does fence installation cost in Austin, TX?</summary>
-                                    <div class="px-5 pb-4 text-gray-600 text-sm">Fence installation costs in Austin vary by material and project scope. Visit our <a href="/blog/fence-installation-cost-austin" class="text-buda-secondary hover:underline font-medium">Austin fence pricing guide</a> for detailed local pricing on cedar, metal, chain link, and gates.</div>
-                                </details>
-                                <details class="border border-gray-200 rounded-lg">
-                                    <summary class="px-5 py-4 cursor-pointer font-semibold text-buda-primary hover:text-buda-secondary transition-colors">Do I need a permit to build a fence in Austin?</summary>
-                                    <div class="px-5 pb-4 text-gray-600 text-sm">Most residential fences in Austin do not require a permit if they are under 8 feet tall. However, fences in floodplains, near easements, or in certain zoning districts may need approval. We handle permit research and applications for every project. Read our full <a href="/blog/austin-fence-permit-guide" class="text-buda-secondary hover:underline font-medium">Austin fence permit guide</a>.</div>
-                                </details>
-                                <details class="border border-gray-200 rounded-lg">
-                                    <summary class="px-5 py-4 cursor-pointer font-semibold text-buda-primary hover:text-buda-secondary transition-colors">How long does fence installation take in Austin?</summary>
-                                    <div class="px-5 pb-4 text-gray-600 text-sm">Most residential fence installations in Austin are completed in 1-3 days depending on the size and material. We provide a timeline during your free on-site estimate.</div>
-                                </details>
-                                <details class="border border-gray-200 rounded-lg">
-                                    <summary class="px-5 py-4 cursor-pointer font-semibold text-buda-primary hover:text-buda-secondary transition-colors">Does Buda Fence Company help with HOA fence approval?</summary>
-                                    <div class="px-5 pb-4 text-gray-600 text-sm">Yes. We review your HOA guidelines, provide detailed fence plans and specs, recommend compliant materials and styles, and can submit documentation on your behalf. Many Austin neighborhoods like Circle C, Steiner Ranch, and Westlake have strict HOA requirements that we navigate regularly.</div>
-                                </details>
-                                <details class="border border-gray-200 rounded-lg">
-                                    <summary class="px-5 py-4 cursor-pointer font-semibold text-buda-primary hover:text-buda-secondary transition-colors">What type of wood fence is best for Austin's climate?</summary>
-                                    <div class="px-5 pb-4 text-gray-600 text-sm">Western Red Cedar is the best wood choice for Austin's hot, humid climate. It naturally resists rot, insects, and warping. We pair cedar pickets with steel posts for maximum durability and longevity. Learn more in our <a href="/blog/wood-vs-metal-fence-austin" class="text-buda-secondary hover:underline font-medium">wood vs. metal fence comparison</a>.</div>
-                                </details>
-                            </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="/images/black-metal-fence-6ft-tall.webp" alt="Six-foot black metal fence installed for a Central Texas home" width="600" height="400" loading="lazy" decoding="async">
+                        <div class="service-card-body">
+                            <h3>Metal & Pool Fences</h3>
+                            <p>Wrought iron and aluminum for front yards, views and pools — designed to meet Austin's Safe Fencing rules and pool code.</p>
+                            <ul>
+                                <li><span aria-hidden="true">✓</span> Wrought iron & aluminum</li>
+                                <li><span aria-hidden="true">✓</span> Pool fences & gates</li>
+                                <li><span aria-hidden="true">✓</span> Flat-top, Safe Fencing designs</li>
+                                <li><span aria-hidden="true">✓</span> Powder-coated finish</li>
+                            </ul>
+                            <a href="/services/metal-fence-installation" class="card-link">Metal fence installation <span aria-hidden="true">→</span></a>
                         </div>
-
-                        <!-- Related Guides -->
-                        <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                            <h2 class="text-2xl font-bold text-buda-primary mb-2">Austin Fence Resources</h2>
-                            <p class="text-gray-600 mb-6">Everything you need to plan, price, and maintain your Austin fence project.</p>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <a href="/blog/fence-installation-cost-austin" class="flex items-start p-4 rounded-lg border border-gray-200 hover:border-buda-secondary hover:shadow-md transition-all group">
-                                    <span class="text-2xl mr-3" aria-hidden="true">💰</span>
-                                    <div>
-                                        <p class="font-semibold text-buda-primary group-hover:text-buda-secondary text-sm">2026 Austin Fence Pricing Guide</p>
-                                        <p class="text-xs text-gray-500 mt-1">Real local pricing — cedar, metal, gates & more</p>
-                                    </div>
-                                </a>
-                                <a href="/blog/austin-fence-permit-guide" class="flex items-start p-4 rounded-lg border border-gray-200 hover:border-buda-secondary hover:shadow-md transition-all group">
-                                    <span class="text-2xl mr-3" aria-hidden="true">📋</span>
-                                    <div>
-                                        <p class="font-semibold text-buda-primary group-hover:text-buda-secondary text-sm">Austin Fence Permit Guide</p>
-                                        <p class="text-xs text-gray-500 mt-1">When you need a permit and how to apply</p>
-                                    </div>
-                                </a>
-                                <a href="/blog/hoa-fence-approval-tips" class="flex items-start p-4 rounded-lg border border-gray-200 hover:border-buda-secondary hover:shadow-md transition-all group">
-                                    <span class="text-2xl mr-3" aria-hidden="true">🏘️</span>
-                                    <div>
-                                        <p class="font-semibold text-buda-primary group-hover:text-buda-secondary text-sm">HOA Fence Approval Tips</p>
-                                        <p class="text-xs text-gray-500 mt-1">How to get your fence approved fast</p>
-                                    </div>
-                                </a>
-                                <a href="/blog/wood-vs-metal-fence-austin" class="flex items-start p-4 rounded-lg border border-gray-200 hover:border-buda-secondary hover:shadow-md transition-all group">
-                                    <span class="text-2xl mr-3" aria-hidden="true">🌲</span>
-                                    <div>
-                                        <p class="font-semibold text-buda-primary group-hover:text-buda-secondary text-sm">Wood vs. Metal Fence for Austin</p>
-                                        <p class="text-xs text-gray-500 mt-1">Which is right for your yard?</p>
-                                    </div>
-                                </a>
-                                <a href="/blog/privacy-fence-styles-austin" class="flex items-start p-4 rounded-lg border border-gray-200 hover:border-buda-secondary hover:shadow-md transition-all group">
-                                    <span class="text-2xl mr-3" aria-hidden="true">🏠</span>
-                                    <div>
-                                        <p class="font-semibold text-buda-primary group-hover:text-buda-secondary text-sm">Top 10 Privacy Fence Styles</p>
-                                        <p class="text-xs text-gray-500 mt-1">Popular styles for Austin homes</p>
-                                    </div>
-                                </a>
-                                <a href="/blog/fence-maintenance-central-texas" class="flex items-start p-4 rounded-lg border border-gray-200 hover:border-buda-secondary hover:shadow-md transition-all group">
-                                    <span class="text-2xl mr-3" aria-hidden="true">🔧</span>
-                                    <div>
-                                        <p class="font-semibold text-buda-primary group-hover:text-buda-secondary text-sm">Central Texas Fence Maintenance</p>
-                                        <p class="text-xs text-gray-500 mt-1">Keep your fence looking great year-round</p>
-                                    </div>
-                                </a>
-                            </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="/images/black-vinyl-chainlink-backyard.webp" alt="Black vinyl-coated chain link fence in a backyard" width="600" height="400" loading="lazy" decoding="async">
+                        <div class="service-card-body">
+                            <h3>Chain Link Fences</h3>
+                            <p>The most affordable way to secure a yard, keep dogs in or mark a property line — galvanized or black vinyl-coated.</p>
+                            <ul>
+                                <li><span aria-hidden="true">✓</span> Galvanized or black vinyl</li>
+                                <li><span aria-hidden="true">✓</span> Walk and drive gates</li>
+                                <li><span aria-hidden="true">✓</span> Residential & commercial</li>
+                                <li><span aria-hidden="true">✓</span> Privacy slats available</li>
+                            </ul>
+                            <a href="/services/chain-link-fence-installation" class="card-link">Chain link fence installation <span aria-hidden="true">→</span></a>
                         </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="/images/cedar-fence-after.webp" alt="Cedar fence after repair and post replacement" width="600" height="400" loading="lazy" decoding="async">
+                        <div class="service-card-body">
+                            <h3>Fence Repair</h3>
+                            <p>Leaning sections, rotted posts, storm damage and sagging gates — fixed honestly, with repair-or-replace advice that fits the fence.</p>
+                            <ul>
+                                <li><span aria-hidden="true">✓</span> Post replacement, $175 per post</li>
+                                <li><span aria-hidden="true">✓</span> Discounts on multiple posts</li>
+                                <li><span aria-hidden="true">✓</span> Storm & tree damage</li>
+                                <li><span aria-hidden="true">✓</span> Gate repair & rehang</li>
+                            </ul>
+                            <a href="/services/fence-repair" class="card-link">Austin fence repair <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                </div>
+                <div style="text-align:center;margin-top:2rem;">
+                    <a href="/services" class="btn btn-primary">All Services, Including Deck Construction →</a>
+                </div>
+            </div>
+        </section>
 
+        <!-- ===== PRICES ===== -->
+        <section class="austin-prices" id="austin-prices" aria-labelledby="prices-heading">
+            <div class="container narrow">
+                <h2 id="prices-heading" class="section-heading">How Much Does a Fence Cost in Austin?</h2>
+                <p class="section-sub">These are our real 2026 prices for Austin jobs — the same rates we charge across our whole service area. Your written quote is based on your exact fence line.</p>
+                <div class="table-wrap">
+                    <table class="price-table">
+                        <caption class="sr-only">Buda Fence Company 2026 fence prices for Austin, TX</caption>
+                        <thead>
+                            <tr><th scope="col">Fence or job</th><th scope="col">Price</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Cedar privacy fence, wood posts</td><td>$30 per linear foot</td></tr>
+                            <tr><td>Cedar privacy fence, steel posts</td><td>$33 per linear foot</td></tr>
+                            <tr><td>Board-on-board cedar, steel posts</td><td>$42 per linear foot</td></tr>
+                            <tr><td>Horizontal cedar, steel posts</td><td>$39 per linear foot</td></tr>
+                            <tr><td>Walk gate, wood frame (4–5 ft)</td><td>$150</td></tr>
+                            <tr><td>Walk gate, welded metal frame (4 ft)</td><td>About $200</td></tr>
+                            <tr><td>Double drive gate (10 ft, manual)</td><td>$450–$600</td></tr>
+                            <tr><td>Fence post replacement</td><td>$175 per post</td></tr>
+                            <tr><td>Fence staining (labor + material)</td><td>$5–$6 per linear foot, $550 minimum</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="note"><strong>Example:</strong> a 150-foot cedar privacy fence with steel posts and one walk gate is about <strong>$5,100–$5,250</strong>. Old fence removal and haul-away, rocky ground and slopes are quoted with your job. Metal and chain link are quoted on site. <a href="/blog/fence-installation-cost-austin">Read the full Austin fence cost guide →</a></p>
+            </div>
+        </section>
+
+        <!-- ===== NEIGHBORHOODS ===== -->
+        <section class="areas-section" aria-labelledby="areas-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="areas-heading" class="section-heading">Austin Neighborhoods We Serve</h2>
+                    <p class="section-sub" style="margin:0 auto;">Austin's ground changes across town — expansive clay in the east, limestone to the west — and so does how we set posts.</p>
+                </div>
+                <div class="hood-grid">
+                    <div class="hood-card">
+                        <h3>South Austin</h3>
+                        <p class="hood-places">Circle C, Shady Hollow, Southpark Meadows, Slaughter Lane, Manchaca, Onion Creek</p>
+                        <p>Closest to our Buda base. Many of these neighborhoods have HOAs with architectural review, so we provide the style, height and material details your approval form asks for.</p>
                     </div>
+                    <div class="hood-card">
+                        <h3>Southwest Austin</h3>
+                        <p class="hood-places">Oak Hill, Travis Country, Barton Creek</p>
+                        <p>Hillside lots and limestone just under the topsoil. We step or rack fence panels to follow slopes and drill or jackhammer post holes when we hit rock.</p>
+                    </div>
+                    <div class="hood-card">
+                        <h3>Sunset Valley</h3>
+                        <p class="hood-places">Sunset Valley</p>
+                        <p>Its own city, surrounded by Austin, with its own rules. We check Sunset Valley's requirements before we build, not after.</p>
+                    </div>
+                    <div class="hood-card">
+                        <h3>Central Austin</h3>
+                        <p class="hood-places">South Congress, Bouldin, Zilker, Travis Heights, Hyde Park</p>
+                        <p>Older homes, alleys and tight side yards. Replacing more than half of an existing fence means the new fence must meet Austin's Safe Fencing rules, and we design it that way from the start.</p>
+                    </div>
+                    <div class="hood-card">
+                        <h3>East Austin</h3>
+                        <p class="hood-places">East Austin, Mueller, Govalle, Montopolis</p>
+                        <p>Blackland clay that swells when wet and shrinks in drought — hard on wood posts. Galvanized steel posts set in concrete keep the fence straight through the cycle.</p>
+                    </div>
+                    <div class="hood-card">
+                        <h3>Westlake & Lake Travis</h3>
+                        <p class="hood-places">West Lake Hills, Rollingwood, Bee Cave, Lakeway</p>
+                        <p>Separate cities, each with its own rules, plus HOAs. Rocky hillsides are routine for us: we drill or jackhammer through the limestone so posts are set properly.</p>
+                    </div>
+                </div>
+                <div class="area-note">
+                    <p><strong>Nearby:</strong> we also build fences in <a href="/service-areas/buda">Buda</a>, <a href="/service-areas/kyle">Kyle</a> and <a href="/service-areas/dripping-springs">Dripping Springs</a>. <a href="/contact">Not sure we cover your street? Ask us →</a></p>
+                </div>
+            </div>
+        </section>
 
-                    <!-- Sidebar -->
-                    <div class="md:col-span-1">
-                        <div class="bg-buda-primary text-white rounded-lg p-6 mb-6 sticky top-24">
-                            <h3 class="text-xl font-bold mb-4">Get Your Free Austin Estimate</h3>
-                            <p class="mb-4 text-gray-300">Call now or fill out our form for a free on-site estimate. We'll assess your property and provide a detailed quote — usually same day.</p>
-                            <a href="tel:5127107116" class="block bg-buda-secondary text-white text-center py-3 rounded-lg font-semibold mb-3 hover:bg-red-700 transition-colors">
-                                <span aria-hidden="true">📞</span> (512) 710-7116
-                            </a>
-                            <a href="/contact" class="block bg-white text-buda-primary text-center py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">Request Quote Online</a>
-                            <div class="mt-6 pt-6 border-t border-white/20">
-                                <h4 class="font-semibold mb-3">Why Choose Us?</h4>
-                                <ul class="space-y-2 text-sm text-gray-300">
-                                    <li><span aria-hidden="true">✓</span> 10+ Years in Austin</li>
-                                    <li><span aria-hidden="true">✓</span> 500+ Austin Fences Installed</li>
-                                    <li><span aria-hidden="true">✓</span> Same-Day Estimates</li>
-                                    <li><span aria-hidden="true">✓</span> HOA Approval Assistance</li>
-                                    <li><span aria-hidden="true">✓</span> 5-Year Workmanship Guarantee</li>
-                                    <li><span aria-hidden="true">✓</span> Licensed & Insured</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="bg-white rounded-lg shadow-md overflow-hidden">
-                            <img src="/images/texas-hill-country.webp" alt="Texas Hill Country landscape near Austin — Buda Fence Company service area" class="w-full h-48 object-cover" width="400" height="192" loading="lazy">
-                            <div class="p-6">
-                                <h3 class="text-lg font-semibold text-buda-primary mb-2">Serving All of Austin</h3>
-                                <p class="text-gray-600 text-sm">From downtown Austin to the surrounding suburbs, we provide professional fence installation throughout Travis County and beyond.</p>
-                            </div>
-                        </div>
+        <!-- ===== AUSTIN RULES ===== -->
+        <section class="austin-rules" aria-labelledby="rules-heading">
+            <div class="container narrow">
+                <h2 id="rules-heading" class="section-heading">Austin Fence Rules: Height, Permits and Safe Fencing</h2>
+                <p class="section-sub">The short version of the City of Austin's residential fence rules. We check them on every Austin job, and we pull the permit when one is needed.</p>
+                <div class="rules-grid">
+                    <div class="rule-card">
+                        <h3>How tall can a fence be?</h3>
+                        <p><strong>6 feet</strong> along a property line, measured from natural grade. <strong>7 feet</strong> is allowed where the ground changes by at least 1 foot along the fence. Up to <strong>8 feet</strong> is allowed only in limited cases, such as next to commercial property.</p>
+                    </div>
+                    <div class="rule-card">
+                        <h3>When is a permit required?</h3>
+                        <p>Any fence in a <strong>floodplain</strong>; any fence <strong>over 7 feet</strong>; and fences <strong>over 6 feet along a public street</strong>, which also need city authorization. Most backyard fences of 6 feet or less need no permit.</p>
+                    </div>
+                    <div class="rule-card">
+                        <h3>Safe Fencing rules</h3>
+                        <p>Residential fences built since July 31, 2023 can't have spikes above the top rail, pickets above the top rail spaced between 2 and 9 inches apart, razor wire, or barbed wire on top of a fence 6 feet or taller. Flat-top designs comply.</p>
+                    </div>
+                    <div class="rule-card">
+                        <h3>Corner lots, utilities and pools</h3>
+                        <p>A solid fence on a corner lot needs city approval so drivers can see. Fences can't block utility meters or wastewater cleanouts. Pool fences must meet Austin's pool code.</p>
+                    </div>
+                </div>
+                <p class="note">Source: <a href="https://www.austintexas.gov/development-services/fencing-regulations" rel="noopener" target="_blank">City of Austin Fencing Regulations</a>. HOA rules are separate and often stricter — see our <a href="/blog/austin-fence-permit-guide">Austin fence permit guide</a> and <a href="/blog/hoa-fence-approval-tips">HOA approval tips</a>. West Lake Hills, Rollingwood, Bee Cave, Lakeway and Sunset Valley set their own rules.</p>
+            </div>
+        </section>
+
+        <!-- ===== PROCESS ===== -->
+        <section class="materials-section" aria-labelledby="process-heading">
+            <div class="container">
+                <h2 id="process-heading" class="section-heading">How an Austin Fence Project Works</h2>
+                <p class="section-sub">From first call to final walkthrough, the same owner-run crew handles your fence.</p>
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <span class="material-tag tag-standard">Step 1</span>
+                        <div class="material-icon" aria-hidden="true">📏</div>
+                        <h3>Free on-site estimate</h3>
+                        <p>We walk and measure your fence line, talk through style, posts and gates, and give you a written quote — usually the same day.</p>
+                    </div>
+                    <div class="material-card">
+                        <span class="material-tag tag-standard">Step 2</span>
+                        <div class="material-icon" aria-hidden="true">📋</div>
+                        <h3>Approvals and scheduling</h3>
+                        <p>We check city and HOA rules, pull the permit if your fence needs one, and supply the specs for your HOA form. Then we set your install date.</p>
+                    </div>
+                    <div class="material-card">
+                        <span class="material-tag tag-standard">Step 3</span>
+                        <div class="material-icon" aria-hidden="true">🔨</div>
+                        <h3>Install day</h3>
+                        <p>Most yards are finished in one day. Posts are set in concrete, and if we hit rock we drill or jackhammer through it rather than shorten the hole.</p>
+                    </div>
+                    <div class="material-card">
+                        <span class="material-tag tag-standard">Step 4</span>
+                        <div class="material-icon" aria-hidden="true">🛡️</div>
+                        <h3>Walkthrough and warranty</h3>
+                        <p>We clean up, walk the finished fence with you and back it with a 5-year workmanship warranty. If something's wrong because of our work, we fix it free.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- CTA -->
-        <section class="bg-buda-secondary py-16">
-            <div class="max-w-4xl mx-auto px-4 text-center">
-                <h2 class="text-3xl font-bold text-white mb-4">Ready for Your New Austin Fence?</h2>
-                <p class="text-xl text-white/90 mb-8">Join hundreds of satisfied Austin homeowners. Get your free same-day estimate today!</p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="tel:5127107116" class="bg-white text-buda-secondary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
-                        <span aria-hidden="true">📞</span> Call (512) 710-7116
+        <!-- ===== RESOURCES ===== -->
+        <section class="resources-section" aria-labelledby="resources-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="resources-heading" class="section-heading">Planning a Fence in Austin?</h2>
+                    <p class="section-sub" style="margin:0 auto;">Guides written by your local contractor — prices, permits, HOAs and materials.</p>
+                </div>
+                <div class="resources-grid">
+                    <a href="/blog/fence-installation-cost-austin" class="resource-card">
+                        <span class="resource-icon" aria-hidden="true">💰</span>
+                        <div><h3>Austin Fence Cost Guide (2026)</h3><p>Real per-foot prices for cedar styles, gates, staining and post replacement.</p></div>
                     </a>
-                    <a href="/contact" class="bg-buda-primary text-white px-8 py-4 rounded-lg font-semibold hover:bg-slate-800 transition-colors">Schedule Your Free Estimate</a>
+                    <a href="/blog/austin-fence-permit-guide" class="resource-card">
+                        <span class="resource-icon" aria-hidden="true">📋</span>
+                        <div><h3>Austin Fence Permit Guide</h3><p>When the city requires a permit, and how to avoid delays.</p></div>
+                    </a>
+                    <a href="/blog/hoa-fence-approval-tips" class="resource-card">
+                        <span class="resource-icon" aria-hidden="true">🏘️</span>
+                        <div><h3>HOA Fence Approval Tips</h3><p>What to submit so your HOA says yes the first time.</p></div>
+                    </a>
+                    <a href="/blog/privacy-fence-styles-austin" class="resource-card">
+                        <span class="resource-icon" aria-hidden="true">🏠</span>
+                        <div><h3>Privacy Fence Styles</h3><p>Board-on-board, horizontal, shadowbox and more, with costs.</p></div>
+                    </a>
+                    <a href="/blog/wood-vs-metal-fence-austin" class="resource-card">
+                        <span class="resource-icon" aria-hidden="true">⚖️</span>
+                        <div><h3>Wood vs. Metal Fence</h3><p>Cost, privacy, upkeep and lifespan compared for Texas yards.</p></div>
+                    </a>
+                    <a href="/blog/cedar-vs-pine-fence-austin" class="resource-card">
+                        <span class="resource-icon" aria-hidden="true">🌲</span>
+                        <div><h3>Cedar vs. Pine Fence</h3><p>Why cedar holds up better in Austin's heat and humidity.</p></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FAQ ===== -->
+        <section class="faq-section" aria-labelledby="faq-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="faq-heading" class="section-heading">Austin Fence FAQ</h2>
+                    <p class="section-sub" style="margin:0 auto;">Straight answers to what Austin homeowners ask us most.</p>
+                </div>
+                <div class="faq-list">
+                    <details>
+                        <summary>How much does a fence cost in Austin, TX?</summary>
+                        <p>A Western Red Cedar privacy fence from Buda Fence Company costs <strong>$30 per linear foot with wood posts or $33 with steel posts</strong>. Board-on-board is $42 per foot and horizontal cedar is $39 per foot, both with steel posts. A typical 150-foot backyard with steel posts and one walk gate runs about $5,100–$5,250. See the <a href="/blog/fence-installation-cost-austin">full Austin cost guide</a>.</p>
+                    </details>
+                    <details>
+                        <summary>How tall can a fence be in Austin?</summary>
+                        <p>The City of Austin allows a <strong>6-foot</strong> fence along a property line, measured from natural grade. Where the ground changes by at least 1 foot along the fence, that section can be <strong>7 feet</strong>. Fences up to 8 feet are allowed only in limited cases, such as next to commercial property. Your HOA may set a lower limit.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need a permit to build a fence in Austin?</summary>
+                        <p>Most backyard fences of 6 feet or less do not need a City of Austin permit. You do need one if the fence is in a floodplain, is taller than 7 feet anywhere, or is taller than 6 feet along a public street. When your fence needs a permit, <strong>we pull it for you</strong>. Details are in our <a href="/blog/austin-fence-permit-guide">Austin fence permit guide</a>.</p>
+                    </details>
+                    <details>
+                        <summary>Who installs cedar fences in Austin?</summary>
+                        <p>Buda Fence Company installs <a href="/services/wood-fence-installation">Western Red Cedar fences</a> across South, Southwest, Central and East Austin, Sunset Valley, Westlake and Lake Travis. We build privacy, board-on-board and horizontal styles, recommend galvanized steel posts, and back every fence with a 5-year workmanship warranty.</p>
+                    </details>
+                    <details>
+                        <summary>Who does fence repair in Austin?</summary>
+                        <p>We do. Buda Fence Company <a href="/services/fence-repair">repairs fences in Austin</a> — rotted or leaning posts, storm and tree damage, broken pickets and sagging gates. Post replacement is $175 per post, with discounts when several posts are replaced at once. If replacing makes more sense than repairing, we'll tell you.</p>
+                    </details>
+                    <details>
+                        <summary>Can you build a fence on rocky ground in West Austin?</summary>
+                        <p>Yes. Southwest Austin, Westlake and the Lake Travis area often have limestone just below the surface. When we hit rock, we <strong>drill or jackhammer</strong> the post holes to the proper depth instead of setting posts short. Rock and steep slopes add work, so we account for them in your written quote.</p>
+                    </details>
+                    <details>
+                        <summary>What does Austin's Safe Fencing rule mean for my new fence?</summary>
+                        <p>For residential fences built since July 31, 2023, Austin prohibits spikes above the top rail, pickets above the top rail spaced between 2 and 9 inches apart, razor wire, and barbed wire on top of fences 6 feet or taller. If you replace more than half of an existing fence, the new fence must comply. Flat-top wood, metal and chain link designs meet the rule, and that's how we build in Austin.</p>
+                    </details>
+                    <details>
+                        <summary>Do you serve Westlake, Bee Cave, Lakeway and Sunset Valley?</summary>
+                        <p>Yes. We build fences in West Lake Hills, Rollingwood, Bee Cave, Lakeway and Sunset Valley. Each is its own city with its own fence rules, and many neighborhoods there have HOAs, so we check both before we build.</p>
+                    </details>
+                    <details>
+                        <summary>How soon can you install a fence in Austin?</summary>
+                        <p>We are typically booked about a month out. Smaller projects — 250 linear feet or less — can often be scheduled within 1–2 weeks. Most residential fences are installed in a single day. Call <a href="tel:5127107116">(512) 710-7116</a> to get on the schedule.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CTA ===== -->
+        <section class="cta-section" aria-labelledby="cta-heading">
+            <div class="container">
+                <h2 id="cta-heading">Get Your Free Austin Fence Estimate</h2>
+                <p>We'll measure your fence line, check your HOA and city rules, and hand you a written quote — usually the same day we visit.</p>
+                <div class="cta-urgency" role="note"><span aria-hidden="true">⏰</span> Typically booked 3–4 weeks out — smaller jobs can often fit in sooner</div>
+                <div class="cta-buttons">
+                    <a href="tel:5127107116" class="cta-btn-call"><span aria-hidden="true">📞</span> Call (512) 710-7116</a>
+                    <a href="/contact" class="cta-btn-quote">Schedule Free Estimate →</a>
                 </div>
             </div>
         </section>
     </main>
-
     <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12" role="contentinfo">
-        <div class="max-w-7xl mx-auto px-4">
-            <div class="grid md:grid-cols-4 gap-8">
+    <footer style="background:#111827;color:#fff;padding:3rem 0;" role="contentinfo">
+        <div class="container">
+            <div class="grid md:grid-cols-4 gap-8" style="margin-bottom:2rem;">
                 <div>
-                    <h3 class="text-lg font-semibold mb-4">Buda Fence Company</h3>
-                    <p class="text-gray-400 text-sm mb-4">Building Budaful fences for Austin homeowners since 2015. Quality craftsmanship, premium materials, exceptional service.</p>
-                    <p class="text-gray-400 text-sm">
-                        <strong>Phone:</strong> <a href="tel:5127107116" class="hover:text-white inline-block py-1">(512) 710-7116</a><br>
-                        <strong>Email:</strong> <a href="mailto:info@budafenceco.com" class="hover:text-white inline-block py-1">info@budafenceco.com</a>
-                    </p>
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" style="margin-bottom:1rem;" width="97" height="48" loading="lazy" decoding="async">
+                    <p style="color:#9ca3af;font-size:0.875rem;">Professional fence installation and repair in Austin, Buda, and Central Texas. Family-owned and operated since 2016.</p>
                 </div>
                 <div>
-                    <h3 class="text-lg font-semibold mb-4">Services</h3>
-                    <ul class="space-y-2 text-sm text-gray-400">
-                        <li><a href="/services/wood-fence-installation" class="hover:text-white">Wood Fences</a></li>
-                        <li><a href="/services/metal-fence-installation" class="hover:text-white">Metal Fences</a></li>
-                        <li><a href="/services/chain-link-fence-installation" class="hover:text-white">Chain Link Fences</a></li>
-                        <li><a href="/services/fence-repair" class="hover:text-white">Fence Repair</a></li>
-                        <li><a href="/services" class="hover:text-white">View All Services</a></li>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Contact Us</h3>
+                    <address style="color:#9ca3af;font-size:0.875rem;font-style:normal;">
+                        <p style="margin-bottom:.5rem;"><strong>Address:</strong><br>308 Wincliff Dr<br>Buda, TX 78610</p>
+                        <p style="margin-bottom:.5rem;"><strong>Phone:</strong> <a href="tel:+15127107116" style="color:#9ca3af;">(512) 710-7116</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@budafenceco.com" style="color:#9ca3af;">info@budafenceco.com</a></p>
+                    </address>
+                </div>
+                <div>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Our Services</h3>
+                    <ul aria-label="Our services" style="color:#9ca3af;font-size:0.875rem;display:grid;gap:.5rem;">
+                        <li><a href="/services/wood-fence-installation">Wood Fences</a></li>
+                        <li><a href="/services/metal-fence-installation">Metal Fences</a></li>
+                        <li><a href="/services/chain-link-fence-installation">Chain Link Fences</a></li>
+                        <li><a href="/services/fence-repair">Fence Repair</a></li>
+                        <li><a href="/services/deck-construction">Deck Construction</a></li>
+                        <li><a href="/services">View All Services</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h3 class="text-lg font-semibold mb-4">Service Areas</h3>
-                    <ul class="space-y-2 text-sm text-gray-400">
-                        <li><a href="/service-areas" class="hover:text-white">View All Service Areas</a></li>
-                        <li><a href="/service-areas/austin" class="text-white font-medium" aria-current="page">Austin, TX</a></li>
-                        <li><a href="/service-areas/buda" class="hover:text-white">Buda, TX</a></li>
-                        <li><a href="/service-areas/kyle" class="hover:text-white">Kyle, TX</a></li>
-                        <li><a href="/service-areas/dripping-springs" class="hover:text-white">Dripping Springs, TX</a></li>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Service Areas</h3>
+                    <ul aria-label="Service areas" style="color:#9ca3af;font-size:0.875rem;display:grid;gap:.5rem;">
+                        <li><a href="/service-areas">View All Service Areas</a></li>
+                        <li><a href="/service-areas/austin">Austin, TX</a></li>
+                        <li><a href="/service-areas/buda">Buda, TX</a></li>
+                        <li><a href="/service-areas/kyle">Kyle, TX</a></li>
+                        <li><a href="/service-areas/dripping-springs">Dripping Springs, TX</a></li>
                     </ul>
-                </div>
-                <div>
-                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
-                    <ul class="space-y-2 text-sm text-gray-400">
-                        <li><a href="/about" class="hover:text-white">About Us</a></li>
-                        <li><a href="/gallery" class="hover:text-white">Gallery</a></li>
-                        <li><a href="/blog" class="hover:text-white">Blog</a></li>
-                        <li><a href="/contact" class="hover:text-white">Contact Us</a></li>
-                    </ul>
+                    <h3 class="font-bold" style="margin-top:1.5rem;margin-bottom:.5rem;">Business Hours</h3>
+                    <p style="color:#9ca3af;font-size:0.875rem;">Mon–Fri: 6 AM – 6 PM<br>Saturday: 9 AM – 2 PM<br><span style="font-size:0.75rem;">(Emergency service available)</span></p>
                 </div>
             </div>
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-400">
-                <p>&copy; 2026 Buda Fence Company. All rights reserved. | Serving Austin, Buda, Kyle, Dripping Springs & Central Texas</p>
+            <div style="border-top:1px solid #374151;padding-top:2rem;text-align:center;">
+                <p style="color:#9ca3af;font-size:0.875rem;">&copy; <span id="copyright-year"></span> Buda Fence Company. All Rights Reserved. | <a href="/contact">Contact Us</a></p>
             </div>
         </div>
     </footer>
-
     <!-- Mobile CTA bar -->
     <div class="mobile-cta-bar" role="complementary" aria-label="Quick contact">
-        <a href="tel:5127107116" class="bg-buda-secondary text-white">
-            <span aria-hidden="true">📞</span> Call Now
-        </a>
-        <a href="/contact" class="bg-white text-buda-primary">
-            Free Estimate
-        </a>
+        <a href="tel:5127107116" class="cta-call"><span aria-hidden="true">📞</span> Call Now</a>
+        <a href="/contact" class="cta-quote">Free Estimate</a>
     </div>
-
     <script>
-        function toggleMobileMenu() {
-            const menu = document.getElementById('mobile-menu');
-            const button = document.querySelector('[aria-controls="mobile-menu"]');
-            menu.classList.toggle('active');
-            const isOpen = menu.classList.contains('active');
-            button.setAttribute('aria-expanded', isOpen);
-        }
-
-        function toggleMobileDropdown(id) {
-            const dropdown = document.getElementById(id);
-            const button = dropdown.previousElementSibling;
-            const svg = button.querySelector('svg');
-            const isHidden = dropdown.classList.contains('hidden');
-
-            dropdown.classList.toggle('hidden');
-            button.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
-
-            if (svg) {
-                svg.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
-            }
-        }
-
         document.addEventListener('DOMContentLoaded', function() {
-            const dropdowns = document.querySelectorAll('[data-dropdown]');
-
-            dropdowns.forEach(function(dropdown) {
-                const trigger = dropdown.querySelector('[data-dropdown-trigger]');
-                const menu = dropdown.querySelector('[data-dropdown-menu]');
-                const menuItems = menu.querySelectorAll('[role="menuitem"]');
-
-                trigger.addEventListener('keydown', function(e) {
+            var yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+            // Sticky header
+            var stickyHeader = document.getElementById('sticky-header');
+            if (stickyHeader) {
+                var scrollThreshold = 200;
+                window.addEventListener('scroll', function() {
+                    if (window.scrollY > scrollThreshold) {
+                        stickyHeader.classList.add('visible');
+                    } else {
+                        stickyHeader.classList.remove('visible');
+                    }
+                }, { passive: true });
+            }
+            // Mobile menu
+            var menuButton = document.getElementById('mobile-menu-button');
+            var mobileMenu = document.getElementById('mobile-menu');
+            if (menuButton && mobileMenu) {
+                menuButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    var isOpen = mobileMenu.classList.contains('active');
+                    if (isOpen) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    } else {
+                        mobileMenu.classList.add('active');
+                        menuButton.setAttribute('aria-expanded', 'true');
+                        document.body.style.overflow = 'hidden';
+                    }
+                });
+                mobileMenu.querySelectorAll('a').forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    });
+                });
+                document.addEventListener('click', function(e) {
+                    if (!mobileMenu.contains(e.target) && !menuButton.contains(e.target) && mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    }
+                });
+                document.addEventListener('keydown', function(e) {
+                    if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                        menuButton.focus();
+                    }
+                });
+            }
+            // Desktop dropdowns
+            document.querySelectorAll('.dropdown').forEach(function(dropdown) {
+                var btn = dropdown.querySelector('button');
+                var menu = dropdown.querySelector('.dropdown-menu');
+                if (!btn || !menu) return;
+                var menuItems = menu.querySelectorAll('[role="menuitem"]');
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    var isOpen = menu.classList.contains('active');
+                    closeAllDropdowns();
+                    if (!isOpen) {
+                        menu.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                    }
+                });
+                btn.addEventListener('keydown', function(e) {
                     if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
-                        const isOpen = menu.classList.contains('open');
+                        var isOpen = menu.classList.contains('active');
                         closeAllDropdowns();
                         if (!isOpen) {
-                            menu.classList.add('open');
-                            trigger.setAttribute('aria-expanded', 'true');
-                            menuItems[0].focus();
+                            menu.classList.add('active');
+                            btn.setAttribute('aria-expanded', 'true');
+                            if (menuItems.length) menuItems[0].focus();
                         }
                     }
                     if (e.key === 'ArrowDown') {
                         e.preventDefault();
-                        menu.classList.add('open');
-                        trigger.setAttribute('aria-expanded', 'true');
-                        menuItems[0].focus();
+                        menu.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                        if (menuItems.length) menuItems[0].focus();
                     }
                 });
-
                 menuItems.forEach(function(item, index) {
                     item.addEventListener('keydown', function(e) {
                         if (e.key === 'ArrowDown') {
@@ -859,36 +1089,38 @@
                         if (e.key === 'ArrowUp') {
                             e.preventDefault();
                             if (index > 0) menuItems[index - 1].focus();
-                            else trigger.focus();
+                            else btn.focus();
                         }
                         if (e.key === 'Escape') {
                             e.preventDefault();
-                            menu.classList.remove('open');
-                            trigger.setAttribute('aria-expanded', 'false');
-                            trigger.focus();
+                            menu.classList.remove('active');
+                            btn.setAttribute('aria-expanded', 'false');
+                            btn.focus();
                         }
                         if (e.key === 'Tab') {
-                            menu.classList.remove('open');
-                            trigger.setAttribute('aria-expanded', 'false');
+                            menu.classList.remove('active');
+                            btn.setAttribute('aria-expanded', 'false');
                         }
                     });
                 });
-            });
-
-            document.addEventListener('click', function(e) {
-                if (!e.target.closest('[data-dropdown]')) {
-                    closeAllDropdowns();
-                }
-            });
-
-            function closeAllDropdowns() {
-                document.querySelectorAll('[data-dropdown-menu]').forEach(function(m) {
-                    m.classList.remove('open');
+                document.addEventListener('click', function(e) {
+                    if (!dropdown.contains(e.target)) {
+                        menu.classList.remove('active');
+                        btn.setAttribute('aria-expanded', 'false');
+                    }
                 });
-                document.querySelectorAll('[data-dropdown-trigger]').forEach(function(t) {
-                    t.setAttribute('aria-expanded', 'false');
+            });
+            function closeAllDropdowns() {
+                document.querySelectorAll('.dropdown-menu.active').forEach(function(m) {
+                    m.classList.remove('active');
+                });
+                document.querySelectorAll('.dropdown button[aria-expanded="true"]').forEach(function(b) {
+                    b.setAttribute('aria-expanded', 'false');
                 });
             }
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeAllDropdowns();
+            });
         });
     </script>
   <!-- site-fix:start -->
@@ -917,55 +1149,5 @@
     })();
   </script>
   <!-- site-fix:end -->
-  <!-- site-nav-js:start -->
-  <script>
-    /* Menu bar behaviour — same as the homepage */
-    (function () {
-      var nav = document.querySelector('nav.site-nav');
-      if (!nav) return;
-      var btn = document.getElementById('sn-menu-button');
-      var menu = document.getElementById('sn-menu');
-      function fit() {
-        if (!menu.classList.contains('sn-open') || window.innerWidth >= 768) { menu.style.maxHeight = ''; menu.style.paddingBottom = ''; return; }
-        var top = Math.max(0, menu.getBoundingClientRect().top);
-        var bar = document.querySelector('.mobile-cta-bar');
-        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
-        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
-        menu.style.paddingBottom = (barH + 16) + 'px';
-      }
-      function setMenu(open) {
-        menu.classList.toggle('sn-open', open);
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        document.body.style.overflow = open ? 'hidden' : '';
-        setTimeout(fit, 0);
-      }
-      btn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); setMenu(!menu.classList.contains('sn-open')); });
-      menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
-      document.addEventListener('click', function (e) { if (menu.classList.contains('sn-open') && !menu.contains(e.target) && !btn.contains(e.target)) setMenu(false); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('sn-open')) { setMenu(false); btn.focus(); } });
-      window.addEventListener('resize', fit);
-      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
-
-      var dds = nav.querySelectorAll('.sn-dd');
-      function closeAll() { nav.querySelectorAll('.sn-dd-menu.sn-open').forEach(function (m) { m.classList.remove('sn-open'); }); nav.querySelectorAll('.sn-dd button').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); }
-      dds.forEach(function (dd) {
-        var b = dd.querySelector('button'), m = dd.querySelector('.sn-dd-menu'), items = m.querySelectorAll('a');
-        function open(focusFirst) { closeAll(); m.classList.add('sn-open'); b.setAttribute('aria-expanded', 'true'); if (focusFirst && items.length) items[0].focus(); }
-        b.addEventListener('click', function (e) { e.preventDefault(); if (m.classList.contains('sn-open')) closeAll(); else open(false); });
-        b.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.preventDefault(); open(true); } });
-        items.forEach(function (it, i) {
-          it.addEventListener('keydown', function (e) {
-            if (e.key === 'ArrowDown') { e.preventDefault(); if (i < items.length - 1) items[i + 1].focus(); }
-            if (e.key === 'ArrowUp') { e.preventDefault(); if (i > 0) items[i - 1].focus(); else b.focus(); }
-            if (e.key === 'Escape') { e.preventDefault(); closeAll(); b.focus(); }
-            if (e.key === 'Tab') closeAll();
-          });
-        });
-      });
-      document.addEventListener('click', function (e) { if (!nav.contains(e.target)) closeAll(); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
-    })();
-  </script>
-  <!-- site-nav-js:end -->
 </body>
 </html>
