@@ -3,89 +3,456 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNRJYMYZ44"></script>
+    <!-- Preconnect to GA (connection ready when script loads) -->
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <!-- Google Analytics — deferred until after first paint for mobile performance -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HNRJYMYZ44');
+      // Delay GA loading until browser is idle (after LCP)
+      function loadGA() {
+        var s = document.createElement('script');
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-HNRJYMYZ44';
+        s.async = true;
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-HNRJYMYZ44');
+      }
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadGA, { timeout: 3000 });
+      } else {
+        setTimeout(loadGA, 2000);
+      }
     </script>
-
-    <title>Fence Company Dripping Springs TX | Wood & Metal Fence Installation | Buda Fence Company</title>
-    <meta name="description" content="Professional fence installation in Dripping Springs, TX. Serving Headwaters, Caliterra, Belterra & Hill Country properties. Cedar, metal & ranch fencing. Large acreage specialists. Free estimates. Call (512) 710-7116.">
-    <meta name="keywords" content="fence company Dripping Springs TX, fence installation Dripping Springs, wood fence Dripping Springs, metal fence Dripping Springs, ranch fence Dripping Springs, Hill Country fence contractor, Headwaters fence, Caliterra fence">
+    <!-- Primary Meta Tags -->
+    <title>Fence Company Dripping Springs, TX | Ranch &amp; Home Fencing</title>
+    <meta name="description" content="Dripping Springs fence company for cedar and iron fences plus pipe, game, field wire and panel ranch fencing in Caliterra, Headwaters, Belterra and Driftwood.">
     <meta name="author" content="Buda Fence Company">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://budafenceco.com/service-areas/dripping-springs">
-    <meta name="theme-color" content="#1e293b">
-    <meta property="og:title" content="Fence Company Dripping Springs TX | Wood & Metal Fence Installation">
-    <meta property="og:description" content="Professional fence installation in Dripping Springs and the Texas Hill Country. Expert wood, metal & ranch fencing. Free estimates.">
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://budafenceco.com/service-areas/dripping-springs">
+    <meta property="og:title" content="Dripping Springs Fence Company &amp; Ranch Fencing | Buda Fence Company">
+    <meta property="og:description" content="Residential and ranch fencing across Dripping Springs and Driftwood. Free written estimates, 5-year workmanship warranty.">
     <meta property="og:image" content="https://budafenceco.com/images/dripping-springs-downtown.jpg">
-    <meta property="og:image:alt" content="Buda Fence Company — professional fence installation in Dripping Springs, TX">
+    <meta property="og:image:alt" content="Buda Fence Company — fence installation in Dripping Springs, TX">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Buda Fence Company">
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Fence Company Dripping Springs TX | Buda Fence Company">
-    <meta name="twitter:description" content="Professional fence installation in Dripping Springs. Cedar, metal & ranch fencing. Large acreage specialists.">
+    <meta name="twitter:title" content="Dripping Springs Fence Company &amp; Ranch Fencing | Buda Fence Company">
+    <meta name="twitter:description" content="Residential and ranch fencing across Dripping Springs and Driftwood. Free written estimates, 5-year workmanship warranty.">
     <meta name="twitter:image" content="https://budafenceco.com/images/dripping-springs-downtown.jpg">
+    <!-- Local SEO -->
     <meta name="geo.region" content="US-TX">
     <meta name="geo.placename" content="Dripping Springs, Texas">
-    <meta name="geo.position" content="30.1902;-98.0867">
-    <meta name="ICBM" content="30.1902, -98.0867">
+    <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-    <link rel="preconnect" href="https://www.googletagmanager.com">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'buda-primary': '#1e293b',
-                        'buda-secondary': '#dc2626',
-                    }
-                }
+    <!-- Preload hero image -->
+    <link rel="preload" href="/images/hero-section-640.webp" as="image" type="image/webp" fetchpriority="high">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; color: #1e293b; background-color: #f9fafb; overflow-x: hidden; }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; }
+        button { font-family: inherit; cursor: pointer; border: none; background: none; }
+        /* Brand colors */
+        /* Layout */
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+        /* Typography helpers */
+        .font-bold { font-weight: 700; }
+        ul { list-style: none; }
+        /* Accessibility */
+        a:focus, button:focus { outline: 2px solid #dc2626; outline-offset: 2px; }
+        .skip-link { position: absolute; top: -40px; left: 0; background: #dc2626; color: #fff; padding: 8px; z-index: 100; border-radius: 0 0 4px 0; }
+        .skip-link:focus { top: 0; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+        /* Buttons */
+        .btn { display: inline-block; padding: 1rem 2rem; border-radius: .5rem; font-weight: 600; text-align: center; transition: all .2s ease; cursor: pointer; }
+        .btn-primary { background-color: #dc2626; color: #fff; }
+        .btn-primary:hover { background-color: #b91c1c; }
+        /* ===== STICKY HEADER ===== */
+        .sticky-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: #ffffff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 0.75rem 0;
+            transform: translateY(-100%);
+            transition: transform 0.3s ease;
+        }
+        .sticky-header.visible { transform: translateY(0); }
+        .sticky-header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .sticky-header-phone {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #dc2626;
+            text-decoration: none;
+        }
+        .sticky-header-phone:hover { color: #b91c1c; }
+        @media (max-width: 767px) {
+            .sticky-header-phone { font-size: 1rem; }
+        }
+        /* Mobile header elements */
+        .mobile-only {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        @media(min-width:768px){
+            .mobile-only { display: none !important; }
+        }
+        /* ===== NAVIGATION ===== */
+        nav { background-color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1); position: sticky; top: 0; z-index: 50; }
+        nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; padding-bottom: 1rem; }
+        .desktop-nav { display: none; }
+        @media(min-width:768px){ .desktop-nav { display: flex; align-items: center; gap: 2rem; } }
+        .mobile-menu { display: none; background-color: #fff; border-top: 1px solid #e5e7eb; }
+        .mobile-menu.active { display: block; }
+        .dropdown { position: relative; }
+        .dropdown button { background: none !important; border: none !important; padding: 0 !important; margin: 0 !important; font: inherit !important; color: inherit !important; cursor: pointer; line-height: inherit !important; }
+        .dropdown-menu { position: absolute; top: 100%; left: 0; background-color: #fff; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); border-radius: .5rem; padding: .5rem 0; min-width: max-content; z-index: 50; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all .2s ease; }
+        .dropdown:hover .dropdown-menu, .dropdown-menu.active { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-menu a { display: block; padding: .5rem 1rem; white-space: nowrap; color: #374151; transition: background-color .2s ease; }
+        .dropdown-menu a:hover, .dropdown-menu a:focus { background-color: #f3f4f6; color: #dc2626; }
+        /* ===== HERO (HYBRID: SEO + CONVERSION) ===== */
+        .hero-bg {
+            background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-640.webp');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #fff;
+            padding: 4rem 1.5rem;
+        }
+        @media(min-width:640px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-960.webp'); } }
+        @media(min-width:768px){ .hero-bg { padding: 5rem 1.5rem; } }
+        @media(min-width:1024px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-1280.webp'); } }
+        @media(min-width:1280px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-1440.webp'); } }
+        .hero-inner { max-width: 1280px; margin: 0 auto; display: grid; gap: 3rem; align-items: center; }
+        @media(min-width:1024px){ .hero-inner { grid-template-columns: 1fr 1fr; } }
+        
+        .hero-badge { display: inline-flex; align-items: center; gap: .5rem; background: rgba(234,179,8,.15); border: 1px solid rgba(234,179,8,.4); color: #fde68a; font-size: .8125rem; font-weight: 600; padding: .375rem 1rem; border-radius: 9999px; margin-bottom: 1.25rem; }
+        .hero-h1 { font-size: 2.25rem; font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
+        @media(min-width:768px){ .hero-h1 { font-size: 3rem; } }
+        .hero-sub { font-size: 1.125rem; color: #e2e8f0; margin-bottom: 1.5rem; line-height: 1.6; }
+        
+        /* HUGE PHONE NUMBER - CONVERSION OPTIMIZED */
+        .hero-phone {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #dc2626;
+            background: #ffffff;
+            padding: 0.875rem 1.75rem;
+            border-radius: .5rem;
+            display: inline-block;
+            margin-bottom: 1.25rem;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all .2s ease;
+        }
+        .hero-phone:hover {
+            background: #fef2f2;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+            transform: translateY(-2px);
+        }
+        @media(min-width:768px){ .hero-phone { font-size: 2rem; } }
+        
+        /* SINGLE CTA - CONVERSION OPTIMIZED */
+        .hero-cta {
+            background: #dc2626;
+            color: #fff;
+            padding: 1rem 2.5rem;
+            border-radius: .5rem;
+            font-weight: 700;
+            font-size: 1.0625rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: background .2s;
+            border: 2px solid rgba(255,255,255,.3);
+            margin-bottom: 1.5rem;
+        }
+        .hero-cta:hover { background: #b91c1c; }
+        @media (max-width: 767px) {
+            .hero-cta {
+                display: block;
+                width: 100%;
+                max-width: 400px;
             }
         }
-    </script>
-    <style>
-        body { font-family: 'Montserrat', sans-serif; }
-        html, body { max-width: 100vw; overflow-x: hidden; }
-        .mobile-menu { display: none; }
-        .mobile-menu.active { display: block; }
-        .skip-link { position: absolute; top: -40px; left: 0; background: #dc2626; color: #fff; padding: 8px 16px; z-index: 100; text-decoration: none; transition: top .3s; }
-        .skip-link:focus { top: 0; }
-        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border-width: 0; }
-        .dropdown-menu-active { display: block !important; }
-        .resource-link { display: flex; align-items: flex-start; padding: 1rem; border-radius: .5rem; border: 1px solid #e5e7eb; text-decoration: none; transition: border-color .2s, box-shadow .2s; }
-        .resource-link:hover { border-color: #dc2626; box-shadow: 0 4px 6px -1px rgba(0,0,0,.1); }
+        .hero-trust { display: flex; flex-wrap: wrap; gap: .75rem; }
+        .hero-trust-item { display: flex; align-items: center; gap: .375rem; font-size: .8125rem; color: #cbd5e1; }
+        .hero-trust-item svg { width: 1rem; height: 1rem; color: #4ade80; flex-shrink: 0; }
+        /* SEO CONTENT PANEL - RESTORED */
+        .hero-panel { background: rgba(255,255,255,.08); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.15); border-radius: .75rem; padding: 2rem; }
+        @supports not (backdrop-filter:blur(8px)){ .hero-panel { background: rgba(255,255,255,.15); } }
+        /* Disable expensive blur on mobile for GPU performance */
+        @media(max-width:767px){ .hero-panel { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(30,41,59,.92); } }
+        .hero-panel h2 { font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 1.25rem; }
+        .hero-panel-item { display: flex; align-items: flex-start; gap: .875rem; margin-bottom: 1.125rem; }
+        .hero-panel-item:last-child { margin-bottom: 0; }
+        .hero-panel-icon { width: 2.25rem; height: 2.25rem; background: rgba(220,38,38,.2); border-radius: .375rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .hero-panel-icon svg { width: 1.25rem; height: 1.25rem; color: #fca5a5; }
+        .hero-panel-title { font-weight: 700; color: #fff; font-size: .9375rem; }
+        .hero-panel-desc { font-size: .8125rem; color: #94a3b8; margin-top: .1rem; }
+        /* ===== TRUST BADGES ===== */
+        .trust-badges {
+            background: #fff;
+            padding: 2rem 1.5rem;
+            border-bottom: 3px solid #dc2626;
+        }
+        .trust-badges-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            text-align: center;
+        }
+        @media(min-width:640px){ .trust-badges-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(min-width:1024px){ .trust-badges-grid { grid-template-columns: repeat(5, 1fr); } }
+        .trust-badge-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: .5rem;
+        }
+        .trust-badge-icon { font-size: 2rem; }
+        .trust-badge-text {
+            font-weight: 700;
+            color: #1e293b;
+            font-size: .9375rem;
+            line-height: 1.3;
+        }
+        /* ===== STATS BAR ===== */
+        /* Below-fold rendering optimization — skip layout/paint until scrolled into view */
+        .stats-bar, .quote-strip, .services-section, .materials-section, .areas-section, .reviews-section, .resources-section, .faq-section, .cta-section {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 500px;
+        }
+        .stats-bar { background: #dc2626; color: #fff; padding: 1.25rem 0; }
+        .stats-inner { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; text-align: center; }
+        @media(min-width:640px){ .stats-inner { grid-template-columns: repeat(4,1fr); } }
+        .stat-num { font-size: 1.75rem; font-weight: 700; }
+        .stat-lbl { font-size: .8125rem; opacity: .9; }
+        /* ===== QUOTE STRIP ===== */
+        .quote-strip { background: #1e293b; padding: 2.5rem 1.5rem; }
+        .quote-strip-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+        .quote-strip blockquote { font-size: 1.375rem; font-style: italic; color: #e2e8f0; line-height: 1.6; margin-bottom: 1rem; }
+        @media(min-width:768px){ .quote-strip blockquote { font-size: 1.625rem; } }
+        .quote-strip blockquote::before { content: '\201C'; font-size: 3rem; color: #dc2626; line-height: 0; vertical-align: -.5rem; margin-right: .25rem; }
+        .quote-strip blockquote::after { content: '\201D'; font-size: 3rem; color: #dc2626; line-height: 0; vertical-align: -.5rem; margin-left: .25rem; }
+        .quote-strip cite { color: #94a3b8; font-size: .9rem; font-style: normal; font-weight: 600; }
+        /* ===== SERVICES ===== */
+        .services-section { background: #fff; padding: 5rem 0; }
+        .section-heading { font-size: 2rem; font-weight: 700; color: #111827; margin-bottom: .5rem; }
+        .section-sub { font-size: 1.0625rem; color: #6b7280; max-width: 48rem; }
+        .services-grid { display: grid; gap: 1.5rem; }
+        @media(min-width:640px){ .services-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .services-grid { grid-template-columns: repeat(4,1fr); } }
+        .service-card { background: #fff; border-radius: .625rem; border: 2px solid #e5e7eb; overflow: hidden; transition: all .3s ease; display: flex; flex-direction: column; }
+        .service-card:hover { border-color: #dc2626; box-shadow: 0 12px 28px rgba(0,0,0,.12); transform: translateY(-3px); }
+        .service-card img { width: 100%; height: 13rem; object-fit: cover; }
+        .service-card-body { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+        .service-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: .625rem; }
+        .service-card p { color: #4b5563; font-size: .9rem; margin-bottom: 1rem; line-height: 1.55; flex: 1; }
+        .service-card ul { margin-bottom: 1.25rem; }
+        .service-card li { color: #374151; font-size: .85rem; padding: .2rem 0; }
+        .service-card a.card-link { color: #dc2626; font-weight: 600; font-size: .9rem; }
+        .service-card a.card-link:hover { text-decoration: underline; }
+        /* ===== MATERIALS ===== */
+        .materials-section { background: #1e293b; padding: 5rem 0; }
+        .materials-section .section-heading { color: #fff; }
+        .materials-section .section-sub { color: #94a3b8; }
+        .materials-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .materials-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .materials-grid { grid-template-columns: repeat(4,1fr); } }
+        .material-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: .625rem; padding: 1.5rem; transition: background .2s, border-color .2s; }
+        .material-card:hover { background: rgba(255,255,255,.1); border-color: rgba(220,38,38,.5); }
+        .material-tag { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: .2rem .625rem; border-radius: 9999px; margin-bottom: .75rem; }
+        .tag-standard { background: #166534; color: #bbf7d0; }
+        .tag-recommended { background: #1e40af; color: #bfdbfe; }
+        .material-icon { font-size: 2rem; margin-bottom: .75rem; }
+        .material-card h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: .5rem; }
+        .material-card p { font-size: .875rem; color: #94a3b8; line-height: 1.6; }
+        /* ===== SERVICE AREAS ===== */
+        .areas-section { background: #f9fafb; padding: 5rem 0; }
+        .areas-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .areas-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .areas-grid { grid-template-columns: repeat(4,1fr); } }
+        .area-card { background: #fff; border-radius: .625rem; box-shadow: 0 2px 8px rgba(0,0,0,.07); padding: 1.5rem; text-align: center; display: block; text-decoration: none; transition: box-shadow .2s, transform .2s; }
+        .area-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.12); transform: translateY(-2px); }
+        .area-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: .375rem; }
+        .area-card p { font-size: .875rem; color: #6b7280; margin-bottom: .75rem; }
+        .area-card span { color: #dc2626; font-weight: 600; font-size: .875rem; }
+        .area-note { background: #fff; border-radius: .5rem; box-shadow: 0 1px 4px rgba(0,0,0,.06); padding: 1.25rem 2rem; margin-top: 1.5rem; text-align: center; }
+        .area-note p { color: #374151; font-size: .9375rem; }
+        .area-note a { color: #dc2626; font-weight: 600; }
+        /* ===== REVIEWS ===== */
+        .reviews-section { background: #fff; padding: 5rem 0; }
+        .reviews-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:768px){ .reviews-grid { grid-template-columns: repeat(3,1fr); } }
+        .review-card { background: #f9fafb; border-radius: .625rem; padding: 1.75rem; border-left: 4px solid #dc2626; position: relative; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+        .review-badge { position: absolute; top: 1rem; right: 1rem; background: #f0fdf4; color: #15803d; font-size: .7rem; font-weight: 700; padding: .2rem .625rem; border-radius: 9999px; border: 1px solid #bbf7d0; }
+        .review-stars { color: #f59e0b; font-size: 1.1rem; letter-spacing: .1em; margin-bottom: .75rem; }
+        .review-text { color: #374151; font-size: .9375rem; line-height: 1.7; margin-bottom: 1rem; font-style: italic; }
+        .review-author { font-weight: 700; color: #1e293b; font-size: .9rem; }
+        .review-location { color: #6b7280; font-size: .8rem; }
+        .reviews-aggregate { text-align: center; margin-top: 2rem; }
+        .reviews-aggregate p { color: #6b7280; font-size: .9375rem; }
+        /* ===== BLOG RESOURCES ===== */
+        .resources-section { background: #f1f5f9; padding: 5rem 0; }
+        .resources-grid { display: grid; gap: 1rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .resources-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .resources-grid { grid-template-columns: repeat(3,1fr); } }
+        .resource-card { background: #fff; border: 1px solid #e5e7eb; border-radius: .5rem; padding: 1.25rem; display: flex; align-items: flex-start; gap: .875rem; transition: border-color .2s, box-shadow .2s; text-decoration: none; color: inherit; }
+        .resource-card:hover { border-color: #dc2626; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+        .resource-icon { font-size: 1.5rem; flex-shrink: 0; }
+        .resource-card h3 { font-size: .9rem; font-weight: 700; color: #1e293b; margin-bottom: .2rem; }
+        .resource-card p { font-size: .8rem; color: #6b7280; line-height: 1.4; }
+        /* ===== FAQ ===== */
+        .faq-section { background: #fff; padding: 5rem 0; }
+        .faq-list { max-width: 56rem; margin: 2.5rem auto 0; display: grid; gap: .75rem; }
+        details { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: .5rem; padding: 1.125rem; }
+        details[open] { border-color: #dc2626; background: #fff; }
+        summary { cursor: pointer; font-weight: 700; color: #111827; list-style: none; padding-right: 1.5rem; position: relative; font-size: 1rem; }
+        summary::-webkit-details-marker { display: none; }
+        summary::after { content: '+'; position: absolute; right: 0; top: 0; color: #dc2626; font-weight: 700; font-size: 1.25rem; line-height: 1; }
+        details[open] summary::after { content: '\2212'; }
+        details p { margin-top: .75rem; color: #374151; font-size: .9375rem; line-height: 1.7; }
+        details a { color: #dc2626; font-weight: 600; }
+        /* ===== CTA ===== */
+        .cta-section { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); padding: 5rem 0; text-align: center; }
+        .cta-section h2 { font-size: 2.25rem; font-weight: 700; color: #fff; margin-bottom: 1rem; }
+        .cta-section p { font-size: 1.0625rem; color: #e2e8f0; max-width: 42rem; margin: 0 auto 1rem; }
+        .cta-urgency { display: inline-block; background: rgba(220,38,38,.2); border: 1px solid rgba(220,38,38,.4); color: #fca5a5; font-size: .875rem; font-weight: 600; padding: .375rem 1.125rem; border-radius: 9999px; margin-bottom: 2rem; }
+        .cta-buttons { display: flex; flex-direction: column; gap: 1rem; justify-content: center; }
+        @media(min-width:640px){ .cta-buttons { flex-direction: row; } }
+        .cta-btn-call { background: #fff; color: #1e293b; padding: 1rem 2.25rem; border-radius: .375rem; font-weight: 700; font-size: 1.0625rem; text-decoration: none; transition: background .2s; }
+        .cta-btn-call:hover { background: #f3f4f6; }
+        .cta-btn-quote { background: #dc2626; color: #fff; padding: 1rem 2.25rem; border-radius: .375rem; font-weight: 700; font-size: 1.0625rem; text-decoration: none; transition: background .2s; border: 2px solid rgba(255,255,255,.25); }
+        .cta-btn-quote:hover { background: #b91c1c; }
+        /* Mobile CTA bar */
         .mobile-cta-bar { display: none; }
         @media (max-width: 767px) {
-            .mobile-cta-bar { display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50; background: #1e293b; padding: 10px 16px; gap: 10px; box-shadow: 0 -4px 12px rgba(0,0,0,.2); }
-            .mobile-cta-bar a { flex: 1; text-align: center; padding: 12px 8px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; }
+            .mobile-cta-bar {
+                display: flex;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 50;
+                background: #1e293b;
+                padding: 10px 16px;
+                gap: 10px;
+                box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+            }
+            .mobile-cta-bar a {
+                flex: 1;
+                text-align: center;
+                padding: 12px 8px;
+                border-radius: 8px;
+                font-weight: 600;
+                font-size: 15px;
+                text-decoration: none;
+            }
             .mobile-cta-bar .cta-call { background: #dc2626; color: #fff; }
             .mobile-cta-bar .cta-quote { background: #fff; color: #1e293b; }
-            footer { padding-bottom: 80px !important; }
+            footer { padding-bottom: 80px; }
         }
+        /* Responsive */
+        @media(max-width:767px){ .md\:hidden { display: block !important; } .mobile-menu.active { display: block; } }
+        @media(min-width:768px){ .md\:flex { display: flex; } .md\:hidden { display: none; } }
+        .grid { display: grid; gap: 2rem; }
+        @media(min-width:768px){ .md\:grid-cols-4 { grid-template-columns: repeat(4,1fr); } }
+        .h-12 { height: 3rem; }
+        .w-auto { width: auto; }
+        .gap-8 { gap: 2rem; }
+    
+        /* ===== CITY PAGE ===== */
+        .crumbs { font-size: .875rem; color: #cbd5e1; margin-bottom: .75rem; }
+        .crumbs a { color: #e2e8f0; text-decoration: underline; text-underline-offset: 2px; }
+        .crumbs a:hover { color: #fff; }
+        .hero-panel-desc a { color: #fca5a5; text-decoration: underline; }
+        .container.narrow { max-width: 56rem; }
+        .austin-intro, .city-intro { background: #fff; padding: 4rem 0 3rem; }
+        .austin-intro p, .city-intro p { font-size: 1.0625rem; color: #334155; margin-top: 1rem; line-height: 1.75; }
+        .austin-intro .section-heading, .city-intro .section-heading { text-align: left; }
+        .austin-prices, .city-prices { background: #fff; padding: 4.5rem 0; }
+        .austin-prices .section-sub, .austin-rules .section-sub, .city-prices .section-sub, .city-rules .section-sub { margin-bottom: 1.75rem; }
+        .table-wrap { overflow-x: auto; border: 1px solid #e5e7eb; border-radius: .625rem; }
+        .price-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+        .price-table th { background: #1e293b; color: #fff; text-align: left; padding: .85rem 1rem; font-weight: 600; }
+        .price-table td { padding: .8rem 1rem; border-top: 1px solid #e5e7eb; color: #1e293b; }
+        .price-table td:last-child { font-weight: 600; white-space: nowrap; }
+        .price-table tbody tr:nth-child(even) { background: #f9fafb; }
+        @media (max-width: 480px) { .price-table td:last-child { white-space: normal; } .price-table td, .price-table th { padding: .7rem .75rem; } }
+        .note { margin-top: 1.25rem; color: #334155; font-size: .975rem; line-height: 1.7; }
+        .note a, .austin-intro a, .city-intro a, .rule-card a { color: #dc2626; font-weight: 600; }
+        .hood-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media (min-width: 640px) { .hood-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .hood-grid { grid-template-columns: repeat(3, 1fr); } }
+        .hood-card { background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.5rem; }
+        .hood-card h3 { font-size: 1.2rem; font-weight: 700; color: #1e293b; }
+        .hood-card .hood-places { color: #dc2626; font-weight: 600; font-size: .9rem; margin: .35rem 0 .6rem; }
+        .hood-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .austin-rules, .city-rules { background: #f9fafb; padding: 4.5rem 0; }
+        .rules-grid { display: grid; gap: 1.25rem; }
+        @media (min-width: 768px) { .rules-grid { grid-template-columns: repeat(2, 1fr); } }
+        .rule-card { background: #fff; border: 1px solid #e5e7eb; border-left: 4px solid #dc2626; border-radius: .5rem; padding: 1.25rem 1.35rem; }
+        .rule-card h3 { font-size: 1.1rem; font-weight: 700; color: #1e293b; margin-bottom: .4rem; }
+        .rule-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .resources-grid .resource-card h3 { margin: 0; }
+        .projects-section { background: #f9fafb; padding: 5rem 0; }
+        .projects-grid { display: grid; gap: 1.5rem; margin-top: 2.5rem; }
+        @media (min-width: 640px) { .projects-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .projects-grid { grid-template-columns: repeat(3, 1fr); } }
+        .project-card { margin: 0; background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; overflow: hidden; display: flex; flex-direction: column; }
+        .project-card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+        .project-card figcaption { padding: 1.25rem 1.35rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+        .project-card .project-place { color: #dc2626; font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+        .project-card h3 { font-size: 1.15rem; font-weight: 700; color: #1e293b; margin: .3rem 0 .5rem; }
+        .project-card p { color: #475569; font-size: .95rem; line-height: 1.6; }
+        .project-tags { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; margin: .9rem 0 1rem; padding: 0; }
+        .project-tags li { background: #f1f5f9; color: #334155; font-size: .8rem; font-weight: 600; padding: .25rem .6rem; border-radius: 999px; }
+        .project-card .card-link { margin-top: auto; color: #dc2626; font-weight: 600; }
+        .ranch-list { display: grid; gap: 1rem; margin-top: 1.5rem; }
+        @media (min-width: 768px) { .ranch-list { grid-template-columns: repeat(2, 1fr); } }
+        .ranch-item { background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.25rem 1.35rem; }
+        .ranch-item h3 { font-size: 1.1rem; font-weight: 700; color: #1e293b; margin-bottom: .35rem; }
+        .ranch-item p { color: #475569; font-size: .95rem; line-height: 1.65; }
     </style>
-
+    <!-- LocalBusiness Schema (identical to homepage) -->
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"LocalBusiness","name":"Buda Fence Company","image":"https://budafenceco.com/images/buda-fence-logo.webp","url":"https://budafenceco.com/service-areas/dripping-springs","telephone":"(512) 710-7116","email":"info@budafenceco.com","foundingDate":"2015","address":{"@type":"PostalAddress","addressLocality":"Dripping Springs","addressRegion":"TX","postalCode":"78620","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":30.1902,"longitude":-98.0867},"areaServed":{"@type":"City","name":"Dripping Springs","sameAs":"https://en.wikipedia.org/wiki/Dripping_Springs,_Texas"},"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"06:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"14:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"122"}}
+    {"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://budafenceco.com/#organization", "name": "Buda Fence Company", "alternateName": "Buda Fence Co", "description": "Professional fence installation and repair in Austin, Buda, Kyle, and Central Texas. Western Red Cedar, steel posts, 5-year workmanship warranty. Family-owned since 2016.", "image": "https://budafenceco.com/images/buda-fence-logo.webp", "logo": "https://budafenceco.com/images/buda-fence-logo.webp", "url": "https://budafenceco.com", "telephone": "+1-512-710-7116", "email": "info@budafenceco.com", "foundingDate": "2016", "founder": {"@type": "Person", "name": "William Espich"}, "address": {"@type": "PostalAddress", "streetAddress": "308 Wincliff Dr", "addressLocality": "Buda", "addressRegion": "TX", "postalCode": "78610", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "30.09939", "longitude": "-97.86756"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "06:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}], "priceRange": "$$", "areaServed": [{"@type": "City", "name": "Austin", "sameAs": "https://en.wikipedia.org/wiki/Austin,_Texas"}, {"@type": "City", "name": "Buda", "sameAs": "https://en.wikipedia.org/wiki/Buda,_Texas"}, {"@type": "City", "name": "Kyle", "sameAs": "https://en.wikipedia.org/wiki/Kyle,_Texas"}, {"@type": "City", "name": "Dripping Springs", "sameAs": "https://en.wikipedia.org/wiki/Dripping_Springs,_Texas"}, {"@type": "City", "name": "San Marcos"}, {"@type": "City", "name": "Wimberley"}, {"@type": "City", "name": "New Braunfels"}], "sameAs": ["https://www.facebook.com/budafenceco", "https://www.google.com/maps/place/Buda+Fence+Company"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Fence Installation Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wood Fence Installation", "description": "Premium Western Red Cedar fence installation with steel posts"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal Fence Installation", "description": "Wrought iron and aluminum fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chain Link Fence Installation", "description": "Galvanized and vinyl-coated chain link fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence Repair", "description": "Storm damage repair, post replacement, gate repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deck Construction", "description": "Custom deck building and construction services"}}]}}
     </script>
+    <!-- Dripping Springs Service Schema -->
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Service","serviceType":"Fence Installation","provider":{"@type":"LocalBusiness","name":"Buda Fence Company"},"areaServed":{"@type":"City","name":"Dripping Springs","containedInPlace":{"@type":"State","name":"Texas"}},"description":"Professional fence installation services in Dripping Springs, TX including cedar privacy fences, metal fences, ranch fencing, and large acreage properties."}
+    {"@context": "https://schema.org", "@type": "Service", "@id": "https://budafenceco.com/service-areas/dripping-springs#service", "name": "Fence installation and ranch fencing in Dripping Springs, TX", "serviceType": "Fence installation", "url": "https://budafenceco.com/service-areas/dripping-springs", "provider": {"@id": "https://budafenceco.com/#organization"}, "areaServed": [{"@type": "City", "name": "Dripping Springs", "sameAs": "https://en.wikipedia.org/wiki/Dripping_Springs,_Texas"}, {"@type": "Place", "name": "Driftwood, TX"}, {"@type": "Place", "name": "Caliterra, Dripping Springs, TX"}, {"@type": "Place", "name": "Headwaters, Dripping Springs, TX"}, {"@type": "Place", "name": "Belterra, Dripping Springs, TX"}, {"@type": "Place", "name": "Highpointe, Dripping Springs, TX"}, {"@type": "Place", "name": "Rim Rock, Dripping Springs, TX"}, {"@type": "Place", "name": "Sawyer Ranch, Dripping Springs, TX"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Dripping Springs fence services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cedar privacy fence installation"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "30.00", "priceCurrency": "USD", "unitText": "linear foot"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cedar privacy fence with steel posts"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "33.00", "priceCurrency": "USD", "unitText": "linear foot"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence post replacement"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "175.00", "priceCurrency": "USD", "unitText": "post"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence staining"}, "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "5.00", "maxPrice": "6.00", "priceCurrency": "USD", "unitText": "linear foot"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chain link fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pipe fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Game and deer fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Field fence and wire fencing"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cattle and bull panel fencing"}}]}}
     </script>
-    <!-- FIXED: Removed trailing slash from service-areas in breadcrumb schema -->
+    <!-- WebPage Schema -->
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://budafenceco.com/"},{"@type":"ListItem","position":2,"name":"Service Areas","item":"https://budafenceco.com/service-areas"},{"@type":"ListItem","position":3,"name":"Dripping Springs","item":"https://budafenceco.com/service-areas/dripping-springs"}]}
+    {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://budafenceco.com/service-areas/dripping-springs#webpage", "url": "https://budafenceco.com/service-areas/dripping-springs", "name": "Fence Company Dripping Springs, TX | Ranch & Home Fencing", "description": "Dripping Springs fence company for cedar and iron fences plus pipe, game, field wire and panel ranch fencing in Caliterra, Headwaters, Belterra and Driftwood.", "about": {"@id": "https://budafenceco.com/service-areas/dripping-springs#service"}, "isPartOf": {"@type": "WebSite", "name": "Buda Fence Company", "url": "https://budafenceco.com"}, "dateModified": "2026-12-01", "inLanguage": "en-US"}
+    </script>
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a fence cost in Dripping Springs, TX?", "acceptedAnswer": {"@type": "Answer", "text": "A Western Red Cedar privacy fence from Buda Fence Company costs $30 per linear foot with wood posts or $33 with steel posts in Dripping Springs. Board-on-board is $42 per foot and horizontal cedar is $39 per foot, both with steel posts. A typical 150-foot backyard with steel posts and one walk gate runs about $5,100–$5,250. See the full fence cost guide."}}, {"@type": "Question", "name": "Do you build ranch fencing near Dripping Springs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We build pipe fence, game and deer fence, field fence and wire (including no-climb, goat and barbed wire on T-posts or wood posts), and cattle and bull panel fences on acreage around Dripping Springs and Driftwood. Ranch fencing is quoted after we walk the line."}}, {"@type": "Question", "name": "What's the best fence to keep deer out?", "acceptedAnswer": {"@type": "Answer", "text": "A tall high-tensile game fence is the dependable way to keep deer out of a garden, orchard or yard in the Hill Country. Deer clear standard 4–6 foot fences easily. We'll recommend the height and layout for your property at the estimate."}}, {"@type": "Question", "name": "Can you build a fence on rocky Hill Country ground?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Much of Dripping Springs has limestone just below the surface. When we hit rock, we drill or jackhammer the post holes to the proper depth and set posts in concrete, rather than shortening the hole. Rock and slopes are accounted for in your written quote."}}, {"@type": "Question", "name": "Do I need a permit for a fence in Dripping Springs?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on where the property is. Inside city limits and in some ETJ subdivisions, the city's building rules apply; many HOAs require their own approval; rural county acreage usually follows deed restrictions instead. We check which rules apply to your address and pull a permit when one is required."}}, {"@type": "Question", "name": "Do you serve Driftwood?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We build residential and ranch fences in Driftwood and along FM 150 and FM 1826, as well as Dripping Springs, Buda and Kyle."}}, {"@type": "Question", "name": "Wood or metal for a Hill Country home?", "acceptedAnswer": {"@type": "Answer", "text": "Cedar gives privacy and a warm look; iron or aluminum keeps the view open and needs almost no upkeep. Many Dripping Springs homes use metal facing the view and cedar along the sides. See wood vs. metal."}}, {"@type": "Question", "name": "How soon can you install a fence in Dripping Springs?", "acceptedAnswer": {"@type": "Answer", "text": "We are typically booked about a month out. Smaller projects — 250 linear feet or less — can often be scheduled within 1–2 weeks. Most residential fences are installed in a single day. Call (512) 710-7116 to get on the schedule."}}]}
+    </script>
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://budafenceco.com/"}, {"@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://budafenceco.com/service-areas"}, {"@type": "ListItem", "position": 3, "name": "Dripping Springs, TX", "item": "https://budafenceco.com/service-areas/dripping-springs"}]}
     </script>
   <!-- site-fix:start -->
   <style>
@@ -100,413 +467,534 @@
     }
   </style>
   <!-- site-fix:end -->
-  <!-- site-nav-css:start -->
-  <style>
-    /* Menu bar — identical to the homepage on every page */
-    html { overflow-x: visible !important; } /* lets the bar stay pinned (page sideways-scroll is still blocked by body) */
-    nav.site-nav { background-color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1); position: -webkit-sticky; position: sticky; top: 0; z-index: 90; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #1e293b; text-align: left; letter-spacing: normal; }
-    nav.site-nav *, nav.site-nav *::before, nav.site-nav *::after { box-sizing: border-box; margin: 0; padding: 0; max-width: none; }
-    nav.site-nav a { text-decoration: none; color: inherit; }
-    nav.site-nav img { max-width: 100%; height: auto; display: block; }
-    nav.site-nav svg { display: inline; vertical-align: baseline; }
-    nav.site-nav button { font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; border: none; background: none; text-transform: none; -webkit-appearance: none; appearance: none; }
-    nav.site-nav #sn-menu-button { font-size: 13.3333px; line-height: normal; } /* same box as the homepage button */
-    nav.site-nav p { font-size: inherit; line-height: inherit; }
-    nav.site-nav .sn-wrap { max-width: 1280px; margin: 0 auto; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
-    nav.site-nav .sn-desktop { display: none; }
-    @media (min-width: 768px) { nav.site-nav .sn-desktop { display: flex; align-items: center; gap: 2rem; } }
-    nav.site-nav .sn-mobile-only { display: flex; align-items: center; gap: 0.5rem; }
-    @media (min-width: 768px) { nav.site-nav .sn-mobile-only { display: none !important; } }
-    nav.site-nav .sn-dd { position: relative; }
-    nav.site-nav .sn-dd button { padding: 0; margin: 0; }
-    nav.site-nav .sn-dd-menu { position: absolute; top: 100%; left: 0; background-color: #fff; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); border-radius: .5rem; padding: .5rem 0; min-width: max-content; z-index: 50; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all .2s ease; }
-    nav.site-nav .sn-dd:hover .sn-dd-menu, nav.site-nav .sn-dd-menu.sn-open { opacity: 1; visibility: visible; transform: translateY(0); }
-    nav.site-nav .sn-dd-menu a { display: block; padding: .5rem 1rem; white-space: nowrap; color: #374151; transition: background-color .2s ease; }
-    nav.site-nav .sn-dd-menu a:hover, nav.site-nav .sn-dd-menu a:focus { background-color: #f3f4f6; color: #dc2626; }
-    nav.site-nav .sn-mobile-menu { display: none; background-color: #fff; border-top: 1px solid #e5e7eb; }
-    nav.site-nav .sn-mobile-menu.sn-open { display: block; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
-    @media (min-width: 768px) { nav.site-nav .sn-mobile-menu { display: none !important; } }
-  </style>
-  <!-- site-nav-css:end -->
+
 </head>
-<body class="bg-gray-50">
+<body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <!-- site-nav:start (same menu bar as the homepage) -->
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="sn-wrap">
-      <div style="display:flex;align-items:center;">
-        <a href="/" aria-label="Buda Fence Company Home">
-          <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" style="height:3rem;width:auto;" width="97" height="48" loading="eager">
-        </a>
-      </div>
-      <div class="sn-desktop">
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/">Home</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/about">About</a>
-        <div class="sn-dd">
-          <button style="color:#374151;font-weight:500;" aria-haspopup="true" aria-expanded="false">Services <span aria-hidden="true">▾</span></button>
-          <div class="sn-dd-menu" role="menu">
-            <a href="/services" role="menuitem" style="font-weight:600;">All Services</a>
-            <a href="/services/deck-construction" role="menuitem">Deck Construction</a>
-            <a href="/services/wood-fence-installation" role="menuitem">Wood Fence Installation</a>
-            <a href="/services/metal-fence-installation" role="menuitem">Metal Fence Installation</a>
-            <a href="/services/chain-link-fence-installation" role="menuitem">Chain Link Fence Installation</a>
-            <a href="/services/fence-repair" role="menuitem">Fence Repair</a>
-          </div>
+    <!-- STICKY HEADER -->
+    <div class="sticky-header" id="sticky-header">
+        <div class="sticky-header-inner">
+            <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" style="height:2.5rem;width:auto;" width="97" height="48" loading="eager">
+            <a href="tel:5127107116" class="sticky-header-phone">📞 (512) 710-7116</a>
+            <a href="/contact" class="btn btn-primary" style="padding:0.75rem 1.5rem;">Free Estimate</a>
         </div>
-        <div class="sn-dd">
-          <button style="color:#dc2626;font-weight:500;" aria-haspopup="true" aria-expanded="false">Service Areas <span aria-hidden="true">▾</span></button>
-          <div class="sn-dd-menu" role="menu">
-            <a href="/service-areas" role="menuitem" style="color:#dc2626;font-weight:600;">All Service Areas</a>
-            <a href="/service-areas/austin" role="menuitem">Austin</a>
-            <a href="/service-areas/buda" role="menuitem">Buda</a>
-            <a href="/service-areas/kyle" role="menuitem">Kyle</a>
-            <a href="/service-areas/dripping-springs" role="menuitem" aria-current="page" style="color:#dc2626;">Dripping Springs</a>
-          </div>
-        </div>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/gallery">Gallery</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/blog">Blog</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/contact">Contact</a>
-      </div>
-      <div class="sn-desktop">
-        <a href="tel:5127107116" style="color:#1e293b;font-weight:600;">(512) 710-7116</a>
-        <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.375rem;font-weight:600;">Free Quote</a>
-      </div>
-      <div class="sn-mobile-only">
-        <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.25rem;font-size:0.875rem;font-weight:600;">Free Quote</a>
-        <button id="sn-menu-button" style="padding:0.5rem;" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="sn-menu">
-          <svg style="width:1.5rem;height:1.5rem;color:#374151;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-        </button>
-      </div>
     </div>
-    <div id="sn-menu" class="sn-mobile-menu" role="menu">
-      <div style="padding:0.5rem;">
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/" role="menuitem">Home</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/about" role="menuitem">About</a>
-        <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Services">
-          <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Services</p>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services" role="menuitem">All Services</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/deck-construction" role="menuitem">Deck Construction</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/wood-fence-installation" role="menuitem">Wood Fence</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/metal-fence-installation" role="menuitem">Metal Fence</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/chain-link-fence-installation" role="menuitem">Chain Link</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/fence-repair" role="menuitem">Fence Repair</a>
-        </div>
-        <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Service Areas">
-          <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Service Areas</p>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/service-areas" role="menuitem">All Service Areas</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/austin" role="menuitem">Austin</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/buda" role="menuitem">Buda</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/kyle" role="menuitem">Kyle</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;" href="/service-areas/dripping-springs" role="menuitem" aria-current="page">Dripping Springs</a>
-        </div>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/gallery" role="menuitem">Gallery</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/blog" role="menuitem">Blog</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/contact" role="menuitem">Contact</a>
-        <div style="border-top:1px solid #e5e7eb;padding:0.5rem 0.75rem;margin-top:0.5rem;">
-          <a href="tel:5127107116" style="display:block;padding:0.5rem 0;color:#dc2626;font-weight:600;">(512) 710-7116</a>
-        </div>
-      </div>
-    </div>
-  </nav>
-  <!-- site-nav:end -->
-
-    <section class="relative bg-buda-primary text-white py-20" role="banner">
-        <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('/images/hill-country-road-scenic.jpg');"></div>
-        <div class="relative max-w-7xl mx-auto px-4 text-center">
-            <div class="inline-block bg-green-700 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4"><span aria-hidden="true">🏔️</span> Gateway to the Texas Hill Country</div>
-            <h1 class="text-4xl md:text-5xl font-bold mb-4">Fence Company in Dripping Springs, TX</h1>
-            <p class="text-xl mb-4 max-w-3xl mx-auto">Premium fence installation for Hill Country properties. From master-planned communities to sprawling ranches, we build fences that complement the natural beauty of Dripping Springs.</p>
-            <p class="text-lg text-green-300 mb-8">Large acreage specialists <span aria-hidden="true">•</span> Ranch & residential fencing <span aria-hidden="true">•</span> HOA approval assistance</p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="tel:5127107116" class="bg-buda-secondary hover:bg-red-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition"><span aria-hidden="true">📞</span> Call (512) 710-7116</a>
-                <a class="bg-white hover:bg-gray-100 text-buda-primary font-bold py-3 px-8 rounded-lg text-lg transition" href="/contact">Get Free Estimate</a>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div style="display:flex;align-items:center;">
+                <a href="/" aria-label="Buda Fence Company Home">
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" width="97" height="48" loading="eager">
+                </a>
             </div>
-        </div>
-    </section>
-
-    <section class="bg-white py-8 border-b">
-        <div class="max-w-6xl mx-auto px-4">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                <div><div class="text-3xl font-bold text-buda-primary">300+</div><div class="text-gray-600">Hill Country Fences</div></div>
-                <div><div class="text-3xl font-bold text-buda-primary">10+</div><div class="text-gray-600">Years Experience</div></div>
-                <div><div class="text-3xl font-bold text-buda-primary">4.9<span aria-hidden="true">★</span></div><div class="text-gray-600">Google Rating</div></div>
-                <div><div class="text-3xl font-bold text-buda-primary">$1M</div><div class="text-gray-600">Insurance Coverage</div></div>
-            </div>
-        </div>
-    </section>
-
-    <main id="main-content" role="main">
-    <section class="py-16">
-        <div class="max-w-7xl mx-auto px-4">
-            <div class="grid lg:grid-cols-3 gap-12">
-                <div class="lg:col-span-2">
-
-                    <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
-                        <h2 class="text-3xl font-bold text-buda-primary mb-6">Hill Country Fence Specialists</h2>
-                        <p class="text-gray-700 mb-4">Dripping Springs is known as the "Gateway to the Hill Country," and we understand that your fence needs to complement the natural beauty of this special area. Whether you have a cozy lot in a master-planned community or a sprawling ranch property, Buda Fence Company builds fences that enhance your Hill Country lifestyle.</p>
-                        <p class="text-gray-700 mb-4">Many Dripping Springs properties feature larger lots and acreage, which means longer fence runs and unique challenges. Our team has extensive experience with large-scale projects, from multi-acre residential properties to working ranches. We know how to efficiently tackle big jobs while maintaining the quality craftsmanship you expect.</p>
-                        <p class="text-gray-700 mb-4">From the established communities of Headwaters and Caliterra to rural properties along Hamilton Pool Road and Fitzhugh Road, we've helped hundreds of Dripping Springs homeowners secure their properties with beautiful, durable fencing that stands up to Texas weather and wildlife.</p>
-                        <p class="text-gray-700 mb-6">Wondering what your project will cost? See our <a href="/blog/fence-installation-cost-austin" class="text-buda-secondary font-semibold hover:underline">2026 Central Texas fence pricing guide</a> for real, current numbers on cedar, metal, and large-acreage projects.</p>
-                        <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg">
-                            <h3 class="font-bold text-amber-800 mb-2">Large Acreage Specialists</h3>
-                            <p class="text-amber-700">Have 5, 10, or 20+ acres to fence? No problem. We specialize in large-scale projects and can efficiently handle properties of any size. Ask about our volume pricing for extensive fence runs.</p>
-                        </div>
+            <div class="desktop-nav">
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/">Home</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/about">About</a>
+                <div class="dropdown" data-dropdown>
+                    <button style="color:#374151;font-weight:500;" aria-haspopup="true" aria-expanded="false" data-dropdown-trigger>Services <span aria-hidden="true">▾</span></button>
+                    <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                        <a href="/services" role="menuitem" style="font-weight:600;">All Services</a>
+                        <a href="/services/deck-construction" role="menuitem">Deck Construction</a>
+                        <a href="/services/wood-fence-installation" role="menuitem">Wood Fence Installation</a>
+                        <a href="/services/metal-fence-installation" role="menuitem">Metal Fence Installation</a>
+                        <a href="/services/chain-link-fence-installation" role="menuitem">Chain Link Fence Installation</a>
+                        <a href="/services/fence-repair" role="menuitem">Fence Repair</a>
                     </div>
-
-                    <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
-                        <h2 class="text-3xl font-bold text-buda-primary mb-6">Dripping Springs Communities We Serve</h2>
-                        <p class="text-gray-700 mb-6">From master-planned neighborhoods to rural ranches, we serve all of Dripping Springs and the surrounding Hill Country.</p>
-                        <div class="grid md:grid-cols-2 gap-6">
-                            <div class="bg-gray-50 rounded-lg p-5"><h3 class="font-bold text-buda-primary mb-3">Master-Planned Communities</h3><p class="text-sm text-gray-600 mb-3">HOA neighborhoods with specific requirements</p><ul class="text-gray-700 space-y-1 text-sm"><li>• Headwaters</li><li>• Caliterra</li><li>• Belterra</li><li>• Highpointe</li><li>• Reunion Ranch</li><li>• Ledgestone</li></ul></div>
-                            <div class="bg-gray-50 rounded-lg p-5"><h3 class="font-bold text-buda-primary mb-3">Established Neighborhoods</h3><p class="text-sm text-gray-600 mb-3">7+ years old, many ready for fence replacement</p><ul class="text-gray-700 space-y-1 text-sm"><li>• Rim Rock</li><li>• Sawyer Ranch</li><li>• Arrowhead Ranch</li><li>• Creek Road area</li><li>• Mercer Street area</li><li>• Downtown Dripping Springs</li></ul></div>
-                            <div class="bg-gray-50 rounded-lg p-5"><h3 class="font-bold text-buda-primary mb-3">Rural & Ranch Properties</h3><p class="text-sm text-gray-600 mb-3">Large acreage and agricultural land</p><ul class="text-gray-700 space-y-1 text-sm"><li>• Hamilton Pool Road</li><li>• Fitzhugh Road corridor</li><li>• FM 12 area</li><li>• FM 150 area</li><li>• FM 165 corridor</li><li>• Ranch properties</li></ul></div>
-                            <div class="bg-gray-50 rounded-lg p-5"><h3 class="font-bold text-buda-primary mb-3">Nearby Areas</h3><ul class="text-gray-700 space-y-1 text-sm"><li>• Driftwood</li><li>• Wimberley (north)</li><li>• Oak Hill</li><li>• Bee Cave</li><li>• Southwest Austin</li><li>• Hays County</li></ul></div>
-                        </div>
-                        <p class="text-gray-600 italic mt-6 text-center">Don't see your area? Give us a call — if you're in the Hill Country, we likely serve you!</p>
-                    </div>
-
-                    <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
-                        <h2 class="text-3xl font-bold text-buda-primary mb-6">Popular Fence Styles in Dripping Springs</h2>
-                        <p class="text-gray-700 mb-6">Hill Country homeowners appreciate fences that blend with the natural landscape while providing privacy and security. Here are the most popular styles we install:</p>
-                        <div class="grid md:grid-cols-2 gap-6">
-                            <div class="border rounded-lg overflow-hidden">
-                                <img src="/images/cedar-fence-after-800w.webp" srcset="/images/cedar-fence-after-480w.webp 480w, /images/cedar-fence-after-640w.webp 640w, /images/cedar-fence-after-800w.webp 800w" sizes="(min-width: 1024px) 362px, 50vw" width="800" height="602" alt="Cedar privacy fence installation Dripping Springs TX" class="w-full h-48 object-cover" loading="lazy" decoding="async">
-                                <div class="p-4">
-                                    <h3 class="font-bold text-buda-primary mb-2">Cedar Privacy Fence</h3>
-                                    <p class="text-gray-600 text-sm">The natural choice for Hill Country homes. Western Red Cedar's warm tones complement the landscape. Wood or steel post options available. <a href="/blog/fence-installation-cost-austin" class="text-buda-secondary hover:underline font-medium">See our pricing guide</a> for current rates.</p>
-                                </div>
-                            </div>
-                            <div class="border rounded-lg overflow-hidden">
-                                <img src="/images/black-metal-fence-6ft-tall-800w.webp" srcset="/images/black-metal-fence-6ft-tall-480w.webp 480w, /images/black-metal-fence-6ft-tall-640w.webp 640w, /images/black-metal-fence-6ft-tall-800w.webp 800w" sizes="(min-width: 1024px) 362px, 50vw" width="800" height="600" alt="Black metal fence installation Dripping Springs TX" class="w-full h-48 object-cover" loading="lazy" decoding="async">
-                                <div class="p-4"><h3 class="font-bold text-buda-primary mb-2">Decorative Metal Fence</h3><p class="text-gray-600 text-sm">Perfect for front yards and properties where you want to preserve Hill Country views. Elegant flat-top or spear-top designs that don't obstruct the scenery.</p></div>
-                            </div>
-                            <div class="border rounded-lg overflow-hidden">
-                                <img src="/images/horizontal-cedar-fence-800w.webp" srcset="/images/horizontal-cedar-fence-480w.webp 480w, /images/horizontal-cedar-fence-640w.webp 640w, /images/horizontal-cedar-fence-800w.webp 800w" sizes="(min-width: 1024px) 362px, 50vw" width="800" height="600" alt="Horizontal cedar fence Dripping Springs TX" class="w-full h-48 object-cover" loading="lazy" decoding="async">
-                                <div class="p-4">
-                                    <h3 class="font-bold text-buda-primary mb-2">Horizontal Cedar</h3>
-                                    <p class="text-gray-600 text-sm">Modern, contemporary look increasingly popular in Dripping Springs' newer communities. Clean lines that complement Hill Country architecture. <a href="/blog/fence-installation-cost-austin" class="text-buda-secondary hover:underline font-medium">See pricing</a>.</p>
-                                </div>
-                            </div>
-                            <div class="border rounded-lg overflow-hidden">
-                                <img src="/images/black-vinyl-chainlink-backyard-800w.webp" srcset="/images/black-vinyl-chainlink-backyard-480w.webp 480w, /images/black-vinyl-chainlink-backyard-640w.webp 640w, /images/black-vinyl-chainlink-backyard-800w.webp 800w" sizes="(min-width: 1024px) 362px, 50vw" width="800" height="534" alt="Ranch fence Dripping Springs TX" class="w-full h-48 object-cover" loading="lazy" decoding="async">
-                                <div class="p-4"><h3 class="font-bold text-buda-primary mb-2">Ranch & Agricultural Fencing</h3><p class="text-gray-600 text-sm">For working ranches and large acreage. Pipe fencing, game fencing for deer management, and traditional ranch-style wood fencing for any acreage size.</p></div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
-                        <h2 class="text-3xl font-bold text-buda-primary mb-6">What Hill Country Neighbors Say</h2>
-                        <div class="space-y-6">
-                            <blockquote class="border-l-4 border-buda-secondary pl-4">
-                                <div class="flex items-center mb-2"><span class="text-yellow-500" aria-hidden="true">★★★★★</span><span class="sr-only">5 out of 5 stars</span><span class="ml-2 font-semibold">Zach T.</span><span class="ml-2 text-gray-500 text-sm">Driftwood</span></div>
-                                <p class="text-gray-700 italic">"William with Buda Fence made quick work out of our repairs when other companies stated we needed a full fence replacement. Will be calling them back for all of our fence work in the future."</p>
-                            </blockquote>
-                            <blockquote class="border-l-4 border-buda-secondary pl-4">
-                                <div class="flex items-center mb-2"><span class="text-yellow-500" aria-hidden="true">★★★★★</span><span class="sr-only">5 out of 5 stars</span><span class="ml-2 font-semibold">Mallory B.</span><span class="ml-2 text-gray-500 text-sm">Buda Area</span></div>
-                                <p class="text-gray-700 italic">"Buda Fence Company exceeded our expectations. The quality of work is outstanding and the crew was professional and respectful of our property. Our new fence is absolutely beautiful!"</p>
-                            </blockquote>
-                            <blockquote class="border-l-4 border-buda-secondary pl-4">
-                                <div class="flex items-center mb-2"><span class="text-yellow-500" aria-hidden="true">★★★★★</span><span class="sr-only">5 out of 5 stars</span><span class="ml-2 font-semibold">Holly F.</span><span class="ml-2 text-gray-500 text-sm">Buda</span></div>
-                                <p class="text-gray-700 italic">"Quick, efficient and great repair. This is the second time we have had a post that has broke and William with Buda Fence did a wonderful job to make sure our yard was taken care of and secured for our family."</p>
-                            </blockquote>
-                        </div>
-                    </div>
-
-                    <div class="bg-gradient-to-br from-buda-primary to-slate-700 rounded-xl shadow-lg p-8 mb-8 text-white">
-                        <h2 class="text-3xl font-bold mb-6">Why Dripping Springs Homeowners Choose Us</h2>
-                        <div class="grid md:grid-cols-2 gap-4">
-                            <div class="flex items-start"><span class="text-green-400 mr-3 text-xl" aria-hidden="true">✓</span><div><span class="font-semibold">Large Acreage Experts</span><p class="text-gray-300 text-sm">Experienced with 5, 10, 20+ acre properties</p></div></div>
-                            <div class="flex items-start"><span class="text-green-400 mr-3 text-xl" aria-hidden="true">✓</span><div><span class="font-semibold">Hill Country Knowledge</span><p class="text-gray-300 text-sm">We understand local soil, rock, and terrain</p></div></div>
-                            <div class="flex items-start"><span class="text-green-400 mr-3 text-xl" aria-hidden="true">✓</span><div><span class="font-semibold">$1M Insurance</span><p class="text-gray-300 text-sm">Fully insured for your protection</p></div></div>
-                            <div class="flex items-start"><span class="text-green-400 mr-3 text-xl" aria-hidden="true">✓</span><div><span class="font-semibold">HOA Expertise</span><p class="text-gray-300 text-sm">We handle the approval paperwork</p></div></div>
-                            <div class="flex items-start"><span class="text-green-400 mr-3 text-xl" aria-hidden="true">✓</span><div><span class="font-semibold">Western Red Cedar</span><p class="text-gray-300 text-sm">Premium material, not cheap pressure-treated pine</p></div></div>
-                            <div class="flex items-start"><span class="text-green-400 mr-3 text-xl" aria-hidden="true">✓</span><div><span class="font-semibold">5-Year Guarantee</span><p class="text-gray-300 text-sm">We stand behind every fence we build</p></div></div>
-                        </div>
-                    </div>
-
-                    <div class="bg-white rounded-xl shadow-lg p-8">
-                        <h2 class="text-2xl font-bold text-buda-primary mb-2">Dripping Springs Fence Resources</h2>
-                        <p class="text-gray-600 mb-6">Helpful guides for planning your Hill Country fence project.</p>
-                        <div class="grid md:grid-cols-2 gap-4">
-                            <a href="/blog/fence-installation-cost-austin" class="resource-link"><span style="font-size:1.5rem;margin-right:.75rem" aria-hidden="true">💰</span><div><p class="font-semibold text-buda-primary text-sm">2026 Fence Pricing Guide</p><p class="text-xs text-gray-500 mt-1">Real Central Texas pricing — cedar, metal, gates</p></div></a>
-                            <a href="/blog/storm-damage-fence-repair-texas" class="resource-link"><span style="font-size:1.5rem;margin-right:.75rem" aria-hidden="true">⛈️</span><div><p class="font-semibold text-buda-primary text-sm">Storm Damage & Fence Repair</p><p class="text-xs text-gray-500 mt-1">What to do after a Texas storm hits</p></div></a>
-                            <a href="/blog/metal-fence-styles-guide" class="resource-link"><span style="font-size:1.5rem;margin-right:.75rem" aria-hidden="true">🔩</span><div><p class="font-semibold text-buda-primary text-sm">Guide to Metal Fence Styles</p><p class="text-xs text-gray-500 mt-1">Ornamental options that preserve Hill Country views</p></div></a>
-                            <a href="/blog/fence-maintenance-central-texas" class="resource-link"><span style="font-size:1.5rem;margin-right:.75rem" aria-hidden="true">🔧</span><div><p class="font-semibold text-buda-primary text-sm">Central Texas Fence Maintenance</p><p class="text-xs text-gray-500 mt-1">Protect your fence from the Texas climate</p></div></a>
-                            <a href="/blog/privacy-fence-styles-austin" class="resource-link"><span style="font-size:1.5rem;margin-right:.75rem" aria-hidden="true">🏠</span><div><p class="font-semibold text-buda-primary text-sm">Top 10 Privacy Fence Styles</p><p class="text-xs text-gray-500 mt-1">Find the right style for your Hill Country home</p></div></a>
-                            <a href="/blog/wood-vs-metal-fence-austin" class="resource-link"><span style="font-size:1.5rem;margin-right:.75rem" aria-hidden="true">🌲</span><div><p class="font-semibold text-buda-primary text-sm">Wood vs. Metal Fence</p><p class="text-xs text-gray-500 mt-1">Which is right for your Dripping Springs property?</p></div></a>
-                        </div>
-                    </div>
-
                 </div>
-
-                <div class="lg:col-span-1">
-                    <div class="bg-buda-secondary text-white rounded-xl shadow-lg p-6 mb-6 sticky top-24">
-                        <h3 class="text-xl font-bold mb-4">Get Your Free Hill Country Estimate</h3>
-                        <p class="mb-4 text-red-100">Call your local fence experts for a free on-site estimate in Dripping Springs.</p>
-                        <a href="tel:5127107116" class="block bg-white text-buda-secondary text-center font-bold py-3 px-6 rounded-lg mb-3 hover:bg-gray-100 transition"><span aria-hidden="true">📞</span> (512) 710-7116</a>
-                        <a class="block border-2 border-white text-white text-center font-bold py-3 px-6 rounded-lg hover:bg-white hover:text-buda-secondary transition" href="/contact">Request Quote Online</a>
-                        <div class="mt-4 pt-4 border-t border-red-400"><p class="text-sm"><strong>Business Hours:</strong></p><p class="text-sm text-red-100">Mon-Fri: 6 AM - 6 PM</p><p class="text-sm text-red-100">Saturday: 9 AM - 2 PM</p></div>
+                <div class="dropdown" data-dropdown>
+                    <button style="color:#dc2626;font-weight:500;" aria-haspopup="true" aria-expanded="false" data-dropdown-trigger>Service Areas <span aria-hidden="true">▾</span></button>
+                    <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                        <a href="/service-areas" role="menuitem" style="color:#dc2626;font-weight:600;">All Service Areas</a>
+                        <a href="/service-areas/austin" role="menuitem">Austin</a>
+                        <a href="/service-areas/buda" role="menuitem">Buda</a>
+                        <a href="/service-areas/kyle" role="menuitem">Kyle</a>
+                        <a href="/service-areas/dripping-springs" role="menuitem" aria-current="page" style="color:#dc2626;">Dripping Springs</a>
                     </div>
-                    <div class="bg-white rounded-xl shadow-lg p-6 mb-6">
-                        <h3 class="text-xl font-bold text-buda-primary mb-4">Our Services</h3>
-                        <ul class="space-y-2">
-                            <li><a class="text-gray-700 hover:text-buda-secondary flex items-center" href="/services/deck-construction"><span class="mr-2" aria-hidden="true">🏗️</span> Deck Construction</a></li>
-                            <li><a class="text-gray-700 hover:text-buda-secondary flex items-center" href="/services/wood-fence-installation"><span class="mr-2" aria-hidden="true">🪵</span> Wood Fence Installation</a></li>
-                            <li><a class="text-gray-700 hover:text-buda-secondary flex items-center" href="/services/metal-fence-installation"><span class="mr-2" aria-hidden="true">🔩</span> Metal Fence Installation</a></li>
-                            <li><a class="text-gray-700 hover:text-buda-secondary flex items-center" href="/services/chain-link-fence-installation"><span class="mr-2" aria-hidden="true">⛓️</span> Chain Link Fencing</a></li>
-                            <li><a class="text-gray-700 hover:text-buda-secondary flex items-center" href="/services/fence-repair"><span class="mr-2" aria-hidden="true">🔧</span> Fence Repair</a></li>
-                        </ul>
-                    </div>
-                    <div class="bg-white rounded-xl shadow-lg p-6 mb-6">
-                        <h3 class="text-xl font-bold text-buda-primary mb-4">Nearby Service Areas</h3>
-                        <ul class="space-y-2">
-                            <li><a class="text-gray-700 hover:text-buda-secondary" href="/service-areas/austin"><span aria-hidden="true">→</span> Austin, TX</a></li>
-                            <li><a class="text-gray-700 hover:text-buda-secondary" href="/service-areas/buda"><span aria-hidden="true">→</span> Buda, TX</a></li>
-                            <li><a class="text-gray-700 hover:text-buda-secondary" href="/service-areas/kyle"><span aria-hidden="true">→</span> Kyle, TX</a></li>
-                        </ul>
-                    </div>
-                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
-                        <img src="/images/hill-country-landscape-800w.webp" srcset="/images/hill-country-landscape-480w.webp 480w, /images/hill-country-landscape-640w.webp 640w, /images/hill-country-landscape-800w.webp 800w" sizes="(min-width: 1024px) 384px, 50vw" width="800" height="533" alt="Texas Hill Country landscape near Dripping Springs" class="w-full h-48 object-cover" loading="lazy" decoding="async">
-                        <div class="p-4 text-center text-gray-600 text-sm">Proudly serving Dripping Springs and the Texas Hill Country</div>
-                    </div>
+                </div>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/gallery">Gallery</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/blog">Blog</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/contact">Contact</a>
+            </div>
+            <div class="desktop-nav">
+                <a href="tel:5127107116" style="color:#1e293b;font-weight:600;">(512) 710-7116</a>
+                <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.375rem;font-weight:600;">Free Quote</a>
+            </div>
+            <div class="mobile-only">
+                <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.25rem;font-size:0.875rem;font-weight:600;">Free Quote</a>
+                <button id="mobile-menu-button" style="padding:0.5rem;" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg style="width:1.5rem;height:1.5rem;color:#374151;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="mobile-menu" role="menu">
+            <div style="padding:0.5rem;">
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/" role="menuitem">Home</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/about" role="menuitem">About</a>
+                <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Services">
+                    <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Services</p>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services" role="menuitem">All Services</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/deck-construction" role="menuitem">Deck Construction</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/wood-fence-installation" role="menuitem">Wood Fence</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/metal-fence-installation" role="menuitem">Metal Fence</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/chain-link-fence-installation" role="menuitem">Chain Link</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/fence-repair" role="menuitem">Fence Repair</a>
+                </div>
+                <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Service Areas">
+                    <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Service Areas</p>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/service-areas" role="menuitem">All Service Areas</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/austin" role="menuitem">Austin</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/buda" role="menuitem">Buda</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/kyle" role="menuitem">Kyle</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/service-areas/dripping-springs" role="menuitem" aria-current="page">Dripping Springs</a>
+                </div>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/gallery" role="menuitem">Gallery</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/blog" role="menuitem">Blog</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/contact" role="menuitem">Contact</a>
+                <div style="border-top:1px solid #e5e7eb;padding:0.5rem 0.75rem;margin-top:0.5rem;">
+                    <a href="tel:5127107116" style="display:block;padding:0.5rem 0;color:#dc2626;font-weight:600;">(512) 710-7116</a>
                 </div>
             </div>
         </div>
-    </section>
+    </nav>
+    <main id="main-content">
+        <!-- ===== HERO ===== -->
+        <section class="hero-bg" aria-label="Buda Fence Company — fence installation and repair in Dripping Springs, TX">
+            <div class="hero-inner">
+                <div>
+                    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/service-areas">Service Areas</a> <span aria-hidden="true">›</span> <span aria-current="page">Dripping Springs</span></div>
+                    <div class="hero-badge"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Hill Country homes, ranches &amp; acreage</div>
+                    <h1 class="hero-h1">Fence Company in Dripping Springs, TX</h1>
+                    <p class="hero-sub">Cedar privacy, iron and horizontal fences for Hill Country homes — plus pipe, game, field wire and panel fencing for ranches and acreage around Dripping Springs and Driftwood.</p>
+                    <a href="tel:5127107116" class="hero-phone">📞 (512) 710-7116</a>
+                    <div><a href="/contact" class="hero-cta">Get Free Dripping Springs Estimate →</a></div>
+                    <div class="hero-trust" role="list" aria-label="Trust indicators">
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg> $1M Liability Insurance</span>
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> 5-Year Workmanship Warranty</span>
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> Rock Drilling Handled</span>
+                    </div>
+                </div>
+                <div class="hero-panel" aria-labelledby="facts-heading">
+                    <h2 id="facts-heading">Dripping Springs Fence Quick Facts</h2>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                        <div><p class="hero-panel-title">Cedar privacy from $30 per foot</p><p class="hero-panel-desc">$33 per linear foot with steel posts. Ranch fencing is quoted after we walk the line. <a href="#dripping-springs-prices">See residential prices</a>.</p></div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26"/></svg></div>
+                        <div><p class="hero-panel-title">Built for Hill Country rock</p><p class="hero-panel-desc">When post holes hit limestone we drill or jackhammer to full depth instead of setting posts short.</p></div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg></div>
+                        <div><p class="hero-panel-title">Ranch & acreage fencing</p><p class="hero-panel-desc">Pipe, game and deer, field wire and cattle or bull panel fences. <a href="#ranch-fencing">See ranch options</a>.</p></div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+                        <div><p class="hero-panel-title">HOA and city rules checked</p><p class="hero-panel-desc">Caliterra, Headwaters, Belterra and other HOAs have design guidelines — we supply the specs and pull permits when required.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="trust-badges" aria-label="Trust badges and credentials">
+            <div class="trust-badges-grid">
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">🤝</div><div class="trust-badge-text">Buda Chamber<br>Member</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">✅</div><div class="trust-badge-text">$1M Insured</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">🛡️</div><div class="trust-badge-text">5-Year Workmanship<br>Warranty</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">📋</div><div class="trust-badge-text">Permits Pulled<br>for You</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">⚡</div><div class="trust-badge-text">Same-Day<br>Completion Available</div></div>
+            </div>
+        </section>
+
+        <section class="city-intro" aria-labelledby="intro-heading">
+            <div class="container narrow">
+                <h2 id="intro-heading" class="section-heading">Dripping Springs Fencing for Homes and Acreage</h2>
+                <p><strong>Buda Fence Company is a fence contractor that builds residential and ranch fences in Dripping Springs and Driftwood.</strong> We've built more than 5,000 fences across Central Texas since 2016, from cedar privacy fences in Caliterra and Headwaters to pipe and wire fencing on acreage along Fitzhugh Road and FM 12.</p>
+                <p>Hill Country fencing is different: shallow limestone, slopes and long runs. We set posts in concrete at full depth — drilling or jackhammering through rock when we hit it — and recommend <strong>galvanized steel posts</strong> for cedar fences. Every fence comes with a written quote and a <strong>5-year workmanship warranty</strong>.</p>
+            </div>
+        </section>
+
+        <section class="services-section" aria-labelledby="services-heading">
+            <div class="container">
+                <div style="text-align:center;margin-bottom:2rem;">
+                    <h2 id="services-heading" class="section-heading">Fence Services in Dripping Springs</h2>
+                    <p class="section-sub" style="margin:0 auto;">Residential fences, ranch fencing, gates and repairs across the Dripping Springs area.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <img src="/images/horizontal-cedar-fence-800w.webp" srcset="/images/horizontal-cedar-fence-480w.webp 480w, /images/horizontal-cedar-fence-640w.webp 640w, /images/horizontal-cedar-fence-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Horizontal Western Red Cedar privacy fence with steel posts" loading="lazy" decoding="async">
+                        <div class="service-card-body">
+                            <h3>Cedar & Horizontal Fences</h3>
+                            <p>Cedar privacy, board-on-board and horizontal styles that suit Hill Country homes and HOA guidelines.</p>
+                            <ul><li><span aria-hidden="true">✓</span> Western Red Cedar pickets</li><li><span aria-hidden="true">✓</span> Steel posts recommended</li><li><span aria-hidden="true">✓</span> Stepped for slopes</li><li><span aria-hidden="true">✓</span> Ready Seal staining</li></ul>
+                            <a href="/services/wood-fence-installation" class="card-link">Cedar fence installation <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="/images/black-metal-fence-6ft-tall-800w.webp" srcset="/images/black-metal-fence-6ft-tall-480w.webp 480w, /images/black-metal-fence-6ft-tall-640w.webp 640w, /images/black-metal-fence-6ft-tall-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Six-foot black metal fence installed for a Central Texas home" loading="lazy" decoding="async">
+                        <div class="service-card-body">
+                            <h3>Iron & Pool Fences</h3>
+                            <p>Wrought iron and aluminum keep Hill Country views open while securing pools, yards and pets.</p>
+                            <ul><li><span aria-hidden="true">✓</span> Wrought iron & aluminum</li><li><span aria-hidden="true">✓</span> Pool fences & gates</li><li><span aria-hidden="true">✓</span> Keeps views open</li><li><span aria-hidden="true">✓</span> Powder-coated finish</li></ul>
+                            <a href="/services/metal-fence-installation" class="card-link">Metal fence installation <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="/images/texas-hill-country-800w.webp" srcset="/images/texas-hill-country-480w.webp 480w, /images/texas-hill-country-640w.webp 640w, /images/texas-hill-country-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="450" alt="Texas Hill Country landscape near Dripping Springs" loading="lazy" decoding="async">
+                        <div class="service-card-body">
+                            <h3>Ranch & Acreage Fencing</h3>
+                            <p>Pipe, game and deer, field wire and cattle or bull panel fences for livestock, wildlife and property lines.</p>
+                            <ul><li><span aria-hidden="true">✓</span> Pipe fence</li><li><span aria-hidden="true">✓</span> Game & deer fence</li><li><span aria-hidden="true">✓</span> Field fence & wire</li><li><span aria-hidden="true">✓</span> Cattle & bull panel</li></ul>
+                            <a href="#ranch-fencing" class="card-link">Ranch fencing options <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <img src="/images/fence-repair-completed-800w.webp" srcset="/images/fence-repair-completed-480w.webp 480w, /images/fence-repair-completed-640w.webp 640w, /images/fence-repair-completed-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="533" alt="Completed fence repair with new wood sections installed" loading="lazy" decoding="async">
+                        <div class="service-card-body">
+                            <h3>Fence Repair</h3>
+                            <p>Storm and tree damage, leaning sections, rotted posts and sagging gates — fixed honestly.</p>
+                            <ul><li><span aria-hidden="true">✓</span> Post replacement, $175 per post</li><li><span aria-hidden="true">✓</span> Discounts on multiple posts</li><li><span aria-hidden="true">✓</span> Storm & tree damage</li><li><span aria-hidden="true">✓</span> Gate repair & rehang</li></ul>
+                            <a href="/services/fence-repair" class="card-link">Fence repair <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                </div>
+                <div style="text-align:center;margin-top:2rem;"><a href="/services" class="btn btn-primary">All Services, Including Deck Construction →</a></div>
+            </div>
+        </section>
+
+        <section class="city-rules" id="ranch-fencing" aria-labelledby="ranch-heading">
+            <div class="container narrow">
+                <h2 id="ranch-heading" class="section-heading">Ranch & Acreage Fencing in Dripping Springs</h2>
+                <p class="section-sub">For Hill Country acreage, livestock and wildlife, we build four kinds of ranch fence. Each job is quoted after we walk the line, because terrain, rock and length drive the price.</p>
+                <div class="ranch-list">
+                    <div class="ranch-item"><h3>Pipe fence</h3><p>Welded pipe posts and rails for entrances, pastures and pens — the strongest, longest-lasting ranch fence, and a clean look along the road.</p></div>
+                    <div class="ranch-item"><h3>Game & deer fence</h3><p>Tall high-tensile game fence to keep deer out of gardens and orchards, or to manage wildlife on acreage.</p></div>
+                    <div class="ranch-item"><h3>Field fence & wire</h3><p>Field fence, no-climb and goat wire, and barbed wire on T-posts or wood posts — for livestock, property lines and large runs.</p></div>
+                    <div class="ranch-item"><h3>Cattle & bull panel</h3><p>Welded panel fences for pens, dog runs and gardens, or framed in wood for a modern Hill Country look.</p></div>
+                </div>
+                <p class="note">Hill Country ground is rocky. When post holes hit limestone, we <strong>drill or jackhammer</strong> to the proper depth instead of setting posts short. <a href="/contact">Tell us about your property →</a></p>
+            </div>
+        </section>
+
+        <section class="city-prices" id="dripping-springs-prices" aria-labelledby="prices-heading">
+            <div class="container narrow">
+                <h2 id="prices-heading" class="section-heading">How Much Does a Fence Cost in Dripping Springs?</h2>
+                <p class="section-sub">Our real 2026 prices — the same rates we charge across our whole service area. Your written quote is based on your exact fence line.</p>
+                <div class="table-wrap">
+                    <table class="price-table">
+                        <caption class="sr-only">Buda Fence Company 2026 fence prices for Dripping Springs, TX</caption>
+                        <thead><tr><th scope="col">Fence or job</th><th scope="col">Price</th></tr></thead>
+                        <tbody>
+                            <tr><td>Cedar privacy fence, wood posts</td><td>$30 per linear foot</td></tr>
+                            <tr><td>Cedar privacy fence, steel posts</td><td>$33 per linear foot</td></tr>
+                            <tr><td>Board-on-board cedar, steel posts</td><td>$42 per linear foot</td></tr>
+                            <tr><td>Horizontal cedar, steel posts</td><td>$39 per linear foot</td></tr>
+                            <tr><td>Walk gate, wood frame (4–5 ft)</td><td>$150</td></tr>
+                            <tr><td>Walk gate, welded metal frame (4 ft)</td><td>About $200</td></tr>
+                            <tr><td>Double drive gate (10 ft, manual)</td><td>$450–$600</td></tr>
+                            <tr><td>Fence post replacement</td><td>$175 per post</td></tr>
+                            <tr><td>Fence staining (labor + material)</td><td>$5–$6 per linear foot, $550 minimum</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="note"><strong>Example:</strong> a 150-foot cedar privacy fence with steel posts and one walk gate is about <strong>$5,100–$5,250</strong>. Rock, slopes and old fence removal are quoted with your job. Ranch fencing, iron and chain link are quoted on site. <a href="/blog/fence-installation-cost-austin">Read the full fence cost guide →</a></p>
+            </div>
+        </section>
+
+        <section class="areas-section" aria-labelledby="areas-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="areas-heading" class="section-heading">Dripping Springs Communities We Serve</h2>
+                    <p class="section-sub" style="margin:0 auto;">Master-planned neighborhoods, established homes and Hill Country acreage.</p>
+                </div>
+                <div class="hood-grid">
+                    <div class="hood-card"><h3>Master-planned communities</h3><p class="hood-places">Caliterra, Headwaters, Belterra, Highpointe</p><p>HOA communities with design guidelines for fence style, height and stain color. We supply the details your approval form asks for and build to the approved plan.</p></div>
+                    <div class="hood-card"><h3>Established neighborhoods</h3><p class="hood-places">Rim Rock, Sawyer Ranch, Arrowhead Ranch, Mercer Street area</p><p>Older fences here are often ready for replacement. On rocky lots we drill or jackhammer post holes so the new fence is set right.</p></div>
+                    <div class="hood-card"><h3>Ranch & acreage</h3><p class="hood-places">Hamilton Pool Rd, Fitzhugh Rd, FM 12, FM 150, FM 165, Driftwood</p><p>Pipe, game, field wire and panel fencing for livestock, wildlife and long property lines. <a href="#ranch-fencing">See ranch fencing</a>.</p></div>
+                </div>
+                <div class="area-note"><p><strong>Nearby:</strong> we also build fences in <a href="/service-areas/buda">Buda</a>, <a href="/service-areas/kyle">Kyle</a> and <a href="/service-areas/austin">Austin</a>, including Bee Cave and Lakeway. <a href="/contact">Not sure we cover your property? Ask us →</a></p></div>
+            </div>
+        </section>
+
+        <section class="city-rules" aria-labelledby="rules-heading">
+            <div class="container narrow">
+                <h2 id="rules-heading" class="section-heading">Dripping Springs Fence Rules and HOAs</h2>
+                <p class="section-sub">Which rules apply depends on where your property sits. We sort that out before we build.</p>
+                <div class="rules-grid">
+                    <div class="rule-card"><h3>Inside city limits</h3><p>Building work inside Dripping Springs city limits is reviewed by the city's Building Department, which may also refer projects for exterior design review.</p></div>
+                    <div class="rule-card"><h3>ETJ subdivisions</h3><p>Some subdivisions outside city limits, in the city's extraterritorial jurisdiction, follow the city's building codes under development agreements.</p></div>
+                    <div class="rule-card"><h3>HOA design guidelines</h3><p>Caliterra, Headwaters, Belterra and other communities set their own fence styles, heights and colors. HOA approval usually comes before anything else.</p></div>
+                    <div class="rule-card"><h3>Acreage in the county</h3><p>Rural properties in unincorporated Hays or Travis County mostly answer to deed restrictions rather than city fence rules. We check yours before we quote.</p></div>
+                </div>
+                <p class="note">Source: <a href="https://www.drippingspringstx.gov/building-department" rel="noopener" target="_blank">City of Dripping Springs Building Department</a>. Contact the city at (512) 858-4725 to confirm requirements for your address. When a permit is required, <strong>we pull it</strong>. See our <a href="/blog/hoa-fence-approval-tips">HOA approval tips</a>.</p>
+            </div>
+        </section>
+
+        <section class="materials-section" aria-labelledby="process-heading">
+            <div class="container">
+                <h2 id="process-heading" class="section-heading">How a Dripping Springs Fence Project Works</h2>
+                <p class="section-sub">From first call to final walkthrough, the same owner-run crew handles your fence.</p>
+                <div class="materials-grid">
+                    <div class="material-card"><span class="material-tag tag-standard">Step 1</span><div class="material-icon" aria-hidden="true">📏</div><h3>Free on-site estimate</h3><p>We walk and measure your fence line, talk through style, posts and gates, and give you a written quote — usually the same day.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 2</span><div class="material-icon" aria-hidden="true">📋</div><h3>Approvals and scheduling</h3><p>We check city and HOA rules, pull the permit if your fence needs one, and supply the specs for your HOA form. Then we set your install date.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 3</span><div class="material-icon" aria-hidden="true">🔨</div><h3>Install day</h3><p>Most yards are finished in one day. Posts are set in concrete, and if we hit rock we drill or jackhammer through it rather than shorten the hole.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 4</span><div class="material-icon" aria-hidden="true">🛡️</div><h3>Walkthrough and warranty</h3><p>We clean up, walk the finished fence with you and back it with a 5-year workmanship warranty. If something's wrong because of our work, we fix it free.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources-section" aria-labelledby="resources-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="resources-heading" class="section-heading">Planning a Fence in Dripping Springs?</h2>
+                    <p class="section-sub" style="margin:0 auto;">Guides written by your local contractor — prices, permits, HOAs and materials.</p>
+                </div>
+                <div class="resources-grid">
+                    <a href="/blog/fence-installation-cost-austin" class="resource-card"><span class="resource-icon" aria-hidden="true">💰</span><div><h3>Fence Cost Guide (2026)</h3><p>Real per-foot prices for cedar styles, gates, staining and posts.</p></div></a>
+                    <a href="/blog/wood-vs-metal-fence-austin" class="resource-card"><span class="resource-icon" aria-hidden="true">⚖️</span><div><h3>Wood vs. Metal Fence</h3><p>Which keeps the view, which keeps privacy, and what each costs.</p></div></a>
+                    <a href="/blog/metal-fence-styles-guide" class="resource-card"><span class="resource-icon" aria-hidden="true">🏛️</span><div><h3>Metal Fence Styles</h3><p>Iron and aluminum styles for Hill Country homes.</p></div></a>
+                    <a href="/blog/hoa-fence-approval-tips" class="resource-card"><span class="resource-icon" aria-hidden="true">🏘️</span><div><h3>HOA Fence Approval Tips</h3><p>What to submit so your HOA says yes the first time.</p></div></a>
+                    <a href="/blog/storm-damage-fence-repair-texas" class="resource-card"><span class="resource-icon" aria-hidden="true">🌩️</span><div><h3>Storm-Damaged Fence?</h3><p>What to do after a Texas storm takes out your fence.</p></div></a>
+                    <a href="/blog/fence-maintenance-central-texas" class="resource-card"><span class="resource-icon" aria-hidden="true">🛠️</span><div><h3>Fence Maintenance</h3><p>Keep your fence standing through Hill Country weather.</p></div></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="faq-heading" class="section-heading">Dripping Springs Fence FAQ</h2>
+                    <p class="section-sub" style="margin:0 auto;">Straight answers to what Dripping Springs homeowners ask us most.</p>
+                </div>
+                <div class="faq-list">
+                    <details>
+                        <summary>How much does a fence cost in Dripping Springs, TX?</summary>
+                        <p>A Western Red Cedar privacy fence from Buda Fence Company costs <strong>$30 per linear foot with wood posts or $33 with steel posts</strong> in Dripping Springs. Board-on-board is $42 per foot and horizontal cedar is $39 per foot, both with steel posts. A typical 150-foot backyard with steel posts and one walk gate runs about $5,100–$5,250. See the <a href="/blog/fence-installation-cost-austin">full fence cost guide</a>.</p>
+                    </details>
+                    <details>
+                        <summary>Do you build ranch fencing near Dripping Springs?</summary>
+                        <p>Yes. We build <strong>pipe fence, game and deer fence, field fence and wire</strong> (including no-climb, goat and barbed wire on T-posts or wood posts), and <strong>cattle and bull panel</strong> fences on acreage around Dripping Springs and Driftwood. Ranch fencing is quoted after we walk the line.</p>
+                    </details>
+                    <details>
+                        <summary>What's the best fence to keep deer out?</summary>
+                        <p>A tall high-tensile game fence is the dependable way to keep deer out of a garden, orchard or yard in the Hill Country. Deer clear standard 4–6 foot fences easily. We'll recommend the height and layout for your property at the estimate.</p>
+                    </details>
+                    <details>
+                        <summary>Can you build a fence on rocky Hill Country ground?</summary>
+                        <p>Yes. Much of Dripping Springs has limestone just below the surface. When we hit rock, we <strong>drill or jackhammer</strong> the post holes to the proper depth and set posts in concrete, rather than shortening the hole. Rock and slopes are accounted for in your written quote.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need a permit for a fence in Dripping Springs?</summary>
+                        <p>It depends on where the property is. Inside city limits and in some ETJ subdivisions, the city's building rules apply; many HOAs require their own approval; rural county acreage usually follows deed restrictions instead. We check which rules apply to your address and pull a permit when one is required.</p>
+                    </details>
+                    <details>
+                        <summary>Do you serve Driftwood?</summary>
+                        <p>Yes. We build residential and ranch fences in Driftwood and along FM 150 and FM 1826, as well as Dripping Springs, Buda and Kyle.</p>
+                    </details>
+                    <details>
+                        <summary>Wood or metal for a Hill Country home?</summary>
+                        <p>Cedar gives privacy and a warm look; iron or aluminum keeps the view open and needs almost no upkeep. Many Dripping Springs homes use metal facing the view and cedar along the sides. See <a href="/blog/wood-vs-metal-fence-austin">wood vs. metal</a>.</p>
+                    </details>
+                    <details>
+                        <summary>How soon can you install a fence in Dripping Springs?</summary>
+                        <p>We are typically booked about a month out. Smaller projects — 250 linear feet or less — can often be scheduled within 1–2 weeks. Most residential fences are installed in a single day. Call <a href="tel:5127107116">(512) 710-7116</a> to get on the schedule.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" aria-labelledby="cta-heading">
+            <div class="container">
+                <h2 id="cta-heading">Get Your Free Dripping Springs Fence Estimate</h2>
+                <p>We'll walk your fence line, check your HOA and local rules, and give you a written quote — for a backyard or a whole ranch.</p>
+                <div class="cta-urgency" role="note"><span aria-hidden="true">⏰</span> Typically booked 3–4 weeks out — smaller jobs can often fit in sooner</div>
+                <div class="cta-buttons">
+                    <a href="tel:5127107116" class="cta-btn-call"><span aria-hidden="true">📞</span> Call (512) 710-7116</a>
+                    <a href="/contact" class="cta-btn-quote">Schedule Free Estimate →</a>
+                </div>
+            </div>
+        </section>
     </main>
-
-    <section class="bg-buda-primary text-white py-16" aria-label="Call to action">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold mb-4">Ready for Your Hill Country Fence Project?</h2>
-            <p class="text-xl mb-8 text-gray-300">Get a free estimate from your local fence experts. We specialize in Dripping Springs properties of all sizes.</p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="tel:5127107116" class="bg-buda-secondary hover:bg-red-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition">Call (512) 710-7116</a>
-                <a class="bg-white hover:bg-gray-100 text-buda-primary font-bold py-3 px-8 rounded-lg text-lg transition" href="/contact">Get Free Estimate</a>
-            </div>
-        </div>
-    </section>
-
-    <footer class="bg-gray-900 text-white py-12" role="contentinfo">
-        <div class="max-w-7xl mx-auto px-4">
-            <div class="grid md:grid-cols-4 gap-8">
+    <!-- Footer -->
+    <footer style="background:#111827;color:#fff;padding:3rem 0;" role="contentinfo">
+        <div class="container">
+            <div class="grid md:grid-cols-4 gap-8" style="margin-bottom:2rem;">
                 <div>
-                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-16 mb-4 rounded" width="180" height="64" loading="lazy">
-                    <p class="text-gray-400">Building Budaful fences for Dripping Springs and the Texas Hill Country since 2015.</p>
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" style="margin-bottom:1rem;" width="97" height="48" loading="lazy" decoding="async">
+                    <p style="color:#9ca3af;font-size:0.875rem;">Professional fence installation and repair in Austin, Buda, and Central Texas. Family-owned and operated since 2016.</p>
                 </div>
                 <div>
-                    <h4 class="font-bold mb-4">Services</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a class="hover:text-white" href="/services/deck-construction">Deck Construction</a></li>
-                        <li><a class="hover:text-white" href="/services/wood-fence-installation">Wood Fences</a></li>
-                        <li><a class="hover:text-white" href="/services/metal-fence-installation">Metal Fences</a></li>
-                        <li><a class="hover:text-white" href="/services/chain-link-fence-installation">Chain Link</a></li>
-                        <li><a class="hover:text-white" href="/services/fence-repair">Fence Repair</a></li>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Contact Us</h3>
+                    <address style="color:#9ca3af;font-size:0.875rem;font-style:normal;">
+                        <p style="margin-bottom:.5rem;"><strong>Address:</strong><br>308 Wincliff Dr<br>Buda, TX 78610</p>
+                        <p style="margin-bottom:.5rem;"><strong>Phone:</strong> <a href="tel:+15127107116" style="color:#9ca3af;">(512) 710-7116</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@budafenceco.com" style="color:#9ca3af;">info@budafenceco.com</a></p>
+                    </address>
+                </div>
+                <div>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Our Services</h3>
+                    <ul aria-label="Our services" style="color:#9ca3af;font-size:0.875rem;display:grid;gap:.5rem;">
+                        <li><a href="/services/wood-fence-installation">Wood Fences</a></li>
+                        <li><a href="/services/metal-fence-installation">Metal Fences</a></li>
+                        <li><a href="/services/chain-link-fence-installation">Chain Link Fences</a></li>
+                        <li><a href="/services/fence-repair">Fence Repair</a></li>
+                        <li><a href="/services/deck-construction">Deck Construction</a></li>
+                        <li><a href="/services">View All Services</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="font-bold mb-4">Service Areas</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a class="hover:text-white" href="/service-areas">View All Service Areas</a></li>
-                        <li><a class="hover:text-white" href="/service-areas/austin">Austin, TX</a></li>
-                        <li><a class="hover:text-white" href="/service-areas/buda">Buda, TX</a></li>
-                        <li><a class="hover:text-white" href="/service-areas/kyle">Kyle, TX</a></li>
-                        <li><a class="text-white font-medium" href="/service-areas/dripping-springs" aria-current="page">Dripping Springs, TX</a></li>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Service Areas</h3>
+                    <ul aria-label="Service areas" style="color:#9ca3af;font-size:0.875rem;display:grid;gap:.5rem;">
+                        <li><a href="/service-areas">View All Service Areas</a></li>
+                        <li><a href="/service-areas/austin">Austin, TX</a></li>
+                        <li><a href="/service-areas/buda">Buda, TX</a></li>
+                        <li><a href="/service-areas/kyle">Kyle, TX</a></li>
+                        <li><a href="/service-areas/dripping-springs">Dripping Springs, TX</a></li>
                     </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold mb-4">Contact</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a href="tel:5127107116" class="hover:text-white">(512) 710-7116</a></li>
-                        <li><a href="mailto:info@budafenceco.com" class="hover:text-white">info@budafenceco.com</a></li>
-                        <li>Mon-Fri: 6 AM - 6 PM</li>
-                        <li>Saturday: 9 AM - 2 PM</li>
-                    </ul>
+                    <h3 class="font-bold" style="margin-top:1.5rem;margin-bottom:.5rem;">Business Hours</h3>
+                    <p style="color:#9ca3af;font-size:0.875rem;">Mon–Fri: 6 AM – 6 PM<br>Saturday: 9 AM – 2 PM<br><span style="font-size:0.75rem;">(Emergency service available)</span></p>
                 </div>
             </div>
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
-                <p>&copy; <span id="copyright-year"></span> Buda Fence Company. All rights reserved.</p>
+            <div style="border-top:1px solid #374151;padding-top:2rem;text-align:center;">
+                <p style="color:#9ca3af;font-size:0.875rem;">&copy; <span id="copyright-year"></span> Buda Fence Company. All Rights Reserved. | <a href="/contact">Contact Us</a></p>
             </div>
         </div>
     </footer>
-
+    <!-- Mobile CTA bar -->
     <div class="mobile-cta-bar" role="complementary" aria-label="Quick contact">
         <a href="tel:5127107116" class="cta-call"><span aria-hidden="true">📞</span> Call Now</a>
         <a href="/contact" class="cta-quote">Free Estimate</a>
     </div>
-
     <script>
-    (function() {
-        var yearEl = document.getElementById('copyright-year');
-        if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-        var menu = document.getElementById('mobile-menu');
-        var button = document.getElementById('mobile-menu-button');
-        if (menu && button) {
-            button.addEventListener('click', function(e) {
-                e.stopPropagation();
-                var isOpen = menu.classList.contains('active');
-                if (isOpen) { menu.classList.remove('active'); button.setAttribute('aria-expanded','false'); }
-                else { menu.classList.add('active'); button.setAttribute('aria-expanded','true'); }
-            });
-            document.addEventListener('click', function(e) {
-                if (!menu.contains(e.target) && !button.contains(e.target) && menu.classList.contains('active')) {
-                    menu.classList.remove('active'); button.setAttribute('aria-expanded','false');
-                }
-            });
-            document.addEventListener('keydown', function(e) {
-                if (e.key === 'Escape' && menu.classList.contains('active')) {
-                    menu.classList.remove('active'); button.setAttribute('aria-expanded','false'); button.focus();
-                }
-            });
-            menu.querySelectorAll('a').forEach(function(link) {
-                link.addEventListener('click', function() { menu.classList.remove('active'); button.setAttribute('aria-expanded','false'); });
-            });
-        }
-
-        document.querySelectorAll('[data-dropdown]').forEach(function(dropdown) {
-            var btn = dropdown.querySelector('[data-dropdown-trigger]');
-            var ddMenu = dropdown.querySelector('[data-dropdown-menu]');
-            if (!btn || !ddMenu) return;
-            var items = ddMenu.querySelectorAll('[role="menuitem"]');
-
-            btn.addEventListener('click', function(e) {
-                e.preventDefault();
-                var wasOpen = ddMenu.classList.contains('dropdown-menu-active');
-                closeAll();
-                if (!wasOpen) { ddMenu.classList.add('dropdown-menu-active'); btn.setAttribute('aria-expanded','true'); }
-            });
-            btn.addEventListener('keydown', function(e) {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault(); closeAll();
-                    ddMenu.classList.add('dropdown-menu-active'); btn.setAttribute('aria-expanded','true');
-                    if (items.length) items[0].focus();
-                }
-                if (e.key === 'ArrowDown') {
+        document.addEventListener('DOMContentLoaded', function() {
+            var yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+            // Sticky header
+            var stickyHeader = document.getElementById('sticky-header');
+            if (stickyHeader) {
+                var scrollThreshold = 200;
+                window.addEventListener('scroll', function() {
+                    if (window.scrollY > scrollThreshold) {
+                        stickyHeader.classList.add('visible');
+                    } else {
+                        stickyHeader.classList.remove('visible');
+                    }
+                }, { passive: true });
+            }
+            // Mobile menu
+            var menuButton = document.getElementById('mobile-menu-button');
+            var mobileMenu = document.getElementById('mobile-menu');
+            if (menuButton && mobileMenu) {
+                menuButton.addEventListener('click', function(e) {
                     e.preventDefault();
-                    ddMenu.classList.add('dropdown-menu-active'); btn.setAttribute('aria-expanded','true');
-                    if (items.length) items[0].focus();
-                }
-            });
-            items.forEach(function(item, i) {
-                item.addEventListener('keydown', function(e) {
-                    if (e.key === 'ArrowDown') { e.preventDefault(); if (i < items.length - 1) items[i+1].focus(); }
-                    if (e.key === 'ArrowUp') { e.preventDefault(); if (i > 0) items[i-1].focus(); else btn.focus(); }
-                    if (e.key === 'Escape') { e.preventDefault(); ddMenu.classList.remove('dropdown-menu-active'); btn.setAttribute('aria-expanded','false'); btn.focus(); }
-                    if (e.key === 'Tab') { ddMenu.classList.remove('dropdown-menu-active'); btn.setAttribute('aria-expanded','false'); }
+                    e.stopPropagation();
+                    var isOpen = mobileMenu.classList.contains('active');
+                    if (isOpen) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    } else {
+                        mobileMenu.classList.add('active');
+                        menuButton.setAttribute('aria-expanded', 'true');
+                        document.body.style.overflow = 'hidden';
+                    }
+                });
+                mobileMenu.querySelectorAll('a').forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    });
+                });
+                document.addEventListener('click', function(e) {
+                    if (!mobileMenu.contains(e.target) && !menuButton.contains(e.target) && mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    }
+                });
+                document.addEventListener('keydown', function(e) {
+                    if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                        menuButton.focus();
+                    }
+                });
+            }
+            // Desktop dropdowns
+            document.querySelectorAll('.dropdown').forEach(function(dropdown) {
+                var btn = dropdown.querySelector('button');
+                var menu = dropdown.querySelector('.dropdown-menu');
+                if (!btn || !menu) return;
+                var menuItems = menu.querySelectorAll('[role="menuitem"]');
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    var isOpen = menu.classList.contains('active');
+                    closeAllDropdowns();
+                    if (!isOpen) {
+                        menu.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                    }
+                });
+                btn.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        var isOpen = menu.classList.contains('active');
+                        closeAllDropdowns();
+                        if (!isOpen) {
+                            menu.classList.add('active');
+                            btn.setAttribute('aria-expanded', 'true');
+                            if (menuItems.length) menuItems[0].focus();
+                        }
+                    }
+                    if (e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        menu.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                        if (menuItems.length) menuItems[0].focus();
+                    }
+                });
+                menuItems.forEach(function(item, index) {
+                    item.addEventListener('keydown', function(e) {
+                        if (e.key === 'ArrowDown') {
+                            e.preventDefault();
+                            if (index < menuItems.length - 1) menuItems[index + 1].focus();
+                        }
+                        if (e.key === 'ArrowUp') {
+                            e.preventDefault();
+                            if (index > 0) menuItems[index - 1].focus();
+                            else btn.focus();
+                        }
+                        if (e.key === 'Escape') {
+                            e.preventDefault();
+                            menu.classList.remove('active');
+                            btn.setAttribute('aria-expanded', 'false');
+                            btn.focus();
+                        }
+                        if (e.key === 'Tab') {
+                            menu.classList.remove('active');
+                            btn.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                });
+                document.addEventListener('click', function(e) {
+                    if (!dropdown.contains(e.target)) {
+                        menu.classList.remove('active');
+                        btn.setAttribute('aria-expanded', 'false');
+                    }
                 });
             });
-            document.addEventListener('click', function(e) {
-                if (!dropdown.contains(e.target)) { ddMenu.classList.remove('dropdown-menu-active'); btn.setAttribute('aria-expanded','false'); }
+            function closeAllDropdowns() {
+                document.querySelectorAll('.dropdown-menu.active').forEach(function(m) {
+                    m.classList.remove('active');
+                });
+                document.querySelectorAll('.dropdown button[aria-expanded="true"]').forEach(function(b) {
+                    b.setAttribute('aria-expanded', 'false');
+                });
+            }
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeAllDropdowns();
             });
         });
-
-        function closeAll() {
-            document.querySelectorAll('.dropdown-menu-active').forEach(function(m) { m.classList.remove('dropdown-menu-active'); });
-            document.querySelectorAll('[data-dropdown-trigger]').forEach(function(b) { b.setAttribute('aria-expanded','false'); });
-        }
-        document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeAll(); });
-    })();
     </script>
   <!-- site-fix:start -->
   <script>
@@ -534,55 +1022,5 @@
     })();
   </script>
   <!-- site-fix:end -->
-  <!-- site-nav-js:start -->
-  <script>
-    /* Menu bar behaviour — same as the homepage */
-    (function () {
-      var nav = document.querySelector('nav.site-nav');
-      if (!nav) return;
-      var btn = document.getElementById('sn-menu-button');
-      var menu = document.getElementById('sn-menu');
-      function fit() {
-        if (!menu.classList.contains('sn-open') || window.innerWidth >= 768) { menu.style.maxHeight = ''; menu.style.paddingBottom = ''; return; }
-        var top = Math.max(0, menu.getBoundingClientRect().top);
-        var bar = document.querySelector('.mobile-cta-bar');
-        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
-        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
-        menu.style.paddingBottom = (barH + 16) + 'px';
-      }
-      function setMenu(open) {
-        menu.classList.toggle('sn-open', open);
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        document.body.style.overflow = open ? 'hidden' : '';
-        setTimeout(fit, 0);
-      }
-      btn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); setMenu(!menu.classList.contains('sn-open')); });
-      menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
-      document.addEventListener('click', function (e) { if (menu.classList.contains('sn-open') && !menu.contains(e.target) && !btn.contains(e.target)) setMenu(false); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('sn-open')) { setMenu(false); btn.focus(); } });
-      window.addEventListener('resize', fit);
-      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
-
-      var dds = nav.querySelectorAll('.sn-dd');
-      function closeAll() { nav.querySelectorAll('.sn-dd-menu.sn-open').forEach(function (m) { m.classList.remove('sn-open'); }); nav.querySelectorAll('.sn-dd button').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); }
-      dds.forEach(function (dd) {
-        var b = dd.querySelector('button'), m = dd.querySelector('.sn-dd-menu'), items = m.querySelectorAll('a');
-        function open(focusFirst) { closeAll(); m.classList.add('sn-open'); b.setAttribute('aria-expanded', 'true'); if (focusFirst && items.length) items[0].focus(); }
-        b.addEventListener('click', function (e) { e.preventDefault(); if (m.classList.contains('sn-open')) closeAll(); else open(false); });
-        b.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.preventDefault(); open(true); } });
-        items.forEach(function (it, i) {
-          it.addEventListener('keydown', function (e) {
-            if (e.key === 'ArrowDown') { e.preventDefault(); if (i < items.length - 1) items[i + 1].focus(); }
-            if (e.key === 'ArrowUp') { e.preventDefault(); if (i > 0) items[i - 1].focus(); else b.focus(); }
-            if (e.key === 'Escape') { e.preventDefault(); closeAll(); b.focus(); }
-            if (e.key === 'Tab') closeAll();
-          });
-        });
-      });
-      document.addEventListener('click', function (e) { if (!nav.contains(e.target)) closeAll(); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
-    })();
-  </script>
-  <!-- site-nav-js:end -->
 </body>
 </html>

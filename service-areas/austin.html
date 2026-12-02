@@ -42,7 +42,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Austin Fence Company &amp; Installation | Buda Fence Company">
-    <meta name="twitter:description" content="Cedar, metal and chain link fence installation and repair across Austin. Free written estimates.">
+    <meta name="twitter:description" content="Cedar, metal and chain link fence installation and repair across Austin. Written quotes, permits pulled, 5-year workmanship warranty.">
     <meta name="twitter:image" content="https://budafenceco.com/images/austin-og-image.webp">
     <!-- Local SEO -->
     <meta name="geo.region" content="US-TX">
@@ -381,17 +381,17 @@
         .w-auto { width: auto; }
         .gap-8 { gap: 2rem; }
     
-        /* ===== AUSTIN PAGE ===== */
+        /* ===== CITY PAGE ===== */
         .crumbs { font-size: .875rem; color: #cbd5e1; margin-bottom: .75rem; }
         .crumbs a { color: #e2e8f0; text-decoration: underline; text-underline-offset: 2px; }
         .crumbs a:hover { color: #fff; }
         .hero-panel-desc a { color: #fca5a5; text-decoration: underline; }
         .container.narrow { max-width: 56rem; }
-        .austin-intro { background: #fff; padding: 4rem 0 3rem; }
-        .austin-intro p { font-size: 1.0625rem; color: #334155; margin-top: 1rem; line-height: 1.75; }
-        .austin-intro .section-heading { text-align: left; }
-        .austin-prices { background: #fff; padding: 4.5rem 0; }
-        .austin-prices .section-sub, .austin-rules .section-sub { margin-bottom: 1.75rem; }
+        .austin-intro, .city-intro { background: #fff; padding: 4rem 0 3rem; }
+        .austin-intro p, .city-intro p { font-size: 1.0625rem; color: #334155; margin-top: 1rem; line-height: 1.75; }
+        .austin-intro .section-heading, .city-intro .section-heading { text-align: left; }
+        .austin-prices, .city-prices { background: #fff; padding: 4.5rem 0; }
+        .austin-prices .section-sub, .austin-rules .section-sub, .city-prices .section-sub, .city-rules .section-sub { margin-bottom: 1.75rem; }
         .table-wrap { overflow-x: auto; border: 1px solid #e5e7eb; border-radius: .625rem; }
         .price-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
         .price-table th { background: #1e293b; color: #fff; text-align: left; padding: .85rem 1rem; font-weight: 600; }
@@ -400,7 +400,7 @@
         .price-table tbody tr:nth-child(even) { background: #f9fafb; }
         @media (max-width: 480px) { .price-table td:last-child { white-space: normal; } .price-table td, .price-table th { padding: .7rem .75rem; } }
         .note { margin-top: 1.25rem; color: #334155; font-size: .975rem; line-height: 1.7; }
-        .note a, .austin-intro a, .rule-card a { color: #dc2626; font-weight: 600; }
+        .note a, .austin-intro a, .city-intro a, .rule-card a { color: #dc2626; font-weight: 600; }
         .hood-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
         @media (min-width: 640px) { .hood-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (min-width: 1024px) { .hood-grid { grid-template-columns: repeat(3, 1fr); } }
@@ -408,7 +408,7 @@
         .hood-card h3 { font-size: 1.2rem; font-weight: 700; color: #1e293b; }
         .hood-card .hood-places { color: #dc2626; font-weight: 600; font-size: .9rem; margin: .35rem 0 .6rem; }
         .hood-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
-        .austin-rules { background: #f9fafb; padding: 4.5rem 0; }
+        .austin-rules, .city-rules { background: #f9fafb; padding: 4.5rem 0; }
         .rules-grid { display: grid; gap: 1.25rem; }
         @media (min-width: 768px) { .rules-grid { grid-template-columns: repeat(2, 1fr); } }
         .rule-card { background: #fff; border: 1px solid #e5e7eb; border-left: 4px solid #dc2626; border-radius: .5rem; padding: 1.25rem 1.35rem; }
@@ -428,6 +428,11 @@
         .project-tags { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; margin: .9rem 0 1rem; padding: 0; }
         .project-tags li { background: #f1f5f9; color: #334155; font-size: .8rem; font-weight: 600; padding: .25rem .6rem; border-radius: 999px; }
         .project-card .card-link { margin-top: auto; color: #dc2626; font-weight: 600; }
+        .ranch-list { display: grid; gap: 1rem; margin-top: 1.5rem; }
+        @media (min-width: 768px) { .ranch-list { grid-template-columns: repeat(2, 1fr); } }
+        .ranch-item { background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.25rem 1.35rem; }
+        .ranch-item h3 { font-size: 1.1rem; font-weight: 700; color: #1e293b; margin-bottom: .35rem; }
+        .ranch-item p { color: #475569; font-size: .95rem; line-height: 1.65; }
     </style>
     <!-- LocalBusiness Schema (identical to homepage) -->
     <script type="application/ld+json">
@@ -660,7 +665,7 @@
                 </div>
                 <div class="services-grid">
                     <article class="service-card">
-                        <img src="/images/horizontal-cedar-fence-800w.webp" srcset="/images/horizontal-cedar-fence-480w.webp 480w, /images/horizontal-cedar-fence-640w.webp 640w, /images/horizontal-cedar-fence-800w.webp 800w" sizes="(min-width: 1024px) 286px, 50vw" width="800" height="600" alt="Horizontal Western Red Cedar privacy fence with steel posts" loading="lazy" decoding="async">
+                        <img src="/images/horizontal-cedar-fence-800w.webp" srcset="/images/horizontal-cedar-fence-480w.webp 480w, /images/horizontal-cedar-fence-640w.webp 640w, /images/horizontal-cedar-fence-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Horizontal Western Red Cedar privacy fence with steel posts" loading="lazy" decoding="async">
                         <div class="service-card-body">
                             <h3>Cedar & Wood Fences</h3>
                             <p>Austin's most-requested fence. Cedar privacy, board-on-board and modern horizontal styles, stained with Ready Seal if you want it.</p>
@@ -674,7 +679,7 @@
                         </div>
                     </article>
                     <article class="service-card">
-                        <img src="/images/black-metal-fence-6ft-tall-800w.webp" srcset="/images/black-metal-fence-6ft-tall-480w.webp 480w, /images/black-metal-fence-6ft-tall-640w.webp 640w, /images/black-metal-fence-6ft-tall-800w.webp 800w" sizes="(min-width: 1024px) 286px, 50vw" width="800" height="600" alt="Six-foot black metal fence installed for a Central Texas home" loading="lazy" decoding="async">
+                        <img src="/images/black-metal-fence-6ft-tall-800w.webp" srcset="/images/black-metal-fence-6ft-tall-480w.webp 480w, /images/black-metal-fence-6ft-tall-640w.webp 640w, /images/black-metal-fence-6ft-tall-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Six-foot black metal fence installed for a Central Texas home" loading="lazy" decoding="async">
                         <div class="service-card-body">
                             <h3>Metal & Pool Fences</h3>
                             <p>Wrought iron and aluminum for front yards, views and pools — designed to meet Austin's Safe Fencing rules and pool code.</p>
@@ -688,7 +693,7 @@
                         </div>
                     </article>
                     <article class="service-card">
-                        <img src="/images/black-vinyl-chainlink-backyard-800w.webp" srcset="/images/black-vinyl-chainlink-backyard-480w.webp 480w, /images/black-vinyl-chainlink-backyard-640w.webp 640w, /images/black-vinyl-chainlink-backyard-800w.webp 800w" sizes="(min-width: 1024px) 286px, 50vw" width="800" height="534" alt="Black vinyl-coated chain link fence in a backyard" loading="lazy" decoding="async">
+                        <img src="/images/black-vinyl-chainlink-backyard-800w.webp" srcset="/images/black-vinyl-chainlink-backyard-480w.webp 480w, /images/black-vinyl-chainlink-backyard-640w.webp 640w, /images/black-vinyl-chainlink-backyard-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="534" alt="Black vinyl-coated chain link fence in a backyard" loading="lazy" decoding="async">
                         <div class="service-card-body">
                             <h3>Chain Link Fences</h3>
                             <p>The most affordable way to secure a yard, keep dogs in or mark a property line — galvanized or black vinyl-coated.</p>
@@ -702,7 +707,7 @@
                         </div>
                     </article>
                     <article class="service-card">
-                        <img src="/images/cedar-fence-after-800w.webp" srcset="/images/cedar-fence-after-480w.webp 480w, /images/cedar-fence-after-640w.webp 640w, /images/cedar-fence-after-800w.webp 800w" sizes="(min-width: 1024px) 286px, 50vw" width="800" height="602" alt="Cedar fence after repair and post replacement" loading="lazy" decoding="async">
+                        <img src="/images/cedar-fence-after-800w.webp" srcset="/images/cedar-fence-after-480w.webp 480w, /images/cedar-fence-after-640w.webp 640w, /images/cedar-fence-after-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="602" alt="Cedar fence after repair and post replacement" loading="lazy" decoding="async">
                         <div class="service-card-body">
                             <h3>Fence Repair</h3>
                             <p>Leaning sections, rotted posts, storm damage and sagging gates — fixed honestly, with repair-or-replace advice that fits the fence.</p>
