@@ -3,71 +3,462 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNRJYMYZ44"></script>
+    <!-- Preconnect to GA (connection ready when script loads) -->
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <!-- Google Analytics — deferred until after first paint for mobile performance -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HNRJYMYZ44');
+      // Delay GA loading until browser is idle (after LCP)
+      function loadGA() {
+        var s = document.createElement('script');
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-HNRJYMYZ44';
+        s.async = true;
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-HNRJYMYZ44');
+      }
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadGA, { timeout: 3000 });
+      } else {
+        setTimeout(loadGA, 2000);
+      }
     </script>
-    <title>Fence Repair in Austin, TX | Emergency & Same-Day Service | Buda Fence Company</title>
-    <meta name="description" content="Professional fence repair in Austin, TX. We fix storm damage, broken posts, leaning sections, and sagging gates. Most repairs completed within 48 hours. Call (512) 710-7116!">
-    <meta name="keywords" content="fence repair austin, fence repair buda tx, broken fence post repair, storm damage fence repair, gate repair austin, emergency fence repair central texas">
+    <!-- Primary Meta Tags -->
+    <title>Fence Repair in Austin, Buda &amp; Kyle, TX | Buda Fence Company</title>
+    <meta name="description" content="Fence repair in Austin, Buda and Kyle: rotted posts ($175 each), leaning fences, storm damage and sagging gates. Most repairs within 48 hours.">
     <meta name="author" content="Buda Fence Company">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <!-- FIXED: Removed .html from canonical -->
     <link rel="canonical" href="https://budafenceco.com/services/fence-repair">
-    <meta name="theme-color" content="#1e293b">
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <!-- FIXED: Removed .html from og:url -->
     <meta property="og:url" content="https://budafenceco.com/services/fence-repair">
-    <meta property="og:title" content="Fence Repair in Austin, TX | Buda Fence Company">
-    <meta property="og:description" content="Professional fence repair — storm damage, broken posts, leaning sections, sagging gates. Most repairs within 48 hours. Call (512) 710-7116.">
-    <meta property="og:image" content="https://budafenceco.com/images/og-image.webp">
-    <meta property="og:image:alt" content="Buda Fence Company — professional fence repair services in Austin, TX">
+    <meta property="og:title" content="Fence Repair in Austin, Buda &amp; Kyle, TX | Buda Fence Company">
+    <meta property="og:description" content="Post replacement, storm damage, leaning fences and gate repair on wood, metal and chain link fences. Honest repair-or-replace advice.">
+    <meta property="og:image" content="https://budafenceco.com/images/fence-repair-completed.webp">
+    <meta property="og:image:alt" content="Completed fence repair by Buda Fence Company">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Buda Fence Company">
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Fence Repair in Austin, TX | Buda Fence Company">
-    <meta name="twitter:description" content="Professional fence repair — storm damage, broken posts, sagging gates. Most repairs within 48 hours.">
-    <meta name="twitter:image" content="https://budafenceco.com/images/og-image.webp">
+    <meta name="twitter:title" content="Fence Repair in Austin, Buda &amp; Kyle, TX | Buda Fence Company">
+    <meta name="twitter:description" content="Post replacement, storm damage, leaning fences and gate repair on wood, metal and chain link fences. Honest repair-or-replace advice.">
+    <meta name="twitter:image" content="https://budafenceco.com/images/fence-repair-completed.webp">
+    <!-- Local SEO -->
     <meta name="geo.region" content="US-TX">
-    <meta name="geo.placename" content="Buda, Texas">
-    <meta name="geo.position" content="30.09939;-97.86756">
-    <meta name="ICBM" content="30.09939, -97.86756">
+    <meta name="geo.placename" content="Austin, Texas">
+    <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-    <link rel="preconnect" href="https://www.googletagmanager.com">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Preload hero image -->
+    <link rel="preload" href="/images/hero-section-640.webp" as="image" type="image/webp" fetchpriority="high">
     <style>
-        html, body { max-width: 100vw; overflow-x: hidden; }
-        * { max-width: 100%; word-wrap: break-word; overflow-wrap: break-word; }
-        .skip-link { position: absolute; top: -40px; left: 0; background: #dc2626; color: #fff; padding: 8px 16px; z-index: 100; text-decoration: none; transition: top .3s; }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; color: #1e293b; background-color: #f9fafb; overflow-x: hidden; }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; }
+        button { font-family: inherit; cursor: pointer; border: none; background: none; }
+        /* Brand colors */
+        /* Layout */
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+        /* Typography helpers */
+        .font-bold { font-weight: 700; }
+        ul { list-style: none; }
+        /* Accessibility */
+        a:focus, button:focus { outline: 2px solid #dc2626; outline-offset: 2px; }
+        .skip-link { position: absolute; top: -40px; left: 0; background: #dc2626; color: #fff; padding: 8px; z-index: 100; border-radius: 0 0 4px 0; }
         .skip-link:focus { top: 0; }
-        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border-width: 0; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+        /* Buttons */
+        .btn { display: inline-block; padding: 1rem 2rem; border-radius: .5rem; font-weight: 600; text-align: center; transition: all .2s ease; cursor: pointer; }
+        .btn-primary { background-color: #dc2626; color: #fff; }
+        .btn-primary:hover { background-color: #b91c1c; }
+        /* ===== STICKY HEADER ===== */
+        .sticky-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: #ffffff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 0.75rem 0;
+            transform: translateY(-100%);
+            transition: transform 0.3s ease;
+        }
+        .sticky-header.visible { transform: translateY(0); }
+        .sticky-header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .sticky-header-phone {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #dc2626;
+            text-decoration: none;
+        }
+        .sticky-header-phone:hover { color: #b91c1c; }
+        @media (max-width: 767px) {
+            .sticky-header-phone { font-size: 1rem; }
+        }
+        /* Mobile header elements */
+        .mobile-only {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        @media(min-width:768px){
+            .mobile-only { display: none !important; }
+        }
+        /* ===== NAVIGATION ===== */
+        nav { background-color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1); position: sticky; top: 0; z-index: 50; }
+        nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; padding-bottom: 1rem; }
+        .desktop-nav { display: none; }
+        @media(min-width:768px){ .desktop-nav { display: flex; align-items: center; gap: 2rem; } }
+        .mobile-menu { display: none; background-color: #fff; border-top: 1px solid #e5e7eb; }
+        .mobile-menu.active { display: block; }
+        .dropdown { position: relative; }
+        .dropdown button { background: none !important; border: none !important; padding: 0 !important; margin: 0 !important; font: inherit !important; color: inherit !important; cursor: pointer; line-height: inherit !important; }
+        .dropdown-menu { position: absolute; top: 100%; left: 0; background-color: #fff; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); border-radius: .5rem; padding: .5rem 0; min-width: max-content; z-index: 50; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all .2s ease; }
+        .dropdown:hover .dropdown-menu, .dropdown-menu.active { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-menu a { display: block; padding: .5rem 1rem; white-space: nowrap; color: #374151; transition: background-color .2s ease; }
+        .dropdown-menu a:hover, .dropdown-menu a:focus { background-color: #f3f4f6; color: #dc2626; }
+        /* ===== HERO (HYBRID: SEO + CONVERSION) ===== */
+        .hero-bg {
+            background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-640.webp');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #fff;
+            padding: 4rem 1.5rem;
+        }
+        @media(min-width:640px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-960.webp'); } }
+        @media(min-width:768px){ .hero-bg { padding: 5rem 1.5rem; } }
+        @media(min-width:1024px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-1280.webp'); } }
+        @media(min-width:1280px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-1440.webp'); } }
+        .hero-inner { max-width: 1280px; margin: 0 auto; display: grid; gap: 3rem; align-items: center; }
+        @media(min-width:1024px){ .hero-inner { grid-template-columns: 1fr 1fr; } }
+        
+        .hero-badge { display: inline-flex; align-items: center; gap: .5rem; background: rgba(234,179,8,.15); border: 1px solid rgba(234,179,8,.4); color: #fde68a; font-size: .8125rem; font-weight: 600; padding: .375rem 1rem; border-radius: 9999px; margin-bottom: 1.25rem; }
+        .hero-h1 { font-size: 2.25rem; font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
+        @media(min-width:768px){ .hero-h1 { font-size: 3rem; } }
+        .hero-sub { font-size: 1.125rem; color: #e2e8f0; margin-bottom: 1.5rem; line-height: 1.6; }
+        
+        /* HUGE PHONE NUMBER - CONVERSION OPTIMIZED */
+        .hero-phone {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #dc2626;
+            background: #ffffff;
+            padding: 0.875rem 1.75rem;
+            border-radius: .5rem;
+            display: inline-block;
+            margin-bottom: 1.25rem;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all .2s ease;
+        }
+        .hero-phone:hover {
+            background: #fef2f2;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+            transform: translateY(-2px);
+        }
+        @media(min-width:768px){ .hero-phone { font-size: 2rem; } }
+        
+        /* SINGLE CTA - CONVERSION OPTIMIZED */
+        .hero-cta {
+            background: #dc2626;
+            color: #fff;
+            padding: 1rem 2.5rem;
+            border-radius: .5rem;
+            font-weight: 700;
+            font-size: 1.0625rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: background .2s;
+            border: 2px solid rgba(255,255,255,.3);
+            margin-bottom: 1.5rem;
+        }
+        .hero-cta:hover { background: #b91c1c; }
+        @media (max-width: 767px) {
+            .hero-cta {
+                display: block;
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+        .hero-trust { display: flex; flex-wrap: wrap; gap: .75rem; }
+        .hero-trust-item { display: flex; align-items: center; gap: .375rem; font-size: .8125rem; color: #cbd5e1; }
+        .hero-trust-item svg { width: 1rem; height: 1rem; color: #4ade80; flex-shrink: 0; }
+        /* SEO CONTENT PANEL - RESTORED */
+        .hero-panel { background: rgba(255,255,255,.08); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.15); border-radius: .75rem; padding: 2rem; }
+        @supports not (backdrop-filter:blur(8px)){ .hero-panel { background: rgba(255,255,255,.15); } }
+        /* Disable expensive blur on mobile for GPU performance */
+        @media(max-width:767px){ .hero-panel { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(30,41,59,.92); } }
+        .hero-panel h2 { font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 1.25rem; }
+        .hero-panel-item { display: flex; align-items: flex-start; gap: .875rem; margin-bottom: 1.125rem; }
+        .hero-panel-item:last-child { margin-bottom: 0; }
+        .hero-panel-icon { width: 2.25rem; height: 2.25rem; background: rgba(220,38,38,.2); border-radius: .375rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .hero-panel-icon svg { width: 1.25rem; height: 1.25rem; color: #fca5a5; }
+        .hero-panel-title { font-weight: 700; color: #fff; font-size: .9375rem; }
+        .hero-panel-desc { font-size: .8125rem; color: #94a3b8; margin-top: .1rem; }
+        /* ===== TRUST BADGES ===== */
+        .trust-badges {
+            background: #fff;
+            padding: 2rem 1.5rem;
+            border-bottom: 3px solid #dc2626;
+        }
+        .trust-badges-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            text-align: center;
+        }
+        @media(min-width:640px){ .trust-badges-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(min-width:1024px){ .trust-badges-grid { grid-template-columns: repeat(5, 1fr); } }
+        .trust-badge-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: .5rem;
+        }
+        .trust-badge-icon { font-size: 2rem; }
+        .trust-badge-text {
+            font-weight: 700;
+            color: #1e293b;
+            font-size: .9375rem;
+            line-height: 1.3;
+        }
+        /* ===== STATS BAR ===== */
+        /* Below-fold rendering optimization — skip layout/paint until scrolled into view */
+        .stats-bar, .quote-strip, .services-section, .materials-section, .areas-section, .reviews-section, .resources-section, .faq-section, .cta-section {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 500px;
+        }
+        .stats-bar { background: #dc2626; color: #fff; padding: 1.25rem 0; }
+        .stats-inner { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; text-align: center; }
+        @media(min-width:640px){ .stats-inner { grid-template-columns: repeat(4,1fr); } }
+        .stat-num { font-size: 1.75rem; font-weight: 700; }
+        .stat-lbl { font-size: .8125rem; opacity: .9; }
+        /* ===== QUOTE STRIP ===== */
+        .quote-strip { background: #1e293b; padding: 2.5rem 1.5rem; }
+        .quote-strip-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+        .quote-strip blockquote { font-size: 1.375rem; font-style: italic; color: #e2e8f0; line-height: 1.6; margin-bottom: 1rem; }
+        @media(min-width:768px){ .quote-strip blockquote { font-size: 1.625rem; } }
+        .quote-strip blockquote::before { content: '\201C'; font-size: 3rem; color: #dc2626; line-height: 0; vertical-align: -.5rem; margin-right: .25rem; }
+        .quote-strip blockquote::after { content: '\201D'; font-size: 3rem; color: #dc2626; line-height: 0; vertical-align: -.5rem; margin-left: .25rem; }
+        .quote-strip cite { color: #94a3b8; font-size: .9rem; font-style: normal; font-weight: 600; }
+        /* ===== SERVICES ===== */
+        .services-section { background: #fff; padding: 5rem 0; }
+        .section-heading { font-size: 2rem; font-weight: 700; color: #111827; margin-bottom: .5rem; }
+        .section-sub { font-size: 1.0625rem; color: #6b7280; max-width: 48rem; }
+        .services-grid { display: grid; gap: 1.5rem; }
+        @media(min-width:640px){ .services-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .services-grid { grid-template-columns: repeat(4,1fr); } }
+        .service-card { background: #fff; border-radius: .625rem; border: 2px solid #e5e7eb; overflow: hidden; transition: all .3s ease; display: flex; flex-direction: column; }
+        .service-card:hover { border-color: #dc2626; box-shadow: 0 12px 28px rgba(0,0,0,.12); transform: translateY(-3px); }
+        .service-card img { width: 100%; height: 13rem; object-fit: cover; }
+        .service-card-body { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+        .service-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: .625rem; }
+        .service-card p { color: #4b5563; font-size: .9rem; margin-bottom: 1rem; line-height: 1.55; flex: 1; }
+        .service-card ul { margin-bottom: 1.25rem; }
+        .service-card li { color: #374151; font-size: .85rem; padding: .2rem 0; }
+        .service-card a.card-link { color: #dc2626; font-weight: 600; font-size: .9rem; }
+        .service-card a.card-link:hover { text-decoration: underline; }
+        /* ===== MATERIALS ===== */
+        .materials-section { background: #1e293b; padding: 5rem 0; }
+        .materials-section .section-heading { color: #fff; }
+        .materials-section .section-sub { color: #94a3b8; }
+        .materials-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .materials-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .materials-grid { grid-template-columns: repeat(4,1fr); } }
+        .material-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: .625rem; padding: 1.5rem; transition: background .2s, border-color .2s; }
+        .material-card:hover { background: rgba(255,255,255,.1); border-color: rgba(220,38,38,.5); }
+        .material-tag { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: .2rem .625rem; border-radius: 9999px; margin-bottom: .75rem; }
+        .tag-standard { background: #166534; color: #bbf7d0; }
+        .tag-recommended { background: #1e40af; color: #bfdbfe; }
+        .material-icon { font-size: 2rem; margin-bottom: .75rem; }
+        .material-card h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: .5rem; }
+        .material-card p { font-size: .875rem; color: #94a3b8; line-height: 1.6; }
+        /* ===== SERVICE AREAS ===== */
+        .areas-section { background: #f9fafb; padding: 5rem 0; }
+        .areas-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .areas-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .areas-grid { grid-template-columns: repeat(4,1fr); } }
+        .area-card { background: #fff; border-radius: .625rem; box-shadow: 0 2px 8px rgba(0,0,0,.07); padding: 1.5rem; text-align: center; display: block; text-decoration: none; transition: box-shadow .2s, transform .2s; }
+        .area-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.12); transform: translateY(-2px); }
+        .area-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: .375rem; }
+        .area-card p { font-size: .875rem; color: #6b7280; margin-bottom: .75rem; }
+        .area-card span { color: #dc2626; font-weight: 600; font-size: .875rem; }
+        .area-note { background: #fff; border-radius: .5rem; box-shadow: 0 1px 4px rgba(0,0,0,.06); padding: 1.25rem 2rem; margin-top: 1.5rem; text-align: center; }
+        .area-note p { color: #374151; font-size: .9375rem; }
+        .area-note a { color: #dc2626; font-weight: 600; }
+        /* ===== REVIEWS ===== */
+        .reviews-section { background: #fff; padding: 5rem 0; }
+        .reviews-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:768px){ .reviews-grid { grid-template-columns: repeat(3,1fr); } }
+        .review-card { background: #f9fafb; border-radius: .625rem; padding: 1.75rem; border-left: 4px solid #dc2626; position: relative; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+        .review-badge { position: absolute; top: 1rem; right: 1rem; background: #f0fdf4; color: #15803d; font-size: .7rem; font-weight: 700; padding: .2rem .625rem; border-radius: 9999px; border: 1px solid #bbf7d0; }
+        .review-stars { color: #f59e0b; font-size: 1.1rem; letter-spacing: .1em; margin-bottom: .75rem; }
+        .review-text { color: #374151; font-size: .9375rem; line-height: 1.7; margin-bottom: 1rem; font-style: italic; }
+        .review-author { font-weight: 700; color: #1e293b; font-size: .9rem; }
+        .review-location { color: #6b7280; font-size: .8rem; }
+        .reviews-aggregate { text-align: center; margin-top: 2rem; }
+        .reviews-aggregate p { color: #6b7280; font-size: .9375rem; }
+        /* ===== BLOG RESOURCES ===== */
+        .resources-section { background: #f1f5f9; padding: 5rem 0; }
+        .resources-grid { display: grid; gap: 1rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .resources-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .resources-grid { grid-template-columns: repeat(3,1fr); } }
+        .resource-card { background: #fff; border: 1px solid #e5e7eb; border-radius: .5rem; padding: 1.25rem; display: flex; align-items: flex-start; gap: .875rem; transition: border-color .2s, box-shadow .2s; text-decoration: none; color: inherit; }
+        .resource-card:hover { border-color: #dc2626; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+        .resource-icon { font-size: 1.5rem; flex-shrink: 0; }
+        .resource-card h3 { font-size: .9rem; font-weight: 700; color: #1e293b; margin-bottom: .2rem; }
+        .resource-card p { font-size: .8rem; color: #6b7280; line-height: 1.4; }
+        /* ===== FAQ ===== */
+        .faq-section { background: #fff; padding: 5rem 0; }
+        .faq-list { max-width: 56rem; margin: 2.5rem auto 0; display: grid; gap: .75rem; }
+        details { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: .5rem; padding: 1.125rem; }
+        details[open] { border-color: #dc2626; background: #fff; }
+        summary { cursor: pointer; font-weight: 700; color: #111827; list-style: none; padding-right: 1.5rem; position: relative; font-size: 1rem; }
+        summary::-webkit-details-marker { display: none; }
+        summary::after { content: '+'; position: absolute; right: 0; top: 0; color: #dc2626; font-weight: 700; font-size: 1.25rem; line-height: 1; }
+        details[open] summary::after { content: '\2212'; }
+        details p { margin-top: .75rem; color: #374151; font-size: .9375rem; line-height: 1.7; }
+        details a { color: #dc2626; font-weight: 600; }
+        /* ===== CTA ===== */
+        .cta-section { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); padding: 5rem 0; text-align: center; }
+        .cta-section h2 { font-size: 2.25rem; font-weight: 700; color: #fff; margin-bottom: 1rem; }
+        .cta-section p { font-size: 1.0625rem; color: #e2e8f0; max-width: 42rem; margin: 0 auto 1rem; }
+        .cta-urgency { display: inline-block; background: rgba(220,38,38,.2); border: 1px solid rgba(220,38,38,.4); color: #fca5a5; font-size: .875rem; font-weight: 600; padding: .375rem 1.125rem; border-radius: 9999px; margin-bottom: 2rem; }
+        .cta-buttons { display: flex; flex-direction: column; gap: 1rem; justify-content: center; }
+        @media(min-width:640px){ .cta-buttons { flex-direction: row; } }
+        .cta-btn-call { background: #fff; color: #1e293b; padding: 1rem 2.25rem; border-radius: .375rem; font-weight: 700; font-size: 1.0625rem; text-decoration: none; transition: background .2s; }
+        .cta-btn-call:hover { background: #f3f4f6; }
+        .cta-btn-quote { background: #dc2626; color: #fff; padding: 1rem 2.25rem; border-radius: .375rem; font-weight: 700; font-size: 1.0625rem; text-decoration: none; transition: background .2s; border: 2px solid rgba(255,255,255,.25); }
+        .cta-btn-quote:hover { background: #b91c1c; }
+        /* Mobile CTA bar */
         .mobile-cta-bar { display: none; }
         @media (max-width: 767px) {
-            .mobile-cta-bar { display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50; background: #1e293b; padding: 10px 16px; gap: 10px; box-shadow: 0 -4px 12px rgba(0,0,0,0.2); }
-            .mobile-cta-bar a { flex: 1; text-align: center; padding: 12px 8px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; }
+            .mobile-cta-bar {
+                display: flex;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 50;
+                background: #1e293b;
+                padding: 10px 16px;
+                gap: 10px;
+                box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+            }
+            .mobile-cta-bar a {
+                flex: 1;
+                text-align: center;
+                padding: 12px 8px;
+                border-radius: 8px;
+                font-weight: 600;
+                font-size: 15px;
+                text-decoration: none;
+            }
             .mobile-cta-bar .cta-call { background: #dc2626; color: #fff; }
             .mobile-cta-bar .cta-quote { background: #fff; color: #1e293b; }
-            footer { padding-bottom: 80px !important; }
+            footer { padding-bottom: 80px; }
         }
-        @media (max-width: 768px) {
-            .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-            .table-scroll table { min-width: 600px; }
-            table { font-size: 0.75rem; }
-        }
+        /* Responsive */
+        @media(max-width:767px){ .md\:hidden { display: block !important; } .mobile-menu.active { display: block; } }
+        @media(min-width:768px){ .md\:flex { display: flex; } .md\:hidden { display: none; } }
+        .grid { display: grid; gap: 2rem; }
+        @media(min-width:768px){ .md\:grid-cols-4 { grid-template-columns: repeat(4,1fr); } }
+        .h-12 { height: 3rem; }
+        .w-auto { width: auto; }
+        .gap-8 { gap: 2rem; }
+    
+        /* ===== CITY PAGE ===== */
+        .crumbs { font-size: .875rem; color: #cbd5e1; margin-bottom: .75rem; }
+        .crumbs a { color: #e2e8f0; text-decoration: underline; text-underline-offset: 2px; }
+        .crumbs a:hover { color: #fff; }
+        .hero-panel-desc a { color: #fca5a5; text-decoration: underline; }
+        .container.narrow { max-width: 56rem; }
+        .austin-intro, .city-intro { background: #fff; padding: 4rem 0 3rem; }
+        .austin-intro p, .city-intro p { font-size: 1.0625rem; color: #334155; margin-top: 1rem; line-height: 1.75; }
+        .austin-intro .section-heading, .city-intro .section-heading { text-align: left; }
+        .austin-prices, .city-prices { background: #fff; padding: 4.5rem 0; }
+        .austin-prices .section-sub, .austin-rules .section-sub, .city-prices .section-sub, .city-rules .section-sub { margin-bottom: 1.75rem; }
+        .table-wrap { overflow-x: auto; border: 1px solid #e5e7eb; border-radius: .625rem; }
+        .price-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+        .price-table th { background: #1e293b; color: #fff; text-align: left; padding: .85rem 1rem; font-weight: 600; }
+        .price-table td { padding: .8rem 1rem; border-top: 1px solid #e5e7eb; color: #1e293b; }
+        .price-table td:last-child { font-weight: 600; white-space: nowrap; }
+        .price-table tbody tr:nth-child(even) { background: #f9fafb; }
+        @media (max-width: 480px) { .price-table td:last-child { white-space: normal; } .price-table td, .price-table th { padding: .7rem .75rem; } }
+        .note { margin-top: 1.25rem; color: #334155; font-size: .975rem; line-height: 1.7; }
+        .note a, .austin-intro a, .city-intro a, .rule-card a { color: #dc2626; font-weight: 600; }
+        .hood-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media (min-width: 640px) { .hood-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .hood-grid { grid-template-columns: repeat(3, 1fr); } }
+        .hood-card { background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.5rem; }
+        .hood-card h3 { font-size: 1.2rem; font-weight: 700; color: #1e293b; }
+        .hood-card .hood-places { color: #dc2626; font-weight: 600; font-size: .9rem; margin: .35rem 0 .6rem; }
+        .hood-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .austin-rules, .city-rules { background: #f9fafb; padding: 4.5rem 0; }
+        .rules-grid { display: grid; gap: 1.25rem; }
+        @media (min-width: 768px) { .rules-grid { grid-template-columns: repeat(2, 1fr); } }
+        .rule-card { background: #fff; border: 1px solid #e5e7eb; border-left: 4px solid #dc2626; border-radius: .5rem; padding: 1.25rem 1.35rem; }
+        .rule-card h3 { font-size: 1.1rem; font-weight: 700; color: #1e293b; margin-bottom: .4rem; }
+        .rule-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .resources-grid .resource-card h3 { margin: 0; }
+        .projects-section { background: #f9fafb; padding: 5rem 0; }
+        .projects-grid { display: grid; gap: 1.5rem; margin-top: 2.5rem; }
+        @media (min-width: 640px) { .projects-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .projects-grid { grid-template-columns: repeat(3, 1fr); } }
+        .project-card { margin: 0; background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; overflow: hidden; display: flex; flex-direction: column; }
+        .project-card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+        .project-card figcaption { padding: 1.25rem 1.35rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+        .project-card .project-place { color: #dc2626; font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+        .project-card h3 { font-size: 1.15rem; font-weight: 700; color: #1e293b; margin: .3rem 0 .5rem; }
+        .project-card p { color: #475569; font-size: .95rem; line-height: 1.6; }
+        .project-tags { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; margin: .9rem 0 1rem; padding: 0; }
+        .project-tags li { background: #f1f5f9; color: #334155; font-size: .8rem; font-weight: 600; padding: .25rem .6rem; border-radius: 999px; }
+        .project-card .card-link { margin-top: auto; color: #dc2626; font-weight: 600; }
+        .ranch-list { display: grid; gap: 1rem; margin-top: 1.5rem; }
+        @media (min-width: 768px) { .ranch-list { grid-template-columns: repeat(2, 1fr); } }
+        .ranch-item { background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.25rem 1.35rem; }
+        .ranch-item h3 { font-size: 1.1rem; font-weight: 700; color: #1e293b; margin-bottom: .35rem; }
+        .ranch-item p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .review-quote { margin: 0; background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.25rem 1.35rem; }
+        .review-quote blockquote { margin: 0; color: #1e293b; font-size: 1rem; line-height: 1.65; }
+        .review-quote figcaption { margin-top: .6rem; color: #475569; font-size: .9rem; font-weight: 600; }
+        .review-quote figcaption span { color: #dc2626; font-weight: 600; }
+        .hood-card h3 a { text-decoration: none; }
+        .hood-card h3 a:hover { color: #dc2626 !important; }
     </style>
+    <!-- LocalBusiness Schema (identical to homepage) -->
     <script type="application/ld+json">
-    {"@context": "https://schema.org", "@type": "Service", "serviceType": "Fence Repair", "provider": {"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://budafenceco.com/#organization", "name": "Buda Fence Company", "alternateName": "Buda Fence Co", "description": "Professional fence installation and repair in Austin, Buda, Kyle, and Central Texas. Western Red Cedar, steel posts, 5-year workmanship warranty. Family-owned since 2016.", "image": "https://budafenceco.com/images/buda-fence-logo.webp", "logo": "https://budafenceco.com/images/buda-fence-logo.webp", "url": "https://budafenceco.com", "telephone": "+1-512-710-7116", "email": "info@budafenceco.com", "foundingDate": "2016", "founder": {"@type": "Person", "name": "William Espich"}, "address": {"@type": "PostalAddress", "streetAddress": "308 Wincliff Dr", "addressLocality": "Buda", "addressRegion": "TX", "postalCode": "78610", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "30.09939", "longitude": "-97.86756"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "06:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}], "priceRange": "$$", "areaServed": [{"@type": "City", "name": "Austin", "sameAs": "https://en.wikipedia.org/wiki/Austin,_Texas"}, {"@type": "City", "name": "Buda", "sameAs": "https://en.wikipedia.org/wiki/Buda,_Texas"}, {"@type": "City", "name": "Kyle", "sameAs": "https://en.wikipedia.org/wiki/Kyle,_Texas"}, {"@type": "City", "name": "Dripping Springs", "sameAs": "https://en.wikipedia.org/wiki/Dripping_Springs,_Texas"}, {"@type": "City", "name": "San Marcos"}, {"@type": "City", "name": "Wimberley"}, {"@type": "City", "name": "New Braunfels"}], "sameAs": ["https://www.facebook.com/budafenceco", "https://g.page/r/CchtpxVnPmrGEAE"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Fence Installation Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wood Fence Installation", "description": "Premium Western Red Cedar fence installation with steel posts"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal Fence Installation", "description": "Wrought iron and aluminum fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chain Link Fence Installation", "description": "Galvanized and vinyl-coated chain link fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence Repair", "description": "Storm damage repair, post replacement, gate repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deck Construction", "description": "Custom deck building and construction services"}}]}}, "areaServed": [{"@type": "City", "name": "Austin", "containedInPlace": {"@type": "State", "name": "Texas"}}, {"@type": "City", "name": "Buda", "containedInPlace": {"@type": "State", "name": "Texas"}}, {"@type": "City", "name": "Kyle", "containedInPlace": {"@type": "State", "name": "Texas"}}, {"@type": "City", "name": "Dripping Springs", "containedInPlace": {"@type": "State", "name": "Texas"}}], "description": "Professional fence repair services in Austin, TX. We repair storm damage, broken posts, leaning fences, sagging gates, and more. Same-day emergency service available."}
+    {"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://budafenceco.com/#organization", "name": "Buda Fence Company", "alternateName": "Buda Fence Co", "description": "Professional fence installation and repair in Austin, Buda, Kyle, and Central Texas. Western Red Cedar, steel posts, 5-year workmanship warranty. Family-owned since 2016.", "image": "https://budafenceco.com/images/buda-fence-logo.webp", "logo": "https://budafenceco.com/images/buda-fence-logo.webp", "url": "https://budafenceco.com", "telephone": "+1-512-710-7116", "email": "info@budafenceco.com", "foundingDate": "2016", "founder": {"@type": "Person", "name": "William Espich"}, "address": {"@type": "PostalAddress", "streetAddress": "308 Wincliff Dr", "addressLocality": "Buda", "addressRegion": "TX", "postalCode": "78610", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "30.09939", "longitude": "-97.86756"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "06:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}], "priceRange": "$$", "areaServed": [{"@type": "City", "name": "Austin", "sameAs": "https://en.wikipedia.org/wiki/Austin,_Texas"}, {"@type": "City", "name": "Buda", "sameAs": "https://en.wikipedia.org/wiki/Buda,_Texas"}, {"@type": "City", "name": "Kyle", "sameAs": "https://en.wikipedia.org/wiki/Kyle,_Texas"}, {"@type": "City", "name": "Dripping Springs", "sameAs": "https://en.wikipedia.org/wiki/Dripping_Springs,_Texas"}, {"@type": "City", "name": "San Marcos"}, {"@type": "City", "name": "Wimberley"}, {"@type": "City", "name": "New Braunfels"}], "sameAs": ["https://www.facebook.com/budafenceco", "https://g.page/r/CchtpxVnPmrGEAE"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Fence Installation Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wood Fence Installation", "description": "Premium Western Red Cedar fence installation with steel posts"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal Fence Installation", "description": "Wrought iron and aluminum fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chain Link Fence Installation", "description": "Galvanized and vinyl-coated chain link fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence Repair", "description": "Storm damage repair, post replacement, gate repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deck Construction", "description": "Custom deck building and construction services"}}]}}
     </script>
-    <!-- FIXED: Removed .html from breadcrumb schema -->
+    <!-- Service Schema -->
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://budafenceco.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://budafenceco.com/services"},{"@type":"ListItem","position":3,"name":"Fence Repair","item":"https://budafenceco.com/services/fence-repair"}]}
+    {"@context": "https://schema.org", "@type": "Service", "@id": "https://budafenceco.com/services/fence-repair#service", "name": "Fence repair", "serviceType": "Fence repair", "url": "https://budafenceco.com/services/fence-repair", "provider": {"@id": "https://budafenceco.com/#organization"}, "areaServed": [{"@type": "City", "name": "Austin"}, {"@type": "City", "name": "Buda"}, {"@type": "City", "name": "Kyle"}, {"@type": "City", "name": "Dripping Springs"}, {"@type": "City", "name": "Sunset Valley"}, {"@type": "City", "name": "West Lake Hills"}, {"@type": "City", "name": "Bee Cave"}, {"@type": "City", "name": "Driftwood"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Fence repair services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence post replacement"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "175.00", "priceCurrency": "USD", "unitText": "post"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gate repair and replacement"}}]}}
     </script>
+    <!-- WebPage Schema -->
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How quickly can you repair my fence?","acceptedAnswer":{"@type":"Answer","text":"Most small to medium fence repairs can be completed within 48 hours of your call. We offer same-day and emergency repair services with proper notice."}},{"@type":"Question","name":"What types of fence damage do you repair?","acceptedAnswer":{"@type":"Answer","text":"We repair all types of fence damage including storm damage, broken or rotted posts, leaning fence sections, damaged pickets and panels, sagging gates, and rot or insect damage."}},{"@type":"Question","name":"Can you repair a fence that another company installed?","acceptedAnswer":{"@type":"Answer","text":"Yes, absolutely. We can repair any type of wood, metal, or chain link fence, regardless of who originally installed it."}},{"@type":"Question","name":"Is it better to repair or replace my fence?","acceptedAnswer":{"@type":"Answer","text":"If less than 25% of your fence is damaged, a repair is usually the most cost-effective solution. If the damage is more widespread, replacement might be better. We'll give you an honest recommendation."}},{"@type":"Question","name":"Do you offer emergency fence repair?","acceptedAnswer":{"@type":"Answer","text":"Yes, we offer same-day and emergency fence repair services. Call us at (512) 710-7116 for urgent repairs."}},{"@type":"Question","name":"How much does fence repair cost?","acceptedAnswer":{"@type":"Answer","text":"Fence repair costs vary depending on the extent of damage. We provide free, no-obligation quotes for all repair work."}}]}
+    {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://budafenceco.com/services/fence-repair#webpage", "url": "https://budafenceco.com/services/fence-repair", "name": "Fence Repair in Austin, Buda & Kyle, TX | Buda Fence Company", "description": "Fence repair in Austin, Buda and Kyle: rotted posts ($175 each), leaning fences, storm damage and sagging gates. Most repairs within 48 hours.", "about": {"@id": "https://budafenceco.com/services/fence-repair#service"}, "isPartOf": {"@type": "WebSite", "name": "Buda Fence Company", "url": "https://budafenceco.com"}, "dateModified": "2026-12-01", "inLanguage": "en-US"}
+    </script>
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does fence repair cost?", "acceptedAnswer": {"@type": "Answer", "text": "Fence post replacement is $175 per post, with discounts when several posts are replaced at once. Picket, panel, hardware and metal repairs are quoted on site for free. A new wood-frame walk gate is $150 and a welded metal frame gate is about $200."}}, {"@type": "Question", "name": "How quickly can you repair my fence?", "acceptedAnswer": {"@type": "Answer", "text": "Most small and medium repairs are completed within 48 hours of your call. Same-day emergency repairs are available with notice. Larger repairs are scheduled based on the scope of work."}}, {"@type": "Question", "name": "Who does fence repair in Austin?", "acceptedAnswer": {"@type": "Answer", "text": "Buda Fence Company repairs fences across Austin — South, Southwest, Central and East Austin, Sunset Valley and Westlake — as well as Buda, Kyle and Dripping Springs."}}, {"@type": "Question", "name": "Can you repair a fence another company installed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We repair wood, metal, chain link and welded fences regardless of who built them, and match the existing materials as closely as possible."}}, {"@type": "Question", "name": "What is the most common fence repair?", "acceptedAnswer": {"@type": "Answer", "text": "Post replacement. Wood posts rot at ground level or break in high wind. We replace them with new posts set properly in concrete — and recommend steel posts so it doesn't happen again."}}, {"@type": "Question", "name": "My gate is sagging. Can it be fixed?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes. Sagging comes from loose hinges, a settling post or a frame out of square. We reinforce the gate, replace hardware or reset the post — or build a welded metal frame gate that won't sag."}}, {"@type": "Question", "name": "Should I repair or replace my fence?", "acceptedAnswer": {"@type": "Answer", "text": "If less than about 25% is damaged and the posts are mostly solid, repair is usually the better value. If posts are failing all along the line or the fence is 15–20+ years old, replacement costs less over time. We'll give you an honest answer at the estimate."}}, {"@type": "Question", "name": "Do you offer emergency fence repair?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. After storms or when a broken fence leaves pets or your home unsecured, call (512) 710-7116. Same-day emergency repairs are available with notice."}}]}
+    </script>
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://budafenceco.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://budafenceco.com/services"}, {"@type": "ListItem", "position": 3, "name": "Fence Repair", "item": "https://budafenceco.com/services/fence-repair"}]}
     </script>
   <!-- site-fix:start -->
   <style>
@@ -82,354 +473,506 @@
     }
   </style>
   <!-- site-fix:end -->
-  <!-- site-nav-css:start -->
-  <style>
-    /* Menu bar — identical to the homepage on every page */
-    html { overflow-x: visible !important; } /* lets the bar stay pinned (page sideways-scroll is still blocked by body) */
-    nav.site-nav { background-color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1); position: -webkit-sticky; position: sticky; top: 0; z-index: 90; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #1e293b; text-align: left; letter-spacing: normal; }
-    nav.site-nav *, nav.site-nav *::before, nav.site-nav *::after { box-sizing: border-box; margin: 0; padding: 0; max-width: none; }
-    nav.site-nav a { text-decoration: none; color: inherit; }
-    nav.site-nav img { max-width: 100%; height: auto; display: block; }
-    nav.site-nav svg { display: inline; vertical-align: baseline; }
-    nav.site-nav button { font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; border: none; background: none; text-transform: none; -webkit-appearance: none; appearance: none; }
-    nav.site-nav #sn-menu-button { font-size: 13.3333px; line-height: normal; } /* same box as the homepage button */
-    nav.site-nav p { font-size: inherit; line-height: inherit; }
-    nav.site-nav .sn-wrap { max-width: 1280px; margin: 0 auto; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
-    nav.site-nav .sn-desktop { display: none; }
-    @media (min-width: 768px) { nav.site-nav .sn-desktop { display: flex; align-items: center; gap: 2rem; } }
-    nav.site-nav .sn-mobile-only { display: flex; align-items: center; gap: 0.5rem; }
-    @media (min-width: 768px) { nav.site-nav .sn-mobile-only { display: none !important; } }
-    nav.site-nav .sn-dd { position: relative; }
-    nav.site-nav .sn-dd button { padding: 0; margin: 0; }
-    nav.site-nav .sn-dd-menu { position: absolute; top: 100%; left: 0; background-color: #fff; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); border-radius: .5rem; padding: .5rem 0; min-width: max-content; z-index: 50; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all .2s ease; }
-    nav.site-nav .sn-dd:hover .sn-dd-menu, nav.site-nav .sn-dd-menu.sn-open { opacity: 1; visibility: visible; transform: translateY(0); }
-    nav.site-nav .sn-dd-menu a { display: block; padding: .5rem 1rem; white-space: nowrap; color: #374151; transition: background-color .2s ease; }
-    nav.site-nav .sn-dd-menu a:hover, nav.site-nav .sn-dd-menu a:focus { background-color: #f3f4f6; color: #dc2626; }
-    nav.site-nav .sn-mobile-menu { display: none; background-color: #fff; border-top: 1px solid #e5e7eb; }
-    nav.site-nav .sn-mobile-menu.sn-open { display: block; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
-    @media (min-width: 768px) { nav.site-nav .sn-mobile-menu { display: none !important; } }
-  </style>
-  <!-- site-nav-css:end -->
+
 </head>
-<body class="bg-gray-50">
+<body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <!-- site-nav:start (same menu bar as the homepage) -->
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="sn-wrap">
-      <div style="display:flex;align-items:center;">
-        <a href="/" aria-label="Buda Fence Company Home">
-          <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" style="height:3rem;width:auto;" width="97" height="48" loading="eager">
-        </a>
-      </div>
-      <div class="sn-desktop">
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/">Home</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/about">About</a>
-        <div class="sn-dd">
-          <button style="color:#dc2626;font-weight:500;" aria-haspopup="true" aria-expanded="false">Services <span aria-hidden="true">▾</span></button>
-          <div class="sn-dd-menu" role="menu">
-            <a href="/services" role="menuitem" style="font-weight:600;">All Services</a>
-            <a href="/services/deck-construction" role="menuitem">Deck Construction</a>
-            <a href="/services/wood-fence-installation" role="menuitem">Wood Fence Installation</a>
-            <a href="/services/metal-fence-installation" role="menuitem">Metal Fence Installation</a>
-            <a href="/services/chain-link-fence-installation" role="menuitem">Chain Link Fence Installation</a>
-            <a href="/services/fence-repair" role="menuitem" aria-current="page" style="color:#dc2626;">Fence Repair</a>
-          </div>
+    <!-- STICKY HEADER -->
+    <div class="sticky-header" id="sticky-header">
+        <div class="sticky-header-inner">
+            <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" style="height:2.5rem;width:auto;" width="97" height="48" loading="eager">
+            <a href="tel:5127107116" class="sticky-header-phone">📞 (512) 710-7116</a>
+            <a href="/contact" class="btn btn-primary" style="padding:0.75rem 1.5rem;">Free Estimate</a>
         </div>
-        <div class="sn-dd">
-          <button style="color:#374151;font-weight:500;" aria-haspopup="true" aria-expanded="false">Service Areas <span aria-hidden="true">▾</span></button>
-          <div class="sn-dd-menu" role="menu">
-            <a href="/service-areas" role="menuitem" style="color:#dc2626;font-weight:600;">All Service Areas</a>
-            <a href="/service-areas/austin" role="menuitem">Austin</a>
-            <a href="/service-areas/buda" role="menuitem">Buda</a>
-            <a href="/service-areas/kyle" role="menuitem">Kyle</a>
-            <a href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
-          </div>
-        </div>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/gallery">Gallery</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/blog">Blog</a>
-        <a style="color:#374151;font-weight:500;transition:color .2s;" href="/contact">Contact</a>
-      </div>
-      <div class="sn-desktop">
-        <a href="tel:5127107116" style="color:#1e293b;font-weight:600;">(512) 710-7116</a>
-        <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.375rem;font-weight:600;">Free Quote</a>
-      </div>
-      <div class="sn-mobile-only">
-        <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.25rem;font-size:0.875rem;font-weight:600;">Free Quote</a>
-        <button id="sn-menu-button" style="padding:0.5rem;" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="sn-menu">
-          <svg style="width:1.5rem;height:1.5rem;color:#374151;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-        </button>
-      </div>
     </div>
-    <div id="sn-menu" class="sn-mobile-menu" role="menu">
-      <div style="padding:0.5rem;">
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/" role="menuitem">Home</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/about" role="menuitem">About</a>
-        <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Services">
-          <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Services</p>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services" role="menuitem">All Services</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/deck-construction" role="menuitem">Deck Construction</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/wood-fence-installation" role="menuitem">Wood Fence</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/metal-fence-installation" role="menuitem">Metal Fence</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/chain-link-fence-installation" role="menuitem">Chain Link</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;" href="/services/fence-repair" role="menuitem" aria-current="page">Fence Repair</a>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div style="display:flex;align-items:center;">
+                <a href="/" aria-label="Buda Fence Company Home">
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" width="97" height="48" loading="eager">
+                </a>
+            </div>
+            <div class="desktop-nav">
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/">Home</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/about">About</a>
+                <div class="dropdown" data-dropdown>
+                    <button style="color:#dc2626;font-weight:500;" aria-haspopup="true" aria-expanded="false" data-dropdown-trigger>Services <span aria-hidden="true">▾</span></button>
+                    <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                        <a href="/services" role="menuitem" style="font-weight:600;">All Services</a>
+                        <a href="/services/deck-construction" role="menuitem">Deck Construction</a>
+                        <a href="/services/wood-fence-installation" role="menuitem">Wood Fence Installation</a>
+                        <a href="/services/metal-fence-installation" role="menuitem">Metal Fence Installation</a>
+                        <a href="/services/chain-link-fence-installation" role="menuitem">Chain Link Fence Installation</a>
+                        <a href="/services/fence-repair" role="menuitem" aria-current="page" style="color:#dc2626;">Fence Repair</a>
+                    </div>
+                </div>
+                <div class="dropdown" data-dropdown>
+                    <button style="color:#374151;font-weight:500;" aria-haspopup="true" aria-expanded="false" data-dropdown-trigger>Service Areas <span aria-hidden="true">▾</span></button>
+                    <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                        <a href="/service-areas" role="menuitem" style="color:#dc2626;font-weight:600;">All Service Areas</a>
+                        <a href="/service-areas/austin" role="menuitem">Austin</a>
+                        <a href="/service-areas/buda" role="menuitem">Buda</a>
+                        <a href="/service-areas/kyle" role="menuitem">Kyle</a>
+                        <a href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+                    </div>
+                </div>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/gallery">Gallery</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/blog">Blog</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/contact">Contact</a>
+            </div>
+            <div class="desktop-nav">
+                <a href="tel:5127107116" style="color:#1e293b;font-weight:600;">(512) 710-7116</a>
+                <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.375rem;font-weight:600;">Free Quote</a>
+            </div>
+            <div class="mobile-only">
+                <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.25rem;font-size:0.875rem;font-weight:600;">Free Quote</a>
+                <button id="mobile-menu-button" style="padding:0.5rem;" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg style="width:1.5rem;height:1.5rem;color:#374151;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
         </div>
-        <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Service Areas">
-          <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Service Areas</p>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/service-areas" role="menuitem">All Service Areas</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/austin" role="menuitem">Austin</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/buda" role="menuitem">Buda</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/kyle" role="menuitem">Kyle</a>
-          <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
-        </div>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/gallery" role="menuitem">Gallery</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/blog" role="menuitem">Blog</a>
-        <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/contact" role="menuitem">Contact</a>
-        <div style="border-top:1px solid #e5e7eb;padding:0.5rem 0.75rem;margin-top:0.5rem;">
-          <a href="tel:5127107116" style="display:block;padding:0.5rem 0;color:#dc2626;font-weight:600;">(512) 710-7116</a>
-        </div>
-      </div>
-    </div>
-  </nav>
-  <!-- site-nav:end -->
-
-    <section class="bg-gradient-to-r from-slate-800 to-slate-900 text-white py-16" role="banner">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center">
-                <h1 class="text-4xl md:text-5xl font-bold mb-4">Fence Repair in Austin, TX</h1>
-                <p class="text-xl mb-4">Fast, professional fence repairs for storm damage, broken posts, leaning sections, and sagging gates.</p>
-                <p class="text-lg mb-8 text-red-400 font-semibold">Most repairs completed within 48 hours <span aria-hidden="true">•</span> Same-day emergency service available</p>
-                <div class="flex flex-col sm:flex-row justify-center gap-4">
-                    <a href="/contact" class="bg-red-600 text-white px-8 py-3 rounded-md hover:bg-red-700 font-semibold text-lg">Get Free Estimate</a>
-                    <a href="tel:5127107116" class="bg-white text-slate-800 px-8 py-3 rounded-md hover:bg-gray-100 font-semibold text-lg">(512) 710-7116</a>
+        <div id="mobile-menu" class="mobile-menu" role="menu">
+            <div style="padding:0.5rem;">
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/" role="menuitem">Home</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/about" role="menuitem">About</a>
+                <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Services">
+                    <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Services</p>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services" role="menuitem">All Services</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/deck-construction" role="menuitem">Deck Construction</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/wood-fence-installation" role="menuitem">Wood Fence</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/metal-fence-installation" role="menuitem">Metal Fence</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/chain-link-fence-installation" role="menuitem">Chain Link</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/services/fence-repair" role="menuitem" aria-current="page">Fence Repair</a>
+                </div>
+                <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Service Areas">
+                    <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Service Areas</p>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/service-areas" role="menuitem">All Service Areas</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/austin" role="menuitem">Austin</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/buda" role="menuitem">Buda</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/kyle" role="menuitem">Kyle</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+                </div>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/gallery" role="menuitem">Gallery</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/blog" role="menuitem">Blog</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/contact" role="menuitem">Contact</a>
+                <div style="border-top:1px solid #e5e7eb;padding:0.5rem 0.75rem;margin-top:0.5rem;">
+                    <a href="tel:5127107116" style="display:block;padding:0.5rem 0;color:#dc2626;font-weight:600;">(512) 710-7116</a>
                 </div>
             </div>
         </div>
-    </section>
-
-    <section class="bg-red-600 text-white py-4" aria-label="Emergency repair notice">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <p class="text-lg font-semibold"><span aria-hidden="true">🚨</span> Storm Damage? Need Emergency Repair? Call Now: <a href="tel:5127107116" class="underline">(512) 710-7116</a></p>
-        </div>
-    </section>
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <div class="lg:col-span-2" id="main-content">
-
-                <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                    <p class="text-lg text-gray-700 mb-4">Has a recent Texas storm left your fence leaning? Is a broken gate compromising your security, or have years of wear and tear finally taken their toll? Don't let a damaged fence be a source of stress or a security risk. Buda Fence Company provides fast, reliable, and professional fence repair services throughout the Austin area.</p>
-                    <p class="text-lg text-gray-700 mb-4">A damaged fence is more than just an eyesore; it can compromise your privacy, reduce your security, and put your children and pets at risk. In many cases, a targeted, professional repair can extend the life of your fence for many years, saving you thousands of dollars over a full replacement.</p>
-                    <p class="text-lg text-gray-700">We repair all types of fences that we install — <strong>wood, metal, chain link, and welded fences</strong>. Whether you need a single post replaced or multiple sections repaired, we've got you covered.</p>
-                </div>
-
-                <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Common Fence Problems We Repair</h2>
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div class="border-l-4 border-red-600 pl-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Broken or Rotted Posts</h3><p class="text-gray-700"><strong>Our #1 repair request.</strong> Fence posts often rot at ground level or break during storms. We replace damaged posts with new posts set properly in concrete for a lasting repair.</p></div>
-                        <div class="border-l-4 border-red-600 pl-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Leaning Fence Sections</h3><p class="text-gray-700">Often caused by rotted wood posts or posts that weren't set properly in concrete. We can reset or replace posts to straighten your fence.</p></div>
-                        <div class="border-l-4 border-red-600 pl-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Storm Damage</h3><p class="text-gray-700">High winds and falling debris are a leading cause of fence damage in Central Texas. We respond quickly to storm damage calls.</p></div>
-                        <div class="border-l-4 border-red-600 pl-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Sagging or Misaligned Gates</h3><p class="text-gray-700">Caused by hinge failure, post settling, or a gate that's too heavy for its frame. We can reinforce, rehang, or rebuild your gate.</p></div>
-                        <div class="border-l-4 border-red-600 pl-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Damaged Pickets or Panels</h3><p class="text-gray-700">Individual pickets or entire sections damaged by storms, falling limbs, or accidents. We match existing materials for seamless repairs.</p></div>
-                        <div class="border-l-4 border-red-600 pl-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Rot and Insect Damage</h3><p class="text-gray-700">Wood fences can suffer from rot at the base or damage from termites. We remove damaged sections and replace with treated materials.</p></div>
+    </nav>
+    <main id="main-content">
+        <section class="hero-bg" aria-label="Fence repair in Austin, Buda and Kyle, TX">
+            <div class="hero-inner">
+                <div>
+                    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/services">Services</a> <span aria-hidden="true">›</span> <span aria-current="page">Fence Repair</span></div>
+                    <div class="hero-badge"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Posts, gates &amp; storm damage &nbsp;·&nbsp; any installer</div>
+                    <h1 class="hero-h1">Fence Repair in Austin, Buda &amp; Kyle, TX</h1>
+                    <p class="hero-sub">Rotted and broken posts, leaning sections, storm and tree damage, sagging gates — fixed on wood, metal and chain link fences, whoever built them. Most repairs done within 48 hours.</p>
+                    <a href="tel:5127107116" class="hero-phone">📞 (512) 710-7116</a>
+                    <div><a href="/contact" class="hero-cta">Get Free Repair Estimate →</a></div>
+                    <div class="hero-trust" role="list" aria-label="Trust indicators">
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg> $1M Liability Insurance</span>
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> 5-Year Workmanship Warranty</span>
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> Honest Repair-or-Replace Advice</span>
                     </div>
                 </div>
-
-                <!-- FIXED: 2 images upgraded from .jpg to .webp -->
-                <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Fence Repair Gallery</h2>
-                    <p class="text-gray-700 mb-6">From storm damage to rotted posts, we handle all types of fence repairs in the Austin area.</p>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div><img src="/images/storm-damage-800w.webp" srcset="/images/storm-damage-480w.webp 480w, /images/storm-damage-640w.webp 640w, /images/storm-damage-800w.webp 800w" sizes="(min-width: 1024px) 356px, 50vw" width="800" height="600" alt="Storm damaged fence blown down requiring emergency repair in Austin, TX" class="w-full h-64 object-cover rounded-lg shadow-md" loading="lazy" decoding="async"><p class="text-sm text-gray-600 mt-2">Storm damage - fence blown down by high winds</p></div>
-                        <div><img src="/images/tree-damage-800w.webp" srcset="/images/tree-damage-480w.webp 480w, /images/tree-damage-640w.webp 640w, /images/tree-damage-800w.webp 800w" sizes="(min-width: 1024px) 356px, 50vw" width="800" height="600" alt="Small tree branch fallen on fence causing damage in Central Texas" class="w-full h-64 object-cover rounded-lg shadow-md" loading="lazy" decoding="async"><p class="text-sm text-gray-600 mt-2">Tree damage - branch damaging fence section</p></div>
-                        <div><img src="/images/post-replacement-800w.webp" srcset="/images/post-replacement-480w.webp 480w, /images/post-replacement-640w.webp 640w, /images/post-replacement-800w.webp 800w" sizes="(min-width: 1024px) 356px, 50vw" width="800" height="1000" alt="Rotted fence post at ground level needing replacement in Buda, TX" class="w-full h-64 object-cover rounded-lg shadow-md" loading="lazy" decoding="async"><p class="text-sm text-gray-600 mt-2">Rotted post - decay at ground level (our #1 repair)</p></div>
-                        <div><img src="/images/broken-gate-post-800w.webp" srcset="/images/broken-gate-post-480w.webp 480w, /images/broken-gate-post-640w.webp 640w, /images/broken-gate-post-800w.webp 800w" sizes="(min-width: 1024px) 356px, 50vw" width="800" height="1067" alt="Broken and damaged fence pickets needing repair in Austin, TX" class="w-full h-64 object-cover rounded-lg shadow-md" loading="lazy" decoding="async"><p class="text-sm text-gray-600 mt-2">Damaged pickets - common repair needed</p></div>
-                        <div><img src="/images/gate-repair-800w.webp" srcset="/images/gate-repair-480w.webp 480w, /images/gate-repair-640w.webp 640w, /images/gate-repair-800w.webp 800w" sizes="(min-width: 1024px) 356px, 50vw" width="800" height="1067" alt="Sagging fence gate repair diagram showing proper fix technique" class="w-full h-64 object-cover rounded-lg shadow-md" loading="lazy" decoding="async"><p class="text-sm text-gray-600 mt-2">Gate repair - fixing sagging and alignment issues</p></div>
-                        <div><img src="/images/leaning-fence-section-800w.webp" srcset="/images/leaning-fence-section-480w.webp 480w, /images/leaning-fence-section-640w.webp 640w, /images/leaning-fence-section-800w.webp 800w" sizes="(min-width: 1024px) 356px, 50vw" width="800" height="600" alt="Leaning fence section needing post repair in Austin, TX" class="w-full h-64 object-cover rounded-lg shadow-md" loading="lazy" decoding="async"><p class="text-sm text-gray-600 mt-2">Leaning fence - post replacement needed</p></div>
-                        <div><img src="/images/metal-fence-repair-800w.webp" srcset="/images/metal-fence-repair-480w.webp 480w, /images/metal-fence-repair-640w.webp 640w, /images/metal-fence-repair-800w.webp 800w" sizes="(min-width: 1024px) 356px, 50vw" width="800" height="533" alt="Metal and iron fence repair and welding service in Austin, TX" class="w-full h-64 object-cover rounded-lg shadow-md" loading="lazy" decoding="async"><p class="text-sm text-gray-600 mt-2">Metal fence repair - we also handle iron and steel</p></div>
-                        <div><img src="/images/fence-repair-completed-800w.webp" srcset="/images/fence-repair-completed-480w.webp 480w, /images/fence-repair-completed-640w.webp 640w, /images/fence-repair-completed-800w.webp 800w" sizes="(min-width: 1024px) 356px, 50vw" width="800" height="533" alt="Completed fence repair with new wood sections installed in Kyle, TX" class="w-full h-64 object-cover rounded-lg shadow-md" loading="lazy" decoding="async"><p class="text-sm text-gray-600 mt-2">Completed repair - new sections blending seamlessly</p></div>
+                <div class="hero-panel" aria-labelledby="facts-heading">
+                    <h2 id="facts-heading">Fence Repair Quick Facts</h2>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                        <div><p class="hero-panel-title">Post replacement $175 per post</p><p class="hero-panel-desc">Discounts when several posts are replaced at once. Posts are reset properly in concrete.</p></div>
                     </div>
-                </div>
-
-                <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-6">When to Repair vs. Replace Your Fence</h2>
-                    <p class="text-gray-700 mb-6">Deciding whether to repair or replace your fence can be tricky. Here's our honest guidance:</p>
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div class="bg-green-50 border border-green-200 rounded-lg p-6">
-                            <h3 class="text-xl font-semibold text-green-800 mb-3"><span aria-hidden="true">✓</span> Repair Makes Sense When:</h3>
-                            <ul class="space-y-2 text-gray-700"><li>• Less than 25% of fence is damaged</li><li>• Posts and framework are still solid</li><li>• Damage is localized to one area</li><li>• Fence is less than 10-15 years old</li><li>• Only a few pickets or panels need replacing</li><li>• Gate hardware needs adjustment or replacement</li></ul>
-                        </div>
-                        <div class="bg-red-50 border border-red-200 rounded-lg p-6">
-                            <h3 class="text-xl font-semibold text-red-800 mb-3"><span aria-hidden="true">✗</span> Replacement May Be Better When:</h3>
-                            <ul class="space-y-2 text-gray-700"><li>• More than 25% of fence is damaged</li><li>• Multiple posts are rotted or broken</li><li>• Fence is 15-20+ years old</li><li>• Widespread rot or insect damage</li><li>• Fence is leaning in multiple sections</li><li>• Cost of repairs approaches replacement cost</li></ul>
-                        </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></div>
+                        <div><p class="hero-panel-title">Most repairs within 48 hours</p><p class="hero-panel-desc">Same-day emergency repairs are available with notice after storms and break-ins.</p></div>
                     </div>
-                    <p class="text-gray-700 mt-6"><strong>We'll always give you an honest recommendation.</strong> If repair makes sense, we'll repair it. If replacement is the better long-term investment, we'll tell you that too. No pressure, just honest advice.</p>
-                </div>
-
-                <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Fence Repair Process</h2>
-                    <p class="text-gray-700 mb-6">We don't believe in temporary fixes. Our goal is to repair your fence in a way that makes it as strong, or even stronger, than it was before.</p>
-                    <div class="space-y-6">
-                        <div class="flex items-start"><div class="flex-shrink-0 bg-red-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg" aria-hidden="true">1</div><div class="ml-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Quick Response & Assessment</h3><p class="text-gray-700">We try to answer every call that comes in. During heavy storm periods, we may be overwhelmed, but we always try to return calls the same business day. We'll schedule an assessment quickly — often within 1-2 days.</p></div></div>
-                        <div class="flex items-start"><div class="flex-shrink-0 bg-red-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg" aria-hidden="true">2</div><div class="ml-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Honest Assessment & Clear Quote</h3><p class="text-gray-700">We thoroughly inspect the damage and identify the root cause. You'll receive a clear, upfront quote detailing the work to be done and materials required. No surprises.</p></div></div>
-                        <div class="flex items-start"><div class="flex-shrink-0 bg-red-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg" aria-hidden="true">3</div><div class="ml-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Matching Materials</h3><p class="text-gray-700">We take great care to match your existing fence materials. Whether you have cedar, pine, metal, or chain link, we source materials that blend seamlessly with your original fence.</p></div></div>
-                        <div class="flex items-start"><div class="flex-shrink-0 bg-red-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg" aria-hidden="true">4</div><div class="ml-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Professional, Lasting Repairs</h3><p class="text-gray-700">Most small repairs are completed within 48 hours. For post replacements, we set new posts properly in concrete. For gates, we rebuild frames, replace hardware, and ensure smooth operation. We do it right.</p></div></div>
-                        <div class="flex items-start"><div class="flex-shrink-0 bg-red-600 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg" aria-hidden="true">5</div><div class="ml-4"><h3 class="text-xl font-semibold text-gray-900 mb-2">Cleanup & Final Inspection</h3><p class="text-gray-700">We clean up all old materials and debris. We conduct a final walkthrough with you to ensure you're completely satisfied with the repair.</p></div></div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26"/></svg></div>
+                        <div><p class="hero-panel-title">Every fence type</p><p class="hero-panel-desc">Wood, metal, chain link and welded fences and gates — including fences another company installed.</p></div>
                     </div>
-                </div>
-
-                <div class="bg-gradient-to-r from-red-600 to-red-700 rounded-lg shadow-md p-8 mb-8 text-white">
-                    <h2 class="text-3xl font-bold mb-6">Our Response Time Commitment</h2>
-                    <div class="grid md:grid-cols-3 gap-6">
-                        <div class="text-center"><div class="text-4xl font-bold mb-2">Same Day</div><p>Emergency repairs available with proper notice</p></div>
-                        <div class="text-center"><div class="text-4xl font-bold mb-2">48 Hours</div><p>Most small to medium repairs completed</p></div>
-                        <div class="text-center"><div class="text-4xl font-bold mb-2">24/7</div><p>We answer calls around the clock</p></div>
-                    </div>
-                    <p class="mt-6 text-center">During heavy storm periods, we may be overwhelmed with repair requests. We always prioritize emergency situations and do our best to respond as quickly as possible.</p>
-                </div>
-
-                <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
-                    <div class="space-y-6">
-                        <div><h3 class="text-xl font-semibold text-gray-900 mb-2">How quickly can you repair my fence?</h3><p class="text-gray-700">Most small to medium fence repairs can be completed within 48 hours of your call. We offer same-day and emergency repair services with proper notice. Larger repairs may need to be scheduled based on the scope of work.</p></div>
-                        <div><h3 class="text-xl font-semibold text-gray-900 mb-2">What types of fence damage do you repair?</h3><p class="text-gray-700">We repair all types of fence damage including storm damage, broken or rotted posts, leaning fence sections, damaged pickets and panels, sagging gates, and rot or insect damage. We work on wood, metal, chain link, and welded fences.</p></div>
-                        <div><h3 class="text-xl font-semibold text-gray-900 mb-2">Can you repair a fence that another company installed?</h3><p class="text-gray-700">Yes, absolutely. We can repair any type of wood, metal, or chain link fence, regardless of who originally installed it. We'll match the existing materials as closely as possible.</p></div>
-                        <div><h3 class="text-xl font-semibold text-gray-900 mb-2">What is your most common fence repair?</h3><p class="text-gray-700">Post replacement is our number one repair request. Fence posts often rot at ground level or break during storms. We replace damaged wood posts with new posts set properly in concrete for a lasting repair.</p></div>
-                        <div><h3 class="text-xl font-semibold text-gray-900 mb-2">My gate is sagging. Can it be fixed?</h3><p class="text-gray-700">In most cases, yes. Sagging gates are usually caused by loose hinges, a settling post, or a frame that has come out of square. We can typically fix this by reinforcing the gate, replacing the hardware, or resetting the post.</p></div>
-                        <div><h3 class="text-xl font-semibold text-gray-900 mb-2">How much does fence repair cost?</h3><p class="text-gray-700">Fence repair costs vary depending on the extent of damage. Simple picket replacements are very affordable, while multiple post replacements will cost more. We provide free, no-obligation quotes for all repair work. Call <a href="tel:5127107116" class="text-red-600 font-semibold hover:underline">(512) 710-7116</a> or <a href="/contact" class="text-red-600 font-semibold hover:underline">request a quote online</a>.</p></div>
-                        <div><h3 class="text-xl font-semibold text-gray-900 mb-2">Do you offer emergency fence repair?</h3><p class="text-gray-700">Yes, we offer same-day and emergency fence repair services. We understand that a damaged fence can be a security risk for your family and pets. Call us at <a href="tel:5127107116" class="text-red-600 font-semibold hover:underline">(512) 710-7116</a> for urgent repairs.</p></div>
-                    </div>
-                </div>
-
-                <div class="bg-white rounded-lg shadow-md p-8 mb-8">
-                    <h2 class="text-3xl font-bold text-gray-900 mb-6">What Our Repair Customers Say</h2>
-                    <div class="space-y-6">
-                        <blockquote class="border-l-4 border-red-600 pl-4"><div class="flex items-center mb-2"><span class="text-yellow-500" aria-hidden="true">★★★★★</span><span class="sr-only">5 out of 5 stars</span></div><p class="text-gray-700 italic mb-2">"Quick, efficient and great repair. This is the second time we have had a post that has broke and William with Buda Fence did a wonderful job to make sure our yard was taken care of and secured for our family."</p><footer class="text-gray-900 font-semibold">— Holly F., Buda</footer></blockquote>
-                        <blockquote class="border-l-4 border-red-600 pl-4"><div class="flex items-center mb-2"><span class="text-yellow-500" aria-hidden="true">★★★★★</span><span class="sr-only">5 out of 5 stars</span></div><p class="text-gray-700 italic mb-2">"Buda Fence did a nice job repairing our fence. We had 3 posts that broke during a windstorm and needed replaced quick. Called them Monday and we had our fence fixed on Tuesday for a great price."</p><footer class="text-gray-900 font-semibold">— Dale K., Austin</footer></blockquote>
-                        <blockquote class="border-l-4 border-red-600 pl-4"><div class="flex items-center mb-2"><span class="text-yellow-500" aria-hidden="true">★★★★★</span><span class="sr-only">5 out of 5 stars</span></div><p class="text-gray-700 italic mb-2">"William with Buda Fence made quick work out of our repairs when other companies stated we needed a full fence replacement. Will be calling them back for all of our fence work in the future."</p><footer class="text-gray-900 font-semibold">— Zach T., Driftwood</footer></blockquote>
-                    </div>
-                </div>
-
-                <div class="bg-gradient-to-r from-slate-800 to-slate-900 rounded-lg shadow-md p-8 text-white text-center">
-                    <h2 class="text-3xl font-bold mb-4">Need Your Fence Repaired?</h2>
-                    <p class="text-xl mb-6">Don't let a damaged fence compromise your home's safety and appearance. Get fast, professional repairs from Austin's trusted fence company.</p>
-                    <div class="flex flex-col sm:flex-row justify-center gap-4">
-                        <a href="/contact" class="bg-red-600 text-white px-8 py-3 rounded-md hover:bg-red-700 font-semibold text-lg">Get Free Estimate</a>
-                        <a href="tel:5127107116" class="bg-white text-slate-800 px-8 py-3 rounded-md hover:bg-gray-100 font-semibold text-lg">(512) 710-7116</a>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+                        <div><p class="hero-panel-title">Repair or replace — honestly</p><p class="hero-panel-desc">If less than about a quarter of the fence is damaged, repair usually wins. We'll tell you either way.</p></div>
                     </div>
                 </div>
             </div>
-
-            <div class="lg:col-span-1">
-                <div class="bg-white rounded-lg shadow-md p-6 sticky top-24">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Emergency Repair?</h3>
-                    <p class="text-gray-700 mb-4">Storm damage or security concern? We offer same-day emergency service.</p>
-                    <div class="space-y-4">
-                        <a href="tel:5127107116" class="block bg-red-600 text-white text-center px-6 py-3 rounded-md hover:bg-red-700 font-semibold">(512) 710-7116</a>
-                        <a href="/contact" class="block bg-slate-800 text-white text-center px-6 py-3 rounded-md hover:bg-slate-700 font-semibold">Get Free Quote</a>
-                    </div>
-                    <div class="mt-8 pt-6 border-t">
-                        <h4 class="font-semibold text-gray-900 mb-3">We Repair All Fence Types</h4>
-                        <ul class="space-y-2 text-gray-700"><li><span aria-hidden="true">✓</span> Wood Fences (Cedar, Pine)</li><li><span aria-hidden="true">✓</span> Metal Fences (Iron, Steel)</li><li><span aria-hidden="true">✓</span> Chain Link Fences</li><li><span aria-hidden="true">✓</span> Welded Fences</li><li><span aria-hidden="true">✓</span> Gates (All Types)</li></ul>
-                    </div>
-                    <div class="mt-6 pt-6 border-t">
-                        <h4 class="font-semibold text-gray-900 mb-3">Common Repairs</h4>
-                        <ul class="space-y-2 text-gray-700"><li>• Post Replacement (#1 Request)</li><li>• Storm Damage</li><li>• Leaning Fence Sections</li><li>• Sagging Gates</li><li>• Picket/Panel Replacement</li><li>• Rot & Insect Damage</li></ul>
-                    </div>
-                    <div class="mt-6 pt-6 border-t">
-                        <h4 class="font-semibold text-gray-900 mb-3">Service Areas</h4>
-                        <ul class="space-y-2 text-gray-700">
-                            <li><a href="/service-areas/austin" class="hover:text-red-600">Austin, TX</a></li>
-                            <li><a href="/service-areas/buda" class="hover:text-red-600">Buda, TX</a></li>
-                            <li><a href="/service-areas/kyle" class="hover:text-red-600">Kyle, TX</a></li>
-                            <li><a href="/service-areas/dripping-springs" class="hover:text-red-600">Dripping Springs, TX</a></li>
-                        </ul>
-                    </div>
-                    <div class="mt-6 pt-6 border-t">
-                        <h4 class="font-semibold text-gray-900 mb-3">Other Services</h4>
-                        <ul class="space-y-2 text-gray-700">
-                            <li><a href="/services/wood-fence-installation" class="hover:text-red-600">Wood Fence Installation</a></li>
-                            <li><a href="/services/metal-fence-installation" class="hover:text-red-600">Metal Fence Installation</a></li>
-                            <li><a href="/services/chain-link-fence-installation" class="hover:text-red-600">Chain Link Fence Installation</a></li>
-                        </ul>
-                    </div>
+        </section>
+        <section class="trust-badges" aria-label="Trust badges and credentials">
+            <div class="trust-badges-grid">
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">🤝</div><div class="trust-badge-text">Buda Chamber<br>Member</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">✅</div><div class="trust-badge-text">$1M Insured</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">🛡️</div><div class="trust-badge-text">5-Year Workmanship<br>Warranty</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">📋</div><div class="trust-badge-text">Permits Pulled<br>for You</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">⚡</div><div class="trust-badge-text">Same-Day<br>Completion Available</div></div>
+            </div>
+        </section>
+        <section class="city-intro" aria-labelledby="intro-heading">
+            <div class="container narrow">
+                <h2 id="intro-heading" class="section-heading">Fast, Honest Fence Repair</h2>
+                <p><strong>Buda Fence Company repairs wood, metal and chain link fences across Austin, Buda, Kyle and Dripping Springs.</strong> Our most common repair is post replacement at <strong>$175 per post</strong>, and most small and medium repairs are finished within 48 hours of your call.</p>
+                <p>We fix fences no matter who built them, match your existing materials, and give you a straight answer on whether to repair or replace. Many homeowners call us after another company quoted a full replacement — often a few new posts and pickets is all the fence needs.</p>
+            </div>
+        </section>
+        <section class="projects-section" aria-labelledby="problems-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="problems-heading" class="section-heading">Common Fence Problems We Repair</h2>
+                    <p class="section-sub" style="margin:0 auto;">From one broken post to a storm-flattened section.</p>
+                </div>
+                <div class="projects-grid">
+                    <figure class="project-card">
+                        <img src="/images/post-replacement-800w.webp" srcset="/images/post-replacement-480w.webp 480w, /images/post-replacement-640w.webp 640w, /images/post-replacement-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="1000" alt="Rotted wood fence post at ground level" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">#1 repair</p><h3>Broken or Rotted Posts</h3><p>Wood posts rot at the ground line or snap in wind. We replace them with posts set properly in concrete — or upgrade to steel.</p></figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img src="/images/leaning-fence-section-800w.webp" srcset="/images/leaning-fence-section-480w.webp 480w, /images/leaning-fence-section-640w.webp 640w, /images/leaning-fence-section-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Leaning wood fence section" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">Leaning</p><h3>Leaning Fence Sections</h3><p>Usually rotted posts or posts that were never set deep enough. We reset or replace posts to straighten the line.</p></figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img src="/images/storm-damage-800w.webp" srcset="/images/storm-damage-480w.webp 480w, /images/storm-damage-640w.webp 640w, /images/storm-damage-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Wood fence blown down by high winds" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">Storms</p><h3>Storm Damage</h3><p>High winds and falling limbs are a leading cause of fence damage in Central Texas. We respond quickly after storms.</p></figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img src="/images/gate-repair-800w.webp" srcset="/images/gate-repair-480w.webp 480w, /images/gate-repair-640w.webp 640w, /images/gate-repair-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="1067" alt="Gate repair fixing sagging and alignment" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">Gates</p><h3>Sagging or Dragging Gates</h3><p>Loose hinges, a settling post or an out-of-square frame. We reinforce, rehang or rebuild — welded metal frames stop the sag for good.</p></figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img src="/images/tree-damage-800w.webp" srcset="/images/tree-damage-480w.webp 480w, /images/tree-damage-640w.webp 640w, /images/tree-damage-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Tree branch damaging a fence section" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">Pickets &amp; panels</p><h3>Broken Pickets &amp; Panels</h3><p>Damaged pickets or whole sections replaced with matching materials so the repair blends in.</p></figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img src="/images/metal-fence-repair-800w.webp" srcset="/images/metal-fence-repair-480w.webp 480w, /images/metal-fence-repair-640w.webp 640w, /images/metal-fence-repair-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="533" alt="Metal and iron fence repair and welding" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">Metal</p><h3>Metal &amp; Iron Fence Repair</h3><p>Bent panels, broken welds and loose posts on iron, steel and aluminum fences.</p></figcaption>
+                    </figure>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
+        <section class="city-prices" id="repair-prices" aria-labelledby="prices-heading">
+            <div class="container narrow">
+                <h2 id="prices-heading" class="section-heading">Fence Repair Prices</h2>
+                <p class="section-sub">What common repairs cost. Every other repair gets a free written quote after we see it.</p>
+                <div class="table-wrap">
+                    <table class="price-table">
+                        <thead><tr><th scope="col">Fence or job</th><th scope="col">Price</th></tr></thead>
+                        <tbody>
+                            <tr><td>Fence post replacement</td><td>$175 per post</td></tr>
+                            <tr><td>Several posts in one visit</td><td>Discounted per post</td></tr>
+                            <tr><td>New walk gate, wood frame (4–5 ft)</td><td>$150</td></tr>
+                            <tr><td>New walk gate, welded metal frame (4 ft)</td><td>About $200</td></tr>
+                            <tr><td>Double drive gate (10 ft, manual)</td><td>$450–$600</td></tr>
+                            <tr><td>Staining after repair (labor + material)</td><td>$5–$6 per linear foot, $550 minimum</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="note">Picket, panel, gate hardware and metal repairs are quoted on site. If repairs approach the cost of a new fence, we'll show you both numbers. <a href="/blog/fence-repair-vs-replace">Repair or replace?</a></p>
+            </div>
+        </section>
+        <section class="city-rules" aria-labelledby="rvr-heading">
+            <div class="container narrow">
+                <h2 id="rvr-heading" class="section-heading">Repair or Replace?</h2>
+                <p class="section-sub">Our honest rule of thumb — we'll confirm it on site.</p>
+                <div class="ranch-list">
+                    <div class="ranch-item"><h3>Repair usually makes sense when…</h3><p>Less than about 25% of the fence is damaged, the posts and framework are mostly solid, the damage is in one area, or the fence is under 10–15 years old.</p></div>
+                    <div class="ranch-item"><h3>Replacement may be better when…</h3><p>More than 25% is damaged, many posts are rotted, the fence leans in several places, or it's 15–20+ years old with widespread rot.</p></div>
+                    <div class="ranch-item"><h3>Upgrade while you repair</h3><p>Replacing several posts? Steel posts cost a little more and stop the same posts from rotting again.</p></div>
+                    <div class="ranch-item"><h3>Storm and insurance claims</h3><p>We provide itemized repair estimates you can submit. See <a href="/blog/storm-damage-fence-repair-texas">what to do after storm damage</a>.</p></div>
+                </div>
+                
+            </div>
+        </section>
+        <section class="materials-section" aria-labelledby="process-heading">
+            <div class="container">
+                <h2 id="process-heading" class="section-heading">How Fence Repair Works</h2>
+                <p class="section-sub">Same owner-run crew from first call to final walkthrough.</p>
+                <div class="materials-grid">
+                    <div class="material-card"><span class="material-tag tag-standard">Step 1</span><div class="material-icon" aria-hidden="true">📞</div><h3>Quick response</h3><p>We try to answer every call and return messages the same business day — even when storms bring a rush of calls — and usually assess within 1–2 days.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 2</span><div class="material-icon" aria-hidden="true">🔍</div><h3>Honest assessment</h3><p>We find the root cause, not just the symptom, and give you a clear written quote.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 3</span><div class="material-icon" aria-hidden="true">🔨</div><h3>Lasting repair</h3><p>New posts set in concrete, matching pickets and panels, rebuilt gates. Most repairs are done within 48 hours.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 4</span><div class="material-icon" aria-hidden="true">🧹</div><h3>Cleanup and walkthrough</h3><p>We haul off the debris and walk the repair with you before we leave.</p></div>
+                </div>
+            </div>
+        </section>
+        <section class="areas-section" aria-labelledby="areas-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="areas-heading" class="section-heading">Fence Repair Near You</h2>
+                    <p class="section-sub" style="margin:0 auto;">Fence repair across Austin, Buda, Kyle, Dripping Springs and Driftwood.</p>
+                </div>
+                <div class="hood-grid">
+                    <div class="hood-card"><h3><a href="/service-areas/austin" style="color:inherit;">Austin</a></h3><p class="hood-places">South, Southwest, Central & East Austin, Westlake, Bee Cave</p><p>Post, gate, storm and picket repairs across Austin — including rocky West Austin lots where we drill or jackhammer post holes.</p></div>
+                    <div class="hood-card"><h3><a href="/service-areas/buda" style="color:inherit;">Buda</a></h3><p class="hood-places">Sunfield, Shadow Creek, Elm Grove, Garlic Creek, Leisurewoods</p><p>Our home base. Post, gate, storm and picket repairs in every Buda neighborhood, with Buda permits pulled when needed.</p></div>
+                    <div class="hood-card"><h3><a href="/service-areas/kyle" style="color:inherit;">Kyle</a></h3><p class="hood-places">Plum Creek, Waterleaf, 6 Creeks, Anthem</p><p>Post, gate, storm and picket repairs for Kyle homes, built to Kyle height rules and HOA guidelines.</p></div>
+                    <div class="hood-card"><h3><a href="/service-areas/dripping-springs" style="color:inherit;">Dripping Springs</a></h3><p class="hood-places">Caliterra, Headwaters, Belterra, Driftwood</p><p>Post, gate, storm and picket repairs for Hill Country homes and acreage around Dripping Springs and Driftwood.</p></div>
+                </div>
+            </div>
+        </section>
+        <section class="city-rules" aria-labelledby="reviews-heading">
+            <div class="container narrow">
+                <h2 id="reviews-heading" class="section-heading">What Repair Customers Say</h2>
+                <p class="section-sub">Straight from our Google Business Profile.</p>
+                <div class="ranch-list">
+                    <figure class="review-quote"><blockquote>“They came and repaired my fence yesterday! They did a great job!”</blockquote><figcaption>— Christie L., <span>Google review</span></figcaption></figure>
+                    <figure class="review-quote"><blockquote>“Great service! Made a back fence gate adjustment free of charge a year after I bought the gate.”</blockquote><figcaption>— Barry S., <span>Google review</span></figcaption></figure>
+                    <figure class="review-quote"><blockquote>“Great job and looks fantastic. Really appreciate the fact the owner was there hands on doing the work making sure done right and answer any concerns!”</blockquote><figcaption>— Thomas R., <span>Google review</span></figcaption></figure>
+                </div>
+                <p class="note"><a href="https://g.page/r/CchtpxVnPmrGEAE" target="_blank" rel="noopener">Read all our Google reviews →</a> &nbsp;·&nbsp; <a href="https://g.page/r/CchtpxVnPmrGEAE/review" target="_blank" rel="noopener">Leave a review</a></p>
+            </div>
+        </section>
+        <section class="resources-section" aria-labelledby="resources-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="resources-heading" class="section-heading">Fence Repair Guides</h2>
+                    <p class="section-sub" style="margin:0 auto;">Guides written by your local contractor.</p>
+                </div>
+                <div class="resources-grid">
+                    <a href="/blog/fence-repair-vs-replace" class="resource-card"><span class="resource-icon" aria-hidden="true">🔧</span><div><h3>Repair or Replace?</h3><p>How to tell when a fence is worth fixing.</p></div></a>
+                    <a href="/blog/storm-damage-fence-repair-texas" class="resource-card"><span class="resource-icon" aria-hidden="true">🌩️</span><div><h3>Storm-Damaged Fence?</h3><p>What to do after a Texas storm.</p></div></a>
+                    <a href="/blog/fence-maintenance-central-texas" class="resource-card"><span class="resource-icon" aria-hidden="true">🛠️</span><div><h3>Fence Maintenance</h3><p>Keep your fence standing through Texas weather.</p></div></a>
+                    <a href="/blog/fence-installation-cost-austin" class="resource-card"><span class="resource-icon" aria-hidden="true">💰</span><div><h3>Fence Cost Guide (2026)</h3><p>Real per-foot prices for cedar styles, gates, staining and posts.</p></div></a>
+                    <a href="/blog/how-to-stain-wood-fence" class="resource-card"><span class="resource-icon" aria-hidden="true">🖌️</span><div><h3>How to Stain a Wood Fence</h3><p>Products, prep and timing for Texas heat.</p></div></a>
+                    <a href="/blog/best-fence-for-dogs-texas" class="resource-card"><span class="resource-icon" aria-hidden="true">🐕</span><div><h3>Best Fence for Dogs</h3><p>Heights, materials and gates that keep dogs in.</p></div></a>
+                </div>
+            </div>
+        </section>
+        <section class="faq-section" aria-labelledby="faq-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="faq-heading" class="section-heading">Fence Repair FAQ</h2>
+                    <p class="section-sub" style="margin:0 auto;">Straight answers to what homeowners ask us most.</p>
+                </div>
+                <div class="faq-list">
+                    <details>
+                        <summary>How much does fence repair cost?</summary>
+                        <p>Fence post replacement is <strong>$175 per post</strong>, with discounts when several posts are replaced at once. Picket, panel, hardware and metal repairs are quoted on site for free. A new wood-frame walk gate is $150 and a welded metal frame gate is about $200.</p>
+                    </details>
+                    <details>
+                        <summary>How quickly can you repair my fence?</summary>
+                        <p>Most small and medium repairs are completed within 48 hours of your call. Same-day emergency repairs are available with notice. Larger repairs are scheduled based on the scope of work.</p>
+                    </details>
+                    <details>
+                        <summary>Who does fence repair in Austin?</summary>
+                        <p>Buda Fence Company repairs fences across Austin — South, Southwest, Central and East Austin, Sunset Valley and Westlake — as well as Buda, Kyle and Dripping Springs.</p>
+                    </details>
+                    <details>
+                        <summary>Can you repair a fence another company installed?</summary>
+                        <p>Yes. We repair wood, metal, chain link and welded fences regardless of who built them, and match the existing materials as closely as possible.</p>
+                    </details>
+                    <details>
+                        <summary>What is the most common fence repair?</summary>
+                        <p>Post replacement. Wood posts rot at ground level or break in high wind. We replace them with new posts set properly in concrete — and recommend steel posts so it doesn't happen again.</p>
+                    </details>
+                    <details>
+                        <summary>My gate is sagging. Can it be fixed?</summary>
+                        <p>Usually, yes. Sagging comes from loose hinges, a settling post or a frame out of square. We reinforce the gate, replace hardware or reset the post — or build a welded metal frame gate that won't sag.</p>
+                    </details>
+                    <details>
+                        <summary>Should I repair or replace my fence?</summary>
+                        <p>If less than about 25% is damaged and the posts are mostly solid, repair is usually the better value. If posts are failing all along the line or the fence is 15–20+ years old, replacement costs less over time. We'll give you an honest answer at the estimate.</p>
+                    </details>
+                    <details>
+                        <summary>Do you offer emergency fence repair?</summary>
+                        <p>Yes. After storms or when a broken fence leaves pets or your home unsecured, call <a href="tel:5127107116">(512) 710-7116</a>. Same-day emergency repairs are available with notice.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
 
-    <footer class="bg-slate-900 text-white py-12" role="contentinfo">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <section class="cta-section" aria-labelledby="cta-heading">
+            <div class="container">
+                <h2 id="cta-heading">Get Your Fence Fixed</h2>
+                <p>Tell us what's wrong — we'll look at it, give you an honest repair-or-replace answer and a written quote.</p>
+                <div class="cta-urgency" role="note"><span aria-hidden="true">⏰</span> Typically booked 3–4 weeks out — smaller jobs can often fit in sooner</div>
+                <div class="cta-buttons">
+                    <a href="tel:5127107116" class="cta-btn-call"><span aria-hidden="true">📞</span> Call (512) 710-7116</a>
+                    <a href="/contact" class="cta-btn-quote">Schedule Free Estimate →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer style="background:#111827;color:#fff;padding:3rem 0;" role="contentinfo">
+        <div class="container">
+            <div class="grid md:grid-cols-4 gap-8" style="margin-bottom:2rem;">
                 <div>
-                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-16 mb-4" width="97" height="48" loading="lazy">
-                    <p class="text-gray-300 mb-4">Professional fence installation and repair in Austin, Buda, and Central Texas. Family-owned since 2016.</p>
-                    <p class="text-gray-300">308 Wincliff Dr<br>Buda, TX 78610</p>
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" style="margin-bottom:1rem;" width="97" height="48" loading="lazy" decoding="async">
+                    <p style="color:#9ca3af;font-size:0.875rem;">Professional fence installation and repair in Austin, Buda, and Central Texas. Family-owned and operated since 2016.</p>
                 </div>
                 <div>
-                    <h3 class="text-xl font-bold mb-4">Services</h3>
-                    <ul class="space-y-2">
-                        <li><a href="/services" class="text-gray-300 hover:text-white">All Services</a></li>
-                        <li><a href="/services/wood-fence-installation" class="text-gray-300 hover:text-white">Wood Fences</a></li>
-                        <li><a href="/services/metal-fence-installation" class="text-gray-300 hover:text-white">Metal Fences</a></li>
-                        <li><a href="/services/chain-link-fence-installation" class="text-gray-300 hover:text-white">Chain Link</a></li>
-                        <li><a href="/services/fence-repair" class="text-white font-medium" aria-current="page">Fence Repair</a></li>
-                        <li><a href="/services/deck-construction" class="text-gray-300 hover:text-white">Deck Construction</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Service Areas</h3>
-                    <ul class="space-y-2">
-                        <li><a href="/service-areas" class="text-gray-300 hover:text-white">All Service Areas</a></li>
-                        <li><a href="/service-areas/austin" class="text-gray-300 hover:text-white">Austin, TX</a></li>
-                        <li><a href="/service-areas/buda" class="text-gray-300 hover:text-white">Buda, TX</a></li>
-                        <li><a href="/service-areas/kyle" class="text-gray-300 hover:text-white">Kyle, TX</a></li>
-                        <li><a href="/service-areas/dripping-springs" class="text-gray-300 hover:text-white">Dripping Springs, TX</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Contact Us</h3>
-                    <address class="text-gray-300" style="font-style:normal;display:grid;gap:.5rem;">
-                        <p><a href="tel:5127107116" class="hover:text-white">(512) 710-7116</a></p>
-                        <p><a href="mailto:info@budafenceco.com" class="hover:text-white">info@budafenceco.com</a></p>
-                        <p>Mon–Fri: 6 AM – 6 PM<br>Saturday: 9 AM – 2 PM<br><span class="text-sm text-gray-400">(Emergency service available)</span></p>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Contact Us</h3>
+                    <address style="color:#9ca3af;font-size:0.875rem;font-style:normal;">
+                        <p style="margin-bottom:.5rem;"><strong>Address:</strong><br>308 Wincliff Dr<br>Buda, TX 78610</p>
+                        <p style="margin-bottom:.5rem;"><strong>Phone:</strong> <a href="tel:+15127107116" style="color:#9ca3af;">(512) 710-7116</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@budafenceco.com" style="color:#9ca3af;">info@budafenceco.com</a></p>
                     </address>
                 </div>
+                <div>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Our Services</h3>
+                    <ul aria-label="Our services" style="color:#9ca3af;font-size:0.875rem;display:grid;gap:.5rem;">
+                        <li><a href="/services/wood-fence-installation">Wood Fences</a></li>
+                        <li><a href="/services/metal-fence-installation">Metal Fences</a></li>
+                        <li><a href="/services/chain-link-fence-installation">Chain Link Fences</a></li>
+                        <li><a href="/services/fence-repair">Fence Repair</a></li>
+                        <li><a href="/services/deck-construction">Deck Construction</a></li>
+                        <li><a href="/services">View All Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Service Areas</h3>
+                    <ul aria-label="Service areas" style="color:#9ca3af;font-size:0.875rem;display:grid;gap:.5rem;">
+                        <li><a href="/service-areas">View All Service Areas</a></li>
+                        <li><a href="/service-areas/austin">Austin, TX</a></li>
+                        <li><a href="/service-areas/buda">Buda, TX</a></li>
+                        <li><a href="/service-areas/kyle">Kyle, TX</a></li>
+                        <li><a href="/service-areas/dripping-springs">Dripping Springs, TX</a></li>
+                    </ul>
+                    <h3 class="font-bold" style="margin-top:1.5rem;margin-bottom:.5rem;">Business Hours</h3>
+                    <p style="color:#9ca3af;font-size:0.875rem;">Mon–Fri: 6 AM – 6 PM<br>Saturday: 9 AM – 2 PM<br><span style="font-size:0.75rem;">(Emergency service available)</span></p>
+                </div>
             </div>
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; <span id="copyright-year"></span> Buda Fence Company. All rights reserved.</p>
+            <div style="border-top:1px solid #374151;padding-top:2rem;text-align:center;">
+                <p style="color:#9ca3af;font-size:0.875rem;">&copy; <span id="copyright-year"></span> Buda Fence Company. All Rights Reserved. | <a href="/contact">Contact Us</a></p>
             </div>
         </div>
     </footer>
-
+    <!-- Mobile CTA bar -->
     <div class="mobile-cta-bar" role="complementary" aria-label="Quick contact">
         <a href="tel:5127107116" class="cta-call"><span aria-hidden="true">📞</span> Call Now</a>
         <a href="/contact" class="cta-quote">Free Estimate</a>
     </div>
-
     <script>
-    (function() {
-        var yearEl = document.getElementById('copyright-year');
-        if (yearEl) yearEl.textContent = new Date().getFullYear();
-        var menu = document.getElementById('mobile-menu');
-        var button = document.getElementById('mobile-menu-button');
-        if (menu && button) {
-            button.addEventListener('click', function(e) { e.stopPropagation(); var isOpen = !menu.classList.contains('hidden'); if (isOpen) { menu.classList.add('hidden'); button.setAttribute('aria-expanded','false'); } else { menu.classList.remove('hidden'); button.setAttribute('aria-expanded','true'); } });
-            document.addEventListener('click', function(e) { if (!menu.contains(e.target) && !button.contains(e.target) && !menu.classList.contains('hidden')) { menu.classList.add('hidden'); button.setAttribute('aria-expanded','false'); } });
-            document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && !menu.classList.contains('hidden')) { menu.classList.add('hidden'); button.setAttribute('aria-expanded','false'); button.focus(); } });
-            menu.querySelectorAll('a').forEach(function(link) { link.addEventListener('click', function() { menu.classList.add('hidden'); button.setAttribute('aria-expanded','false'); }); });
-        }
-        document.querySelectorAll('[data-dropdown]').forEach(function(dropdown) {
-            var btn = dropdown.querySelector('[data-dropdown-trigger]'); var ddMenu = dropdown.querySelector('[data-dropdown-menu]'); if (!btn || !ddMenu) return; var items = ddMenu.querySelectorAll('[role="menuitem"]');
-            btn.addEventListener('click', function(e) { e.preventDefault(); var isVisible = ddMenu.style.display === 'block'; closeAllDD(); if (!isVisible) { ddMenu.style.display = 'block'; btn.setAttribute('aria-expanded','true'); } });
-            btn.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); closeAllDD(); ddMenu.style.display = 'block'; btn.setAttribute('aria-expanded','true'); if (items.length) items[0].focus(); } if (e.key === 'ArrowDown') { e.preventDefault(); ddMenu.style.display = 'block'; btn.setAttribute('aria-expanded','true'); if (items.length) items[0].focus(); } });
-            items.forEach(function(item, i) { item.addEventListener('keydown', function(e) { if (e.key === 'ArrowDown') { e.preventDefault(); if (i < items.length - 1) items[i+1].focus(); } if (e.key === 'ArrowUp') { e.preventDefault(); if (i > 0) items[i-1].focus(); else btn.focus(); } if (e.key === 'Escape') { e.preventDefault(); ddMenu.style.display = ''; btn.setAttribute('aria-expanded','false'); btn.focus(); } if (e.key === 'Tab') { ddMenu.style.display = ''; btn.setAttribute('aria-expanded','false'); } }); });
-            document.addEventListener('click', function(e) { if (!dropdown.contains(e.target)) { ddMenu.style.display = ''; btn.setAttribute('aria-expanded','false'); } });
+        document.addEventListener('DOMContentLoaded', function() {
+            var yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+            // Sticky header
+            var stickyHeader = document.getElementById('sticky-header');
+            if (stickyHeader) {
+                var scrollThreshold = 200;
+                window.addEventListener('scroll', function() {
+                    if (window.scrollY > scrollThreshold) {
+                        stickyHeader.classList.add('visible');
+                    } else {
+                        stickyHeader.classList.remove('visible');
+                    }
+                }, { passive: true });
+            }
+            // Mobile menu
+            var menuButton = document.getElementById('mobile-menu-button');
+            var mobileMenu = document.getElementById('mobile-menu');
+            if (menuButton && mobileMenu) {
+                menuButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    var isOpen = mobileMenu.classList.contains('active');
+                    if (isOpen) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    } else {
+                        mobileMenu.classList.add('active');
+                        menuButton.setAttribute('aria-expanded', 'true');
+                        document.body.style.overflow = 'hidden';
+                    }
+                });
+                mobileMenu.querySelectorAll('a').forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    });
+                });
+                document.addEventListener('click', function(e) {
+                    if (!mobileMenu.contains(e.target) && !menuButton.contains(e.target) && mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    }
+                });
+                document.addEventListener('keydown', function(e) {
+                    if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                        menuButton.focus();
+                    }
+                });
+            }
+            // Desktop dropdowns
+            document.querySelectorAll('.dropdown').forEach(function(dropdown) {
+                var btn = dropdown.querySelector('button');
+                var menu = dropdown.querySelector('.dropdown-menu');
+                if (!btn || !menu) return;
+                var menuItems = menu.querySelectorAll('[role="menuitem"]');
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    var isOpen = menu.classList.contains('active');
+                    closeAllDropdowns();
+                    if (!isOpen) {
+                        menu.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                    }
+                });
+                btn.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        var isOpen = menu.classList.contains('active');
+                        closeAllDropdowns();
+                        if (!isOpen) {
+                            menu.classList.add('active');
+                            btn.setAttribute('aria-expanded', 'true');
+                            if (menuItems.length) menuItems[0].focus();
+                        }
+                    }
+                    if (e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        menu.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                        if (menuItems.length) menuItems[0].focus();
+                    }
+                });
+                menuItems.forEach(function(item, index) {
+                    item.addEventListener('keydown', function(e) {
+                        if (e.key === 'ArrowDown') {
+                            e.preventDefault();
+                            if (index < menuItems.length - 1) menuItems[index + 1].focus();
+                        }
+                        if (e.key === 'ArrowUp') {
+                            e.preventDefault();
+                            if (index > 0) menuItems[index - 1].focus();
+                            else btn.focus();
+                        }
+                        if (e.key === 'Escape') {
+                            e.preventDefault();
+                            menu.classList.remove('active');
+                            btn.setAttribute('aria-expanded', 'false');
+                            btn.focus();
+                        }
+                        if (e.key === 'Tab') {
+                            menu.classList.remove('active');
+                            btn.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                });
+                document.addEventListener('click', function(e) {
+                    if (!dropdown.contains(e.target)) {
+                        menu.classList.remove('active');
+                        btn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            });
+            function closeAllDropdowns() {
+                document.querySelectorAll('.dropdown-menu.active').forEach(function(m) {
+                    m.classList.remove('active');
+                });
+                document.querySelectorAll('.dropdown button[aria-expanded="true"]').forEach(function(b) {
+                    b.setAttribute('aria-expanded', 'false');
+                });
+            }
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeAllDropdowns();
+            });
         });
-        function closeAllDD() { document.querySelectorAll('[data-dropdown-menu]').forEach(function(m) { m.style.display = ''; }); document.querySelectorAll('[data-dropdown-trigger]').forEach(function(b) { b.setAttribute('aria-expanded','false'); }); }
-        document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeAllDD(); });
-    })();
     </script>
   <!-- site-fix:start -->
   <script>
@@ -457,55 +1000,5 @@
     })();
   </script>
   <!-- site-fix:end -->
-  <!-- site-nav-js:start -->
-  <script>
-    /* Menu bar behaviour — same as the homepage */
-    (function () {
-      var nav = document.querySelector('nav.site-nav');
-      if (!nav) return;
-      var btn = document.getElementById('sn-menu-button');
-      var menu = document.getElementById('sn-menu');
-      function fit() {
-        if (!menu.classList.contains('sn-open') || window.innerWidth >= 768) { menu.style.maxHeight = ''; menu.style.paddingBottom = ''; return; }
-        var top = Math.max(0, menu.getBoundingClientRect().top);
-        var bar = document.querySelector('.mobile-cta-bar');
-        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
-        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
-        menu.style.paddingBottom = (barH + 16) + 'px';
-      }
-      function setMenu(open) {
-        menu.classList.toggle('sn-open', open);
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        document.body.style.overflow = open ? 'hidden' : '';
-        setTimeout(fit, 0);
-      }
-      btn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); setMenu(!menu.classList.contains('sn-open')); });
-      menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
-      document.addEventListener('click', function (e) { if (menu.classList.contains('sn-open') && !menu.contains(e.target) && !btn.contains(e.target)) setMenu(false); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('sn-open')) { setMenu(false); btn.focus(); } });
-      window.addEventListener('resize', fit);
-      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
-
-      var dds = nav.querySelectorAll('.sn-dd');
-      function closeAll() { nav.querySelectorAll('.sn-dd-menu.sn-open').forEach(function (m) { m.classList.remove('sn-open'); }); nav.querySelectorAll('.sn-dd button').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); }
-      dds.forEach(function (dd) {
-        var b = dd.querySelector('button'), m = dd.querySelector('.sn-dd-menu'), items = m.querySelectorAll('a');
-        function open(focusFirst) { closeAll(); m.classList.add('sn-open'); b.setAttribute('aria-expanded', 'true'); if (focusFirst && items.length) items[0].focus(); }
-        b.addEventListener('click', function (e) { e.preventDefault(); if (m.classList.contains('sn-open')) closeAll(); else open(false); });
-        b.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.preventDefault(); open(true); } });
-        items.forEach(function (it, i) {
-          it.addEventListener('keydown', function (e) {
-            if (e.key === 'ArrowDown') { e.preventDefault(); if (i < items.length - 1) items[i + 1].focus(); }
-            if (e.key === 'ArrowUp') { e.preventDefault(); if (i > 0) items[i - 1].focus(); else b.focus(); }
-            if (e.key === 'Escape') { e.preventDefault(); closeAll(); b.focus(); }
-            if (e.key === 'Tab') closeAll();
-          });
-        });
-      });
-      document.addEventListener('click', function (e) { if (!nav.contains(e.target)) closeAll(); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
-    })();
-  </script>
-  <!-- site-nav-js:end -->
 </body>
 </html>
