@@ -8,6 +8,14 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      // Count phone taps and estimate-button clicks as GA events (queued until GA loads)
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0) gtag('event', 'phone_call_click', { page: location.pathname });
+        else if (/^\/contact(\.html)?(#.*)?$/.test(h)) gtag('event', 'estimate_click', { page: location.pathname });
+      }, true);
       gtag('js', new Date());
       gtag('config', 'G-HNRJYMYZ44');
     </script>
