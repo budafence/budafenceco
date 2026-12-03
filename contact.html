@@ -747,12 +747,24 @@
               </div>
             </div>
 
-            <!-- Address Field -->
+            <!-- Address Fields: separate street / city / ZIP so phone and browser autofill fill all three at once -->
             <div class="form-group">
-              <label for="property-address" class="form-label">Property Address <span class="form-required">*</span></label>
-              <input type="text" id="property-address" name="property_address" required autocomplete="street-address" placeholder="123 Main St, Buda, TX 78610" class="form-input">
-              <p class="form-helper">Full address including street, city, state, and ZIP code</p>
+              <label for="property-street" class="form-label">Property Street Address <span class="form-required">*</span></label>
+              <input type="text" id="property-street" name="property_street" required autocomplete="address-line1" placeholder="123 Main St" class="form-input">
             </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="property-city" class="form-label">City <span class="form-required">*</span></label>
+                <input type="text" id="property-city" name="property_city" required autocomplete="address-level2" list="service-cities" placeholder="Buda" class="form-input">
+                <datalist id="service-cities"><option value="Buda"><option value="Austin"><option value="Kyle"><option value="Dripping Springs"><option value="Driftwood"><option value="San Marcos"><option value="Wimberley"><option value="Manchaca"><option value="Bee Cave"><option value="Lakeway"><option value="West Lake Hills"><option value="Sunset Valley"></datalist>
+              </div>
+              <div class="form-group">
+                <label for="property-zip" class="form-label">ZIP Code <span class="form-required">*</span></label>
+                <input type="text" id="property-zip" name="property_zip" required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="78610" class="form-input">
+              </div>
+            </div>
+            <input type="hidden" name="property_state" value="TX">
+            <input type="hidden" id="property-address" name="property_address" value="">
 
             <!-- Project Type -->
             <div class="form-group">
@@ -1144,6 +1156,31 @@
       var formContainer = document.getElementById('form-container');
       var formSuccess = document.getElementById('form-success');
       
+      // ===== ADDRESS HELPERS =====
+      // ZIP fills the city (and a one-ZIP city fills the ZIP) when the other box is still empty,
+      // and the full address is joined into one line for the estimate email.
+      var zipCity = {'78610':'Buda','78640':'Kyle','78620':'Dripping Springs','78619':'Driftwood','78666':'San Marcos','78676':'Wimberley','78652':'Manchaca','78738':'Bee Cave','78734':'Lakeway','78746':'West Lake Hills',
+        '78701':'Austin','78702':'Austin','78703':'Austin','78704':'Austin','78705':'Austin','78721':'Austin','78722':'Austin','78723':'Austin','78724':'Austin','78725':'Austin','78733':'Austin','78735':'Austin','78736':'Austin','78737':'Austin','78739':'Austin','78741':'Austin','78742':'Austin','78744':'Austin','78745':'Austin','78747':'Austin','78748':'Austin','78749':'Austin'};
+      var cityZip = {'buda':'78610','kyle':'78640','dripping springs':'78620','driftwood':'78619','wimberley':'78676','manchaca':'78652'};
+      var streetEl = document.getElementById('property-street'), cityEl = document.getElementById('property-city'),
+          zipEl = document.getElementById('property-zip'), fullEl = document.getElementById('property-address');
+      if (zipEl && cityEl) {
+        zipEl.addEventListener('input', function() {
+          var z = zipEl.value.replace(/\D/g, '').slice(0, 5);
+          if (z !== zipEl.value) zipEl.value = z;
+          if (z.length === 5 && !cityEl.value.trim() && zipCity[z]) cityEl.value = zipCity[z];
+        });
+        cityEl.addEventListener('change', function() {
+          var z = cityZip[cityEl.value.trim().toLowerCase()];
+          if (z && !zipEl.value.trim()) zipEl.value = z;
+        });
+      }
+      function joinAddress() {
+        if (!fullEl || !streetEl) return;
+        fullEl.value = [streetEl.value.trim(), cityEl ? cityEl.value.trim() : '', 'TX ' + (zipEl ? zipEl.value.trim() : '')].filter(Boolean).join(', ');
+      }
+      if (form) form.addEventListener('submit', joinAddress, true);
+
       if (form && formContainer && formSuccess && window.fetch && window.FormData) {
         var submitBtn = document.getElementById('form-submit-btn');
         var sending = false;
