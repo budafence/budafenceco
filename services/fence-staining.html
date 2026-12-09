@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Preconnect to GA (connection ready when script loads) -->
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <!-- Google Analytics — deferred until after first paint for mobile performance -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      // Count phone taps and estimate-button clicks as GA events (queued until GA loads)
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0) gtag('event', 'phone_call_click', { page: location.pathname });
+        else if (/^\/contact(\.html)?(#.*)?$/.test(h)) gtag('event', 'estimate_click', { page: location.pathname });
+      }, true);
+      // Delay GA loading until browser is idle (after LCP)
+      function loadGA() {
+        var s = document.createElement('script');
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-HNRJYMYZ44';
+        s.async = true;
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-HNRJYMYZ44');
+      }
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadGA, { timeout: 3000 });
+      } else {
+        setTimeout(loadGA, 2000);
+      }
+    </script>
+    <!-- Primary Meta Tags -->
+    <title>Fence Staining in Buda &amp; Austin, TX | Buda Fence Company</title>
+    <meta name="description" content="Fence staining in Buda, Austin and Kyle with Ready Seal oil-based stain: $5–$6 per linear foot, $550 minimum. Protects cedar from Texas sun.">
+    <meta name="author" content="Buda Fence Company">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://budafenceco.com/services/fence-staining">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://budafenceco.com/services/fence-staining">
+    <meta property="og:title" content="Fence Staining in Buda &amp; Austin, TX | Buda Fence Company">
+    <meta property="og:description" content="We stain new and existing cedar fences with Ready Seal Natural Cedar — $5–$6 per linear foot, labor and material included.">
+    <meta property="og:image" content="https://budafenceco.com/images/stained-cedar-fence.webp">
+    <meta property="og:image:alt" content="Freshly stained cedar fence on steel posts by Buda Fence Company">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Buda Fence Company">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fence Staining in Buda &amp; Austin, TX | Buda Fence Company">
+    <meta name="twitter:description" content="We stain new and existing cedar fences with Ready Seal Natural Cedar — $5–$6 per linear foot, labor and material included.">
+    <meta name="twitter:image" content="https://budafenceco.com/images/stained-cedar-fence.webp">
+    <!-- Local SEO -->
+    <meta name="geo.region" content="US-TX">
+    <meta name="geo.placename" content="Buda, Texas">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <!-- Preload hero image -->
+    <link rel="preload" href="/images/hero-section-640.webp" as="image" type="image/webp" fetchpriority="high">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; color: #1e293b; background-color: #f9fafb; overflow-x: hidden; }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; }
+        button { font-family: inherit; cursor: pointer; border: none; background: none; }
+        /* Brand colors */
+        /* Layout */
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+        /* Typography helpers */
+        .font-bold { font-weight: 700; }
+        ul { list-style: none; }
+        /* Accessibility */
+        a:focus, button:focus { outline: 2px solid #dc2626; outline-offset: 2px; }
+        .skip-link { position: absolute; top: -40px; left: 0; background: #dc2626; color: #fff; padding: 8px; z-index: 100; border-radius: 0 0 4px 0; }
+        .skip-link:focus { top: 0; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+        /* Buttons */
+        .btn { display: inline-block; padding: 1rem 2rem; border-radius: .5rem; font-weight: 600; text-align: center; transition: all .2s ease; cursor: pointer; }
+        .btn-primary { background-color: #dc2626; color: #fff; }
+        .btn-primary:hover { background-color: #b91c1c; }
+        /* ===== STICKY HEADER ===== */
+        .sticky-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: #ffffff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 0.75rem 0;
+            transform: translateY(-100%);
+            transition: transform 0.3s ease;
+        }
+        .sticky-header.visible { transform: translateY(0); }
+        .sticky-header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .sticky-header-phone {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #dc2626;
+            text-decoration: none;
+        }
+        .sticky-header-phone:hover { color: #b91c1c; }
+        @media (max-width: 767px) {
+            .sticky-header-phone { font-size: 1rem; }
+        }
+        /* Mobile header elements */
+        .mobile-only {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        @media(min-width:768px){
+            .mobile-only { display: none !important; }
+        }
+        /* ===== NAVIGATION ===== */
+        nav { background-color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1); position: sticky; top: 0; z-index: 50; }
+        nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; padding-bottom: 1rem; }
+        .desktop-nav { display: none; }
+        @media(min-width:768px){ .desktop-nav { display: flex; align-items: center; gap: 2rem; } }
+        .mobile-menu { display: none; background-color: #fff; border-top: 1px solid #e5e7eb; }
+        .mobile-menu.active { display: block; }
+        .dropdown { position: relative; }
+        .dropdown button { background: none !important; border: none !important; padding: 0 !important; margin: 0 !important; font: inherit !important; color: inherit !important; cursor: pointer; line-height: inherit !important; }
+        .dropdown-menu { position: absolute; top: 100%; left: 0; background-color: #fff; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); border-radius: .5rem; padding: .5rem 0; min-width: max-content; z-index: 50; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all .2s ease; }
+        .dropdown:hover .dropdown-menu, .dropdown-menu.active { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-menu a { display: block; padding: .5rem 1rem; white-space: nowrap; color: #374151; transition: background-color .2s ease; }
+        .dropdown-menu a:hover, .dropdown-menu a:focus { background-color: #f3f4f6; color: #dc2626; }
+        /* ===== HERO (HYBRID: SEO + CONVERSION) ===== */
+        .hero-bg {
+            background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-640.webp');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #fff;
+            padding: 4rem 1.5rem;
+        }
+        @media(min-width:640px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-960.webp'); } }
+        @media(min-width:768px){ .hero-bg { padding: 5rem 1.5rem; } }
+        @media(min-width:1024px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-1280.webp'); } }
+        @media(min-width:1280px){ .hero-bg { background-image: linear-gradient(135deg, rgba(30,41,59,.9) 0%, rgba(30,41,59,.75) 100%), url('/images/hero-section-1440.webp'); } }
+        .hero-inner { max-width: 1280px; margin: 0 auto; display: grid; gap: 3rem; align-items: center; }
+        @media(min-width:1024px){ .hero-inner { grid-template-columns: 1fr 1fr; } }
+        
+        .hero-badge { display: inline-flex; align-items: center; gap: .5rem; background: rgba(234,179,8,.15); border: 1px solid rgba(234,179,8,.4); color: #fde68a; font-size: .8125rem; font-weight: 600; padding: .375rem 1rem; border-radius: 9999px; margin-bottom: 1.25rem; }
+        .hero-h1 { font-size: 2.25rem; font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
+        @media(min-width:768px){ .hero-h1 { font-size: 3rem; } }
+        .hero-sub { font-size: 1.125rem; color: #e2e8f0; margin-bottom: 1.5rem; line-height: 1.6; }
+        
+        /* HUGE PHONE NUMBER - CONVERSION OPTIMIZED */
+        .hero-phone {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #dc2626;
+            background: #ffffff;
+            padding: 0.875rem 1.75rem;
+            border-radius: .5rem;
+            display: inline-block;
+            margin-bottom: 1.25rem;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all .2s ease;
+        }
+        .hero-phone:hover {
+            background: #fef2f2;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+            transform: translateY(-2px);
+        }
+        @media(min-width:768px){ .hero-phone { font-size: 2rem; } }
+        
+        /* SINGLE CTA - CONVERSION OPTIMIZED */
+        .hero-cta {
+            background: #dc2626;
+            color: #fff;
+            padding: 1rem 2.5rem;
+            border-radius: .5rem;
+            font-weight: 700;
+            font-size: 1.0625rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: background .2s;
+            border: 2px solid rgba(255,255,255,.3);
+            margin-bottom: 1.5rem;
+        }
+        .hero-cta:hover { background: #b91c1c; }
+        @media (max-width: 767px) {
+            .hero-cta {
+                display: block;
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+        .hero-trust { display: flex; flex-wrap: wrap; gap: .75rem; }
+        .hero-trust-item { display: flex; align-items: center; gap: .375rem; font-size: .8125rem; color: #cbd5e1; }
+        .hero-trust-item svg { width: 1rem; height: 1rem; color: #4ade80; flex-shrink: 0; }
+        /* SEO CONTENT PANEL - RESTORED */
+        .hero-panel { background: rgba(255,255,255,.08); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.15); border-radius: .75rem; padding: 2rem; }
+        @supports not (backdrop-filter:blur(8px)){ .hero-panel { background: rgba(255,255,255,.15); } }
+        /* Disable expensive blur on mobile for GPU performance */
+        @media(max-width:767px){ .hero-panel { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(30,41,59,.92); } }
+        .hero-panel h2 { font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 1.25rem; }
+        .hero-panel-item { display: flex; align-items: flex-start; gap: .875rem; margin-bottom: 1.125rem; }
+        .hero-panel-item:last-child { margin-bottom: 0; }
+        .hero-panel-icon { width: 2.25rem; height: 2.25rem; background: rgba(220,38,38,.2); border-radius: .375rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .hero-panel-icon svg { width: 1.25rem; height: 1.25rem; color: #fca5a5; }
+        .hero-panel-title { font-weight: 700; color: #fff; font-size: .9375rem; }
+        .hero-panel-desc { font-size: .8125rem; color: #94a3b8; margin-top: .1rem; }
+        /* ===== TRUST BADGES ===== */
+        .trust-badges {
+            background: #fff;
+            padding: 2rem 1.5rem;
+            border-bottom: 3px solid #dc2626;
+        }
+        .trust-badges-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            text-align: center;
+        }
+        @media(min-width:640px){ .trust-badges-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(min-width:1024px){ .trust-badges-grid { grid-template-columns: repeat(5, 1fr); } }
+        .trust-badge-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: .5rem;
+        }
+        .trust-badge-icon { font-size: 2rem; }
+        .trust-badge-text {
+            font-weight: 700;
+            color: #1e293b;
+            font-size: .9375rem;
+            line-height: 1.3;
+        }
+        /* ===== STATS BAR ===== */
+        /* Below-fold rendering optimization — skip layout/paint until scrolled into view */
+        .stats-bar, .quote-strip, .services-section, .materials-section, .areas-section, .reviews-section, .resources-section, .faq-section, .cta-section {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 500px;
+        }
+        .stats-bar { background: #dc2626; color: #fff; padding: 1.25rem 0; }
+        .stats-inner { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; text-align: center; }
+        @media(min-width:640px){ .stats-inner { grid-template-columns: repeat(4,1fr); } }
+        .stat-num { font-size: 1.75rem; font-weight: 700; }
+        .stat-lbl { font-size: .8125rem; opacity: .9; }
+        /* ===== QUOTE STRIP ===== */
+        .quote-strip { background: #1e293b; padding: 2.5rem 1.5rem; }
+        .quote-strip-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+        .quote-strip blockquote { font-size: 1.375rem; font-style: italic; color: #e2e8f0; line-height: 1.6; margin-bottom: 1rem; }
+        @media(min-width:768px){ .quote-strip blockquote { font-size: 1.625rem; } }
+        .quote-strip blockquote::before { content: '\201C'; font-size: 3rem; color: #dc2626; line-height: 0; vertical-align: -.5rem; margin-right: .25rem; }
+        .quote-strip blockquote::after { content: '\201D'; font-size: 3rem; color: #dc2626; line-height: 0; vertical-align: -.5rem; margin-left: .25rem; }
+        .quote-strip cite { color: #94a3b8; font-size: .9rem; font-style: normal; font-weight: 600; }
+        /* ===== SERVICES ===== */
+        .services-section { background: #fff; padding: 5rem 0; }
+        .section-heading { font-size: 2rem; font-weight: 700; color: #111827; margin-bottom: .5rem; }
+        .section-sub { font-size: 1.0625rem; color: #6b7280; max-width: 48rem; }
+        .services-grid { display: grid; gap: 1.5rem; }
+        @media(min-width:640px){ .services-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .services-grid { grid-template-columns: repeat(4,1fr); } }
+        .service-card { background: #fff; border-radius: .625rem; border: 2px solid #e5e7eb; overflow: hidden; transition: all .3s ease; display: flex; flex-direction: column; }
+        .service-card:hover { border-color: #dc2626; box-shadow: 0 12px 28px rgba(0,0,0,.12); transform: translateY(-3px); }
+        .service-card img { width: 100%; height: 13rem; object-fit: cover; }
+        .service-card-body { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+        .service-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: .625rem; }
+        .service-card p { color: #4b5563; font-size: .9rem; margin-bottom: 1rem; line-height: 1.55; flex: 1; }
+        .service-card ul { margin-bottom: 1.25rem; }
+        .service-card li { color: #374151; font-size: .85rem; padding: .2rem 0; }
+        .service-card a.card-link { color: #dc2626; font-weight: 600; font-size: .9rem; }
+        .service-card a.card-link:hover { text-decoration: underline; }
+        /* ===== MATERIALS ===== */
+        .materials-section { background: #1e293b; padding: 5rem 0; }
+        .materials-section .section-heading { color: #fff; }
+        .materials-section .section-sub { color: #94a3b8; }
+        .materials-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .materials-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .materials-grid { grid-template-columns: repeat(4,1fr); } }
+        .material-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: .625rem; padding: 1.5rem; transition: background .2s, border-color .2s; }
+        .material-card:hover { background: rgba(255,255,255,.1); border-color: rgba(220,38,38,.5); }
+        .material-tag { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: .2rem .625rem; border-radius: 9999px; margin-bottom: .75rem; }
+        .tag-standard { background: #166534; color: #bbf7d0; }
+        .tag-recommended { background: #1e40af; color: #bfdbfe; }
+        .material-icon { font-size: 2rem; margin-bottom: .75rem; }
+        .material-card h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: .5rem; }
+        .material-card p { font-size: .875rem; color: #94a3b8; line-height: 1.6; }
+        /* ===== SERVICE AREAS ===== */
+        .areas-section { background: #f9fafb; padding: 5rem 0; }
+        .areas-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .areas-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .areas-grid { grid-template-columns: repeat(4,1fr); } }
+        .area-card { background: #fff; border-radius: .625rem; box-shadow: 0 2px 8px rgba(0,0,0,.07); padding: 1.5rem; text-align: center; display: block; text-decoration: none; transition: box-shadow .2s, transform .2s; }
+        .area-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.12); transform: translateY(-2px); }
+        .area-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: .375rem; }
+        .area-card p { font-size: .875rem; color: #6b7280; margin-bottom: .75rem; }
+        .area-card span { color: #dc2626; font-weight: 600; font-size: .875rem; }
+        .area-note { background: #fff; border-radius: .5rem; box-shadow: 0 1px 4px rgba(0,0,0,.06); padding: 1.25rem 2rem; margin-top: 1.5rem; text-align: center; }
+        .area-note p { color: #374151; font-size: .9375rem; }
+        .area-note a { color: #dc2626; font-weight: 600; }
+        /* ===== REVIEWS ===== */
+        .reviews-section { background: #fff; padding: 5rem 0; }
+        .reviews-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media(min-width:768px){ .reviews-grid { grid-template-columns: repeat(3,1fr); } }
+        .review-card { background: #f9fafb; border-radius: .625rem; padding: 1.75rem; border-left: 4px solid #dc2626; position: relative; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+        .review-badge { position: absolute; top: 1rem; right: 1rem; background: #f0fdf4; color: #15803d; font-size: .7rem; font-weight: 700; padding: .2rem .625rem; border-radius: 9999px; border: 1px solid #bbf7d0; }
+        .review-stars { color: #f59e0b; font-size: 1.1rem; letter-spacing: .1em; margin-bottom: .75rem; }
+        .review-text { color: #374151; font-size: .9375rem; line-height: 1.7; margin-bottom: 1rem; font-style: italic; }
+        .review-author { font-weight: 700; color: #1e293b; font-size: .9rem; }
+        .review-location { color: #6b7280; font-size: .8rem; }
+        .reviews-aggregate { text-align: center; margin-top: 2rem; }
+        .reviews-aggregate p { color: #6b7280; font-size: .9375rem; }
+        /* ===== BLOG RESOURCES ===== */
+        .resources-section { background: #f1f5f9; padding: 5rem 0; }
+        .resources-grid { display: grid; gap: 1rem; margin-top: 2.5rem; }
+        @media(min-width:640px){ .resources-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:1024px){ .resources-grid { grid-template-columns: repeat(3,1fr); } }
+        .resource-card { background: #fff; border: 1px solid #e5e7eb; border-radius: .5rem; padding: 1.25rem; display: flex; align-items: flex-start; gap: .875rem; transition: border-color .2s, box-shadow .2s; text-decoration: none; color: inherit; }
+        .resource-card:hover { border-color: #dc2626; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+        .resource-icon { font-size: 1.5rem; flex-shrink: 0; }
+        .resource-card h3 { font-size: .9rem; font-weight: 700; color: #1e293b; margin-bottom: .2rem; }
+        .resource-card p { font-size: .8rem; color: #6b7280; line-height: 1.4; }
+        /* ===== FAQ ===== */
+        .faq-section { background: #fff; padding: 5rem 0; }
+        .faq-list { max-width: 56rem; margin: 2.5rem auto 0; display: grid; gap: .75rem; }
+        details { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: .5rem; padding: 1.125rem; }
+        details[open] { border-color: #dc2626; background: #fff; }
+        summary { cursor: pointer; font-weight: 700; color: #111827; list-style: none; padding-right: 1.5rem; position: relative; font-size: 1rem; }
+        summary::-webkit-details-marker { display: none; }
+        summary::after { content: '+'; position: absolute; right: 0; top: 0; color: #dc2626; font-weight: 700; font-size: 1.25rem; line-height: 1; }
+        details[open] summary::after { content: '\2212'; }
+        details p { margin-top: .75rem; color: #374151; font-size: .9375rem; line-height: 1.7; }
+        details a { color: #dc2626; font-weight: 600; }
+        /* ===== CTA ===== */
+        .cta-section { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); padding: 5rem 0; text-align: center; }
+        .cta-section h2 { font-size: 2.25rem; font-weight: 700; color: #fff; margin-bottom: 1rem; }
+        .cta-section p { font-size: 1.0625rem; color: #e2e8f0; max-width: 42rem; margin: 0 auto 1rem; }
+        .cta-urgency { display: inline-block; background: rgba(220,38,38,.2); border: 1px solid rgba(220,38,38,.4); color: #fca5a5; font-size: .875rem; font-weight: 600; padding: .375rem 1.125rem; border-radius: 9999px; margin-bottom: 2rem; }
+        .cta-buttons { display: flex; flex-direction: column; gap: 1rem; justify-content: center; }
+        @media(min-width:640px){ .cta-buttons { flex-direction: row; } }
+        .cta-btn-call { background: #fff; color: #1e293b; padding: 1rem 2.25rem; border-radius: .375rem; font-weight: 700; font-size: 1.0625rem; text-decoration: none; transition: background .2s; }
+        .cta-btn-call:hover { background: #f3f4f6; }
+        .cta-btn-quote { background: #dc2626; color: #fff; padding: 1rem 2.25rem; border-radius: .375rem; font-weight: 700; font-size: 1.0625rem; text-decoration: none; transition: background .2s; border: 2px solid rgba(255,255,255,.25); }
+        .cta-btn-quote:hover { background: #b91c1c; }
+        /* Mobile CTA bar */
+        .mobile-cta-bar { display: none; }
+        @media (max-width: 767px) {
+            .mobile-cta-bar {
+                display: flex;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 50;
+                background: #1e293b;
+                padding: 10px 16px;
+                gap: 10px;
+                box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+            }
+            .mobile-cta-bar a {
+                flex: 1;
+                text-align: center;
+                padding: 12px 8px;
+                border-radius: 8px;
+                font-weight: 600;
+                font-size: 15px;
+                text-decoration: none;
+            }
+            .mobile-cta-bar .cta-call { background: #dc2626; color: #fff; }
+            .mobile-cta-bar .cta-quote { background: #fff; color: #1e293b; }
+            footer { padding-bottom: 80px; }
+        }
+        /* Responsive */
+        @media(max-width:767px){ .md\:hidden { display: block !important; } .mobile-menu.active { display: block; } }
+        @media(min-width:768px){ .md\:flex { display: flex; } .md\:hidden { display: none; } }
+        .grid { display: grid; gap: 2rem; }
+        @media(min-width:768px){ .md\:grid-cols-4 { grid-template-columns: repeat(4,1fr); } }
+
+        .hero-h1-sub { display: block; font-size: 1.125rem; font-weight: 600; color: #cbd5e1; margin-top: .5rem; line-height: 1.35; }
+        @media(min-width:768px){ .hero-h1-sub { font-size: 1.5rem; } }
+        /* ===== AT A GLANCE ===== */
+        .glance-section { background: #f9fafb; padding: 4.5rem 0; }
+        .glance-grid { display: grid; gap: 2rem; align-items: start; }
+        @media(min-width:1024px){ .glance-grid { grid-template-columns: 1.25fr 1fr; gap: 3rem; } }
+        .glance-text p { color: #374151; font-size: 1.0625rem; line-height: 1.7; margin-top: 1rem; }
+        .glance-text a { color: #dc2626; font-weight: 600; }
+        .glance-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+        .glance-chips a { display: inline-block; background: #fff; border: 1px solid #e5e7eb; color: #1e293b; font-weight: 600; font-size: .9375rem; padding: .5rem .9rem; border-radius: 999px; text-decoration: none; }
+        .glance-chips a:hover { border-color: #dc2626; color: #dc2626; }
+        .glance-facts { background: #fff; border: 1px solid #e5e7eb; border-top: 4px solid #dc2626; border-radius: .75rem; padding: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+        .glance-facts h3 { font-size: 1.125rem; font-weight: 700; color: #111827; margin-bottom: .75rem; }
+        .glance-facts dl { display: grid; grid-template-columns: auto 1fr; gap: .55rem 1rem; font-size: .9375rem; }
+        .glance-facts dt { font-weight: 700; color: #1e293b; }
+        .glance-facts dd { color: #475569; margin: 0; }
+        .glance-facts dd a { color: #dc2626; font-weight: 600; }
+        @media(max-width:340px){ .glance-facts dl { grid-template-columns: 1fr; gap: .15rem; } .glance-facts dd { margin-bottom: .5rem; } }
+        .h-12 { height: 3rem; }
+        .w-auto { width: auto; }
+        .gap-8 { gap: 2rem; }
+    
+        /* ===== CITY PAGE ===== */
+        .crumbs { font-size: .875rem; color: #cbd5e1; margin-bottom: .75rem; }
+        .crumbs a { color: #e2e8f0; text-decoration: underline; text-underline-offset: 2px; }
+        .crumbs a:hover { color: #fff; }
+        .hero-panel-desc a { color: #fca5a5; text-decoration: underline; }
+        .container.narrow { max-width: 56rem; }
+        .austin-intro, .city-intro { background: #fff; padding: 4rem 0 3rem; }
+        .austin-intro p, .city-intro p { font-size: 1.0625rem; color: #334155; margin-top: 1rem; line-height: 1.75; }
+        .austin-intro .section-heading, .city-intro .section-heading { text-align: left; }
+        .austin-prices, .city-prices { background: #fff; padding: 4.5rem 0; }
+        .austin-prices .section-sub, .austin-rules .section-sub, .city-prices .section-sub, .city-rules .section-sub { margin-bottom: 1.75rem; }
+        .table-wrap { overflow-x: auto; border: 1px solid #e5e7eb; border-radius: .625rem; }
+        .price-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+        .price-table th { background: #1e293b; color: #fff; text-align: left; padding: .85rem 1rem; font-weight: 600; }
+        .price-table td { padding: .8rem 1rem; border-top: 1px solid #e5e7eb; color: #1e293b; }
+        .price-table td:last-child { font-weight: 600; white-space: nowrap; }
+        .price-table tbody tr:nth-child(even) { background: #f9fafb; }
+        @media (max-width: 480px) { .price-table td:last-child { white-space: normal; } .price-table td, .price-table th { padding: .7rem .75rem; } }
+        .note { margin-top: 1.25rem; color: #334155; font-size: .975rem; line-height: 1.7; }
+        .note a, .austin-intro a, .city-intro a, .rule-card a { color: #dc2626; font-weight: 600; }
+        .hood-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
+        @media (min-width: 640px) { .hood-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .hood-grid { grid-template-columns: repeat(3, 1fr); } }
+        .hood-card { background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.5rem; }
+        .hood-card h3 { font-size: 1.2rem; font-weight: 700; color: #1e293b; }
+        .hood-card .hood-places { color: #dc2626; font-weight: 600; font-size: .9rem; margin: .35rem 0 .6rem; }
+        .hood-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .austin-rules, .city-rules { background: #f9fafb; padding: 4.5rem 0; }
+        .rules-grid { display: grid; gap: 1.25rem; }
+        @media (min-width: 768px) { .rules-grid { grid-template-columns: repeat(2, 1fr); } }
+        .rule-card { background: #fff; border: 1px solid #e5e7eb; border-left: 4px solid #dc2626; border-radius: .5rem; padding: 1.25rem 1.35rem; }
+        .rule-card h3 { font-size: 1.1rem; font-weight: 700; color: #1e293b; margin-bottom: .4rem; }
+        .rule-card p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .resources-grid .resource-card h3 { margin: 0; }
+        .projects-section { background: #f9fafb; padding: 5rem 0; }
+        .projects-grid { display: grid; gap: 1.5rem; margin-top: 2.5rem; }
+        @media (min-width: 640px) { .projects-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .projects-grid { grid-template-columns: repeat(3, 1fr); } }
+        .project-card { margin: 0; background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; overflow: hidden; display: flex; flex-direction: column; }
+        .project-card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+        .project-card figcaption { padding: 1.25rem 1.35rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+        .project-card .project-place { color: #dc2626; font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+        .project-card h3 { font-size: 1.15rem; font-weight: 700; color: #1e293b; margin: .3rem 0 .5rem; }
+        .project-card p { color: #475569; font-size: .95rem; line-height: 1.6; }
+        .project-tags { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; margin: .9rem 0 1rem; padding: 0; }
+        .project-tags li { background: #f1f5f9; color: #334155; font-size: .8rem; font-weight: 600; padding: .25rem .6rem; border-radius: 999px; }
+        .project-card .card-link { margin-top: auto; color: #dc2626; font-weight: 600; }
+        .ranch-list { display: grid; gap: 1rem; margin-top: 1.5rem; }
+        @media (min-width: 768px) { .ranch-list { grid-template-columns: repeat(2, 1fr); } }
+        .ranch-item { background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.25rem 1.35rem; }
+        .ranch-item h3 { font-size: 1.1rem; font-weight: 700; color: #1e293b; margin-bottom: .35rem; }
+        .ranch-item p { color: #475569; font-size: .95rem; line-height: 1.65; }
+        .review-quote { margin: 0; background: #fff; border: 2px solid #e5e7eb; border-radius: .625rem; padding: 1.25rem 1.35rem; }
+        .review-quote blockquote { margin: 0; color: #1e293b; font-size: 1rem; line-height: 1.65; }
+        .review-quote figcaption { margin-top: .6rem; color: #475569; font-size: .9rem; font-weight: 600; }
+        .review-quote figcaption span { color: #dc2626; font-weight: 600; }
+        .hood-card h3 a { text-decoration: none; }
+        @media (min-width: 1024px) { .hood-grid.hood-grid-4 { grid-template-columns: repeat(2, 1fr); } }
+        .compare-table tbody th { background: transparent; color: #1e293b; font-weight: 700; padding: .8rem 1rem; border-top: 1px solid #e5e7eb; text-align: left; vertical-align: top; }
+        .compare-table td:last-child { white-space: normal; font-weight: 400; }
+        .compare-table td { vertical-align: top; }
+        .compare-table a { color: #dc2626; font-weight: 600; }
+        @media (max-width: 480px) { .compare-table tbody th { padding: .7rem .75rem; } }
+        .hood-card h3 a:hover { color: #dc2626 !important; }
+    </style>
+    <!-- LocalBusiness Schema (identical to homepage) -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://budafenceco.com/#organization", "name": "Buda Fence Company", "alternateName": "Buda Fence Co", "description": "Professional fence installation and repair in Austin, Buda, Kyle, and Central Texas. Western Red Cedar, steel posts, 5-year workmanship warranty. Family-owned since 2016.", "image": "https://budafenceco.com/images/buda-fence-logo.webp", "logo": "https://budafenceco.com/images/buda-fence-logo.webp", "url": "https://budafenceco.com", "telephone": "+1-512-710-7116", "email": "info@budafenceco.com", "foundingDate": "2016", "founder": {"@type": "Person", "name": "William Espich"}, "address": {"@type": "PostalAddress", "streetAddress": "308 Wincliff Dr", "addressLocality": "Buda", "addressRegion": "TX", "postalCode": "78610", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": "30.09939", "longitude": "-97.86756"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}], "priceRange": "$$", "areaServed": [{"@type": "City", "name": "Austin", "sameAs": "https://en.wikipedia.org/wiki/Austin,_Texas"}, {"@type": "City", "name": "Buda", "sameAs": "https://en.wikipedia.org/wiki/Buda,_Texas"}, {"@type": "City", "name": "Kyle", "sameAs": "https://en.wikipedia.org/wiki/Kyle,_Texas"}, {"@type": "City", "name": "Dripping Springs", "sameAs": "https://en.wikipedia.org/wiki/Dripping_Springs,_Texas"}, {"@type": "City", "name": "San Marcos"}, {"@type": "City", "name": "Wimberley"}, {"@type": "City", "name": "New Braunfels"}], "memberOf": [{"@type": "Organization", "name": "Buda Area Chamber of Commerce", "url": "https://budachamber.org"}, {"@type": "Organization", "name": "American Fence Association", "url": "https://www.americanfenceassociation.com"}], "sameAs": ["https://www.facebook.com/budafenceco", "https://g.page/r/CchtpxVnPmrGEAE"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Fence Installation Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wood Fence Installation", "description": "Premium Western Red Cedar fence installation with steel posts"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal Fence Installation", "description": "Wrought iron and aluminum fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chain Link Fence Installation", "description": "Galvanized and vinyl-coated chain link fence installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence Repair", "description": "Storm damage repair, post replacement, gate repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deck Construction", "description": "Custom deck building and construction services"}}]}}
+    </script>
+    <!-- Service Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Service", "@id": "https://budafenceco.com/services/fence-staining#service", "name": "Fence staining", "serviceType": "Fence staining", "url": "https://budafenceco.com/services/fence-staining", "provider": {"@id": "https://budafenceco.com/#organization"}, "areaServed": [{"@type": "City", "name": "Austin"}, {"@type": "City", "name": "Buda"}, {"@type": "City", "name": "Kyle"}, {"@type": "City", "name": "Dripping Springs"}, {"@type": "City", "name": "Sunset Valley"}, {"@type": "City", "name": "West Lake Hills"}, {"@type": "City", "name": "Bee Cave"}, {"@type": "City", "name": "Driftwood"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Fence staining services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence staining with Ready Seal (labor and material)"}, "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "5.00", "maxPrice": "6.00", "priceCurrency": "USD", "unitText": "linear foot"}}]}}
+    </script>
+    <!-- WebPage Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://budafenceco.com/services/fence-staining#webpage", "url": "https://budafenceco.com/services/fence-staining", "name": "Fence Staining in Buda & Austin, TX | Buda Fence Company", "description": "Fence staining in Buda, Austin and Kyle with Ready Seal oil-based stain: $5–$6 per linear foot, $550 minimum. Protects cedar from Texas sun.", "about": {"@id": "https://budafenceco.com/services/fence-staining#service"}, "isPartOf": {"@type": "WebSite", "name": "Buda Fence Company", "url": "https://budafenceco.com"}, "dateModified": "2026-12-01", "inLanguage": "en-US"}
+    </script>
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does fence staining cost?", "acceptedAnswer": {"@type": "Answer", "text": "Fence staining is $5–$6 per linear foot including labor and material, with a $550 minimum. The minimum covers prep and setup, which are the same on a short fence as on a long one."}}, {"@type": "Question", "name": "What stain do you use?", "acceptedAnswer": {"@type": "Answer", "text": "Ready Seal Natural Cedar, an oil-based stain. It soaks into cedar instead of sitting on top, protects the wood from UV and moisture, and goes on without lap marks. Our staining guide explains why oil-based stain holds up better in Texas."}}, {"@type": "Question", "name": "How often should a fence be stained in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "Every 2–3 years. Central Texas sun and humidity break stain down faster than most climates, and cedar left unprotected fades, grays and starts to crack within 2–3 years."}}, {"@type": "Question", "name": "How soon can a new fence be stained?", "acceptedAnswer": {"@type": "Answer", "text": "New cedar typically needs 2–4 weeks of dry weather before stain will soak in properly. We can schedule your staining when the fence is ready."}}, {"@type": "Question", "name": "Do you stain fences you didn't build?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We stain new and existing cedar fences. If posts or boards are failing, we'll recommend fixing them first so the stain isn't wasted on wood that needs replacing."}}, {"@type": "Question", "name": "What areas do you stain fences in?", "acceptedAnswer": {"@type": "Answer", "text": "Buda, Austin (South, Southwest, Central, East and West Austin), Kyle, Dripping Springs and nearby areas within about 25 miles of Buda."}}]}
+    </script>
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://budafenceco.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://budafenceco.com/services"}, {"@type": "ListItem", "position": 3, "name": "Fence Staining", "item": "https://budafenceco.com/services/fence-staining"}]}
+    </script>
+  <!-- site-fix:start -->
+  <style>
+    /* Hidden "skip to content" link: fully off-screen until a keyboard user tabs to it */
+    .skip-link { top: -100px !important; }
+    .skip-link:focus { top: 0 !important; }
+    @media (max-width: 767px) {
+      /* Phones: the scroll header has no menu button, so keep the main bar (logo, Free Quote, menu) instead */
+      .sticky-header { display: none !important; }
+      /* Phones: the open menu scrolls inside itself so every link can be reached */
+      #mobile-menu.active { overflow-y: auto !important; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    }
+  </style>
+  <!-- site-fix:end -->
+
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <!-- STICKY HEADER -->
+    <div class="sticky-header" id="sticky-header">
+        <div class="sticky-header-inner">
+            <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" style="height:2.5rem;width:auto;" width="97" height="48" loading="eager">
+            <a href="tel:5127107116" class="sticky-header-phone">📞 (512) 710-7116</a>
+            <a href="/contact" class="btn btn-primary" style="padding:0.75rem 1.5rem;">Free Estimate</a>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div style="display:flex;align-items:center;">
+                <a href="/" aria-label="Buda Fence Company Home">
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" width="97" height="48" loading="eager">
+                </a>
+            </div>
+            <div class="desktop-nav">
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/">Home</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/about">About</a>
+                <div class="dropdown" data-dropdown>
+                    <button style="color:#dc2626;font-weight:500;" aria-haspopup="true" aria-expanded="false" data-dropdown-trigger>Services <span aria-hidden="true">▾</span></button>
+                    <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                        <a href="/services" role="menuitem" style="font-weight:600;">All Services</a>
+                        <a href="/services/deck-construction" role="menuitem">Deck Construction</a>
+                        <a href="/services/wood-fence-installation" role="menuitem">Wood Fence Installation</a>
+                        <a href="/services/metal-fence-installation" role="menuitem">Metal Fence Installation</a>
+                        <a href="/services/chain-link-fence-installation" role="menuitem">Chain Link Fence Installation</a>
+                        <a href="/services/fence-repair" role="menuitem">Fence Repair</a>
+                        <a href="/services/gate-installation" role="menuitem">Gate Installation</a>
+                        <a href="/services/fence-staining" role="menuitem" aria-current="page" style="color:#dc2626;">Fence Staining</a>
+                    </div>
+                </div>
+                <div class="dropdown" data-dropdown>
+                    <button style="color:#374151;font-weight:500;" aria-haspopup="true" aria-expanded="false" data-dropdown-trigger>Service Areas <span aria-hidden="true">▾</span></button>
+                    <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                        <a href="/service-areas" role="menuitem" style="font-weight:600;">All Service Areas</a>
+                        <a href="/service-areas/austin" role="menuitem">Austin</a>
+                        <a href="/service-areas/buda" role="menuitem">Buda</a>
+                        <a href="/service-areas/kyle" role="menuitem">Kyle</a>
+                        <a href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+                    </div>
+                </div>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/gallery">Gallery</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/blog">Blog</a>
+                <a style="color:#374151;font-weight:500;transition:color .2s;" href="/contact">Contact</a>
+            </div>
+            <div class="desktop-nav">
+                <a href="tel:5127107116" style="color:#1e293b;font-weight:600;">(512) 710-7116</a>
+                <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.375rem;font-weight:600;">Free Quote</a>
+            </div>
+            <div class="mobile-only">
+                <a href="/contact" style="background:#dc2626;color:#fff;padding:0.5rem 1rem;border-radius:0.25rem;font-size:0.875rem;font-weight:600;">Free Quote</a>
+                <button id="mobile-menu-button" style="padding:0.5rem;" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg style="width:1.5rem;height:1.5rem;color:#374151;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="mobile-menu" role="menu">
+            <div style="padding:0.5rem;">
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/" role="menuitem">Home</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/about" role="menuitem">About</a>
+                <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Services">
+                    <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Services</p>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services" role="menuitem">All Services</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/deck-construction" role="menuitem">Deck Construction</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/wood-fence-installation" role="menuitem">Wood Fence</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/metal-fence-installation" role="menuitem">Metal Fence</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/chain-link-fence-installation" role="menuitem">Chain Link</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/fence-repair" role="menuitem">Fence Repair</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/gate-installation" role="menuitem">Gates</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/services/fence-staining" role="menuitem" aria-current="page">Fence Staining</a>
+                </div>
+                <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Service Areas">
+                    <p style="color:#111827;font-weight:600;margin-bottom:0.5rem;" aria-hidden="true">Service Areas</p>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas" role="menuitem">All Service Areas</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/austin" role="menuitem">Austin</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/buda" role="menuitem">Buda</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/kyle" role="menuitem">Kyle</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+                </div>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/gallery" role="menuitem">Gallery</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/blog" role="menuitem">Blog</a>
+                <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/contact" role="menuitem">Contact</a>
+                <div style="border-top:1px solid #e5e7eb;padding:0.5rem 0.75rem;margin-top:0.5rem;">
+                    <a href="tel:5127107116" style="display:block;padding:0.5rem 0;color:#dc2626;font-weight:600;">(512) 710-7116</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main id="main-content">
+        <section class="hero-bg" aria-label="Fence staining in Buda and Austin, TX">
+            <div class="hero-inner">
+                <div>
+                    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/services">Services</a> <span aria-hidden="true">›</span> <span aria-current="page">Fence Staining</span></div>
+                    <div class="hero-badge"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Ready Seal stain &nbsp;·&nbsp; new &amp; existing fences</div>
+                    <h1 class="hero-h1">Fence Staining in Buda &amp; Austin, TX</h1>
+                    <p class="hero-sub">We stain new and existing cedar fences with Ready Seal Natural Cedar, an oil-based stain made for Texas sun — $5–$6 per linear foot, labor and material included.</p>
+                    <a href="tel:5127107116" class="hero-phone">📞 (512) 710-7116</a>
+                    <div><a href="/contact" class="hero-cta">Get Free Staining Estimate →</a></div>
+                    <div class="hero-trust" role="list" aria-label="Trust indicators">
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg> $1M Liability Insurance</span>
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> 5-Year Workmanship Warranty</span>
+                        <span class="hero-trust-item" role="listitem"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> Ready Seal Oil-Based Stain</span>
+                    </div>
+                </div>
+                <div class="hero-panel" aria-labelledby="facts-heading">
+                    <h2 id="facts-heading">Fence Staining Quick Facts</h2>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                        <div><p class="hero-panel-title">$5–$6 per linear foot</p><p class="hero-panel-desc">Labor and material included, with a $550 minimum. <a href="#staining-prices">See staining prices</a>.</p></div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg></div>
+                        <div><p class="hero-panel-title">Ready Seal Natural Cedar</p><p class="hero-panel-desc">An oil-based stain that soaks into cedar and protects it from UV and moisture.</p></div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></div>
+                        <div><p class="hero-panel-title">Recoat every 2–3 years</p><p class="hero-panel-desc">Spring and fall are the best times to stain in Central Texas.</p></div>
+                    </div>
+                    <div class="hero-panel-item">
+                        <div class="hero-panel-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+                        <div><p class="hero-panel-title">New and existing fences</p><p class="hero-panel-desc">We stain the fences we build and fences that are already standing.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="trust-badges" aria-label="Trust badges and credentials">
+            <div class="trust-badges-grid">
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">🤝</div><div class="trust-badge-text">Buda Chamber<br>Member</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">✅</div><div class="trust-badge-text">$1M Insured</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">🛡️</div><div class="trust-badge-text">5-Year Workmanship<br>Warranty</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">📋</div><div class="trust-badge-text">Permits Pulled<br>for You</div></div>
+                <div class="trust-badge-item"><div class="trust-badge-icon" aria-hidden="true">⚡</div><div class="trust-badge-text">Same-Day<br>Completion Available</div></div>
+            </div>
+        </section>
+        <section class="city-intro" aria-labelledby="intro-heading">
+            <div class="container narrow">
+                <h2 id="intro-heading" class="section-heading">Why Cedar Fences Need Stain in Central Texas</h2>
+                <p><strong>Buda Fence Company stains new and existing cedar fences in Buda, Austin, Kyle and Dripping Springs.</strong> Staining is <strong>$5–$6 per linear foot</strong> including labor and Ready Seal stain, with a <strong>$550 minimum</strong>.</p>
+                <p>Without UV protection, cedar fades, turns gray and begins to crack within 2–3 years of installation. A coat of Ready Seal Natural Cedar every 2–3 years keeps the wood sealed and the color warm. We recommend it on every <a href="/services/wood-fence-installation">cedar fence we build</a>, and if your fence needs <a href="/services/fence-repair">repairs</a> first, we fix the posts and boards before we stain.</p>
+            </div>
+        </section>
+        <section class="projects-section" aria-labelledby="gallery-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="gallery-heading" class="section-heading">Fence Staining Jobs</h2>
+                    <p class="section-sub" style="margin:0 auto;">What Texas sun does to bare cedar, and what stain does about it.</p>
+                </div>
+                <div class="projects-grid">
+                    <figure class="project-card">
+                        <img src="/images/cedar-fence-before-800w.webp" srcset="/images/cedar-fence-before-480w.webp 480w, /images/cedar-fence-before-640w.webp 640w, /images/cedar-fence-before-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Weathered gray wood fence that was never stained" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">Before</p><h3>Unprotected Cedar</h3><p>Years of sun turn bare cedar gray and dry. Stain keeps a fence from getting here.</p></figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img src="/images/blog-fence-staining-800w.webp" srcset="/images/blog-fence-staining-480w.webp 480w, /images/blog-fence-staining-640w.webp 640w, /images/blog-fence-staining-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="476" alt="Crew member applying stain to a shadowbox fence over a drop cloth" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">In progress</p><h3>Staining a Shadowbox Fence</h3><p>Drop cloths go down first to protect grass, plants and patios.</p></figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img src="/images/stained-cedar-fence-800w.webp" srcset="/images/stained-cedar-fence-480w.webp 480w, /images/stained-cedar-fence-640w.webp 640w, /images/stained-cedar-fence-800w.webp 800w" sizes="(min-width: 1024px) 400px, 50vw" width="800" height="600" alt="Freshly stained cedar privacy fence on steel posts" loading="lazy" decoding="async">
+                        <figcaption><p class="project-place">After</p><h3>Freshly Stained Cedar</h3><p>A new cedar fence on steel posts with a fresh coat of stain.</p></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="city-prices" id="staining-prices" aria-labelledby="prices-heading">
+            <div class="container narrow">
+                <h2 id="prices-heading" class="section-heading">Fence Staining Prices (2026)</h2>
+                <p class="section-sub">Real prices from our 2026 staining jobs.</p>
+                <div class="table-wrap">
+                    <table class="price-table">
+                        <thead><tr><th scope="col">Staining job</th><th scope="col">Price</th></tr></thead>
+                        <tbody>
+                            <tr><td>Fence staining, labor and material</td><td>$5–$6 per linear foot</td></tr>
+                            <tr><td>Minimum charge</td><td>$550</td></tr>
+                            <tr><td>Stain used</td><td>Ready Seal Natural Cedar (oil-based)</td></tr>
+                            <tr><td>Repairs before staining</td><td>Post replacement $175 per post; other repairs quoted</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="note">Small jobs cost more per foot because prep and setup are the same whether the fence is 30 feet or 100 feet — that's what the minimum covers. Call <a href="tel:5127107116">(512) 710-7116</a> or <a href="/contact">request a free estimate</a>.</p>
+            </div>
+        </section>
+        <section class="city-rules" aria-labelledby="timing-heading">
+            <div class="container narrow">
+                <h2 id="timing-heading" class="section-heading">When to Stain Your Fence</h2>
+                <p class="section-sub">Timing matters as much as the stain.</p>
+                <div class="ranch-list">
+                    <div class="ranch-item"><h3>New cedar fence</h3><p>Let new cedar dry first — it typically needs 2–4 weeks of dry weather before stain will soak in properly.</p></div>
+                    <div class="ranch-item"><h3>Best time of year</h3><p>Spring or fall. Stain dries too fast in peak summer heat, so aim for mild days with no rain in the forecast.</p></div>
+                    <div class="ranch-item"><h3>How often</h3><p>Every 2–3 years. Texas UV and humidity break stain down faster than in most of the country.</p></div>
+                    <div class="ranch-item"><h3>Fix it first</h3><p>Staining won't save a fence with rotted posts. We replace failing posts and boards first — see <a href="/services/fence-repair">fence repair</a>.</p></div>
+                </div>
+                
+            </div>
+        </section>
+        <section class="materials-section" aria-labelledby="process-heading">
+            <div class="container">
+                <h2 id="process-heading" class="section-heading">How Fence Staining Works</h2>
+                <p class="section-sub">Same owner-run crew from first call to final walkthrough.</p>
+                <div class="materials-grid">
+                    <div class="material-card"><span class="material-tag tag-standard">Step 1</span><div class="material-icon" aria-hidden="true">📏</div><h3>Free estimate</h3><p>We measure the fence, check its condition and give you a written price.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 2</span><div class="material-icon" aria-hidden="true">🧹</div><h3>Prep</h3><p>We clean the fence, fix what needs fixing and cover grass, plants and patios with drop cloths.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 3</span><div class="material-icon" aria-hidden="true">🖌️</div><h3>Stain</h3><p>Ready Seal Natural Cedar applied evenly across every board, post and rail.</p></div>
+                    <div class="material-card"><span class="material-tag tag-standard">Step 4</span><div class="material-icon" aria-hidden="true">✅</div><h3>Walkthrough</h3><p>We clean up and walk the fence with you before we leave.</p></div>
+                </div>
+            </div>
+        </section>
+        <section class="areas-section" aria-labelledby="areas-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="areas-heading" class="section-heading">Fence Staining Near You</h2>
+                    <p class="section-sub" style="margin:0 auto;">Fence staining across Buda, Austin, Kyle and Dripping Springs.</p>
+                </div>
+                <div class="hood-grid">
+                    <div class="hood-card"><h3><a href="/service-areas/buda" style="color:inherit;">Buda</a></h3><p class="hood-places">Sunfield, Elm Grove, Garlic Creek, Whispering Hollow, Leisurewoods</p><p>Our home base — staining for new and older cedar fences in every Buda neighborhood.</p></div>
+                    <div class="hood-card"><h3><a href="/service-areas/austin" style="color:inherit;">Austin</a></h3><p class="hood-places">South, Southwest, Central &amp; East Austin, Westlake, Bee Cave</p><p>Fence staining for Austin backyards, from new installs to fences that need their first coat.</p></div>
+                    <div class="hood-card"><h3><a href="/service-areas/kyle" style="color:inherit;">Kyle</a></h3><p class="hood-places">Plum Creek, Waterleaf, 6 Creeks, Anthem</p><p>Staining that keeps Kyle fences looking the way your HOA expects.</p></div>
+                    <div class="hood-card"><h3><a href="/service-areas/dripping-springs" style="color:inherit;">Dripping Springs</a></h3><p class="hood-places">Caliterra, Headwaters, Belterra, Driftwood</p><p>Staining for Hill Country fences that take full afternoon sun.</p></div>
+                </div>
+            </div>
+        </section>
+        <section class="city-rules" aria-labelledby="reviews-heading">
+            <div class="container narrow">
+                <h2 id="reviews-heading" class="section-heading">What Customers Say</h2>
+                <p class="section-sub">Straight from our Google Business Profile.</p>
+                <div class="ranch-list">
+                    <figure class="review-quote"><blockquote>“Stop searching for your next fencing company. William and his team are incredible. They are responsive, professional, and great people.”</blockquote><figcaption>— Nathan B., <span>Google review</span></figcaption></figure>
+                    <figure class="review-quote"><blockquote>“William was very responsive, and did a great job on my entire fence replacement. If I ever need anything fence related I'll be reaching back out to William.”</blockquote><figcaption>— Jeremiah B., <span>Google review</span></figcaption></figure>
+                    <figure class="review-quote"><blockquote>“Great job and looks fantastic. Really appreciate the fact the owner was there hands on doing the work making sure done right and answer any concerns!”</blockquote><figcaption>— Thomas R., <span>Google review</span></figcaption></figure>
+                </div>
+                <p class="note"><a href="https://g.page/r/CchtpxVnPmrGEAE" target="_blank" rel="noopener">Read all our Google reviews →</a> &nbsp;·&nbsp; <a href="https://g.page/r/CchtpxVnPmrGEAE/review" target="_blank" rel="noopener">Leave a review</a></p>
+            </div>
+        </section>
+        <section class="resources-section" aria-labelledby="resources-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="resources-heading" class="section-heading">Fence Staining Guides</h2>
+                    <p class="section-sub" style="margin:0 auto;">Guides written by your local contractor.</p>
+                </div>
+                <div class="resources-grid">
+                    <a href="/blog/how-to-stain-wood-fence" class="resource-card"><span class="resource-icon" aria-hidden="true">🖌️</span><div><h3>How to Stain a Wood Fence</h3><p>Products, prep and timing for Texas heat.</p></div></a>
+                    <a href="/blog/fence-maintenance-central-texas" class="resource-card"><span class="resource-icon" aria-hidden="true">🛠️</span><div><h3>Fence Maintenance</h3><p>Keep your fence standing through Texas weather.</p></div></a>
+                    <a href="/blog/cedar-vs-pine-fence-austin" class="resource-card"><span class="resource-icon" aria-hidden="true">🌲</span><div><h3>Cedar vs. Pine Fence</h3><p>Why cedar holds up better in Central Texas.</p></div></a>
+                </div>
+            </div>
+        </section>
+        <section class="faq-section" aria-labelledby="faq-heading">
+            <div class="container">
+                <div style="text-align:center;">
+                    <h2 id="faq-heading" class="section-heading">Fence Staining FAQ</h2>
+                    <p class="section-sub" style="margin:0 auto;">Straight answers to what homeowners ask us most.</p>
+                </div>
+                <div class="faq-list">
+                    <details>
+                        <summary>How much does fence staining cost?</summary>
+                        <p>Fence staining is <strong>$5–$6 per linear foot</strong> including labor and material, with a <strong>$550 minimum</strong>. The minimum covers prep and setup, which are the same on a short fence as on a long one.</p>
+                    </details>
+                    <details>
+                        <summary>What stain do you use?</summary>
+                        <p>Ready Seal Natural Cedar, an oil-based stain. It soaks into cedar instead of sitting on top, protects the wood from UV and moisture, and goes on without lap marks. Our <a href="/blog/how-to-stain-wood-fence">staining guide</a> explains why oil-based stain holds up better in Texas.</p>
+                    </details>
+                    <details>
+                        <summary>How often should a fence be stained in Texas?</summary>
+                        <p>Every 2–3 years. Central Texas sun and humidity break stain down faster than most climates, and cedar left unprotected fades, grays and starts to crack within 2–3 years.</p>
+                    </details>
+                    <details>
+                        <summary>How soon can a new fence be stained?</summary>
+                        <p>New cedar typically needs 2–4 weeks of dry weather before stain will soak in properly. We can schedule your staining when the fence is ready.</p>
+                    </details>
+                    <details>
+                        <summary>Do you stain fences you didn't build?</summary>
+                        <p>Yes. We stain new and existing cedar fences. If posts or boards are failing, we'll recommend fixing them first so the stain isn't wasted on wood that needs replacing.</p>
+                    </details>
+                    <details>
+                        <summary>What areas do you stain fences in?</summary>
+                        <p>Buda, Austin (South, Southwest, Central, East and West Austin), Kyle, Dripping Springs and nearby areas within about 25 miles of Buda.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" aria-labelledby="cta-heading">
+            <div class="container">
+                <h2 id="cta-heading">Get Your Free Staining Estimate</h2>
+                <p>We'll measure your fence, check its condition and give you a written quote.</p>
+                <div class="cta-urgency" role="note"><span aria-hidden="true">⏰</span> Typically booked 3–4 weeks out — smaller jobs can often fit in sooner</div>
+                <div class="cta-buttons">
+                    <a href="tel:5127107116" class="cta-btn-call"><span aria-hidden="true">📞</span> Call (512) 710-7116</a>
+                    <a href="/contact" class="cta-btn-quote">Schedule Free Estimate →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer style="background:#111827;color:#fff;padding:3rem 0;" role="contentinfo">
+        <div class="container">
+            <div class="grid md:grid-cols-4 gap-8" style="margin-bottom:2rem;">
+                <div>
+                    <img src="/images/buda-fence-logo.webp" alt="Buda Fence Company" class="h-12 w-auto" style="margin-bottom:1rem;" width="97" height="48" loading="lazy" decoding="async">
+                    <p style="color:#9ca3af;font-size:0.875rem;">Professional fence installation and repair in Austin, Buda, and Central Texas. Family-owned and operated since 2016.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Contact Us</h3>
+                    <address style="color:#9ca3af;font-size:0.875rem;font-style:normal;">
+                        <p style="margin-bottom:.5rem;"><strong>Address:</strong><br>308 Wincliff Dr<br>Buda, TX 78610</p>
+                        <p style="margin-bottom:.5rem;"><strong>Phone:</strong> <a href="tel:+15127107116" style="color:#9ca3af;">(512) 710-7116</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@budafenceco.com" style="color:#9ca3af;">info@budafenceco.com</a></p>
+                    </address>
+                </div>
+                <div>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Our Services</h3>
+                    <ul aria-label="Our services" style="color:#9ca3af;font-size:0.875rem;display:grid;gap:.5rem;">
+                        <li><a href="/services/wood-fence-installation">Wood Fences</a></li>
+                        <li><a href="/services/metal-fence-installation">Metal Fences</a></li>
+                        <li><a href="/services/chain-link-fence-installation">Chain Link Fences</a></li>
+                        <li><a href="/services/fence-repair">Fence Repair</a></li>
+                        <li><a href="/services/gate-installation">Gates</a></li>
+                        <li><a href="/services/fence-staining">Fence Staining</a></li>
+                        <li><a href="/services/deck-construction">Deck Construction</a></li>
+                        <li><a href="/services">View All Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold" style="margin-bottom:1rem;">Service Areas</h3>
+                    <ul aria-label="Service areas" style="color:#9ca3af;font-size:0.875rem;display:grid;gap:.5rem;">
+                        <li><a href="/service-areas">View All Service Areas</a></li>
+                        <li><a href="/service-areas/austin">Austin, TX</a></li>
+                        <li><a href="/service-areas/buda">Buda, TX</a></li>
+                        <li><a href="/service-areas/kyle">Kyle, TX</a></li>
+                        <li><a href="/service-areas/dripping-springs">Dripping Springs, TX</a></li>
+                    </ul>
+                    <h3 class="font-bold" style="margin-top:1.5rem;margin-bottom:.5rem;">Business Hours</h3>
+                    <p style="color:#9ca3af;font-size:0.875rem;">Mon–Fri: 7 AM – 6 PM<br>Saturday: 9 AM – 2 PM<br><span style="font-size:0.75rem;">(Emergency service available)</span></p>
+                </div>
+            </div>
+            <div style="border-top:1px solid #374151;padding-top:2rem;text-align:center;">
+                <p style="color:#9ca3af;font-size:0.875rem;">&copy; <span id="copyright-year"></span> Buda Fence Company. All Rights Reserved. | <a href="/contact">Contact Us</a></p>
+            </div>
+        </div>
+    </footer>
+    <!-- Mobile CTA bar -->
+    <div class="mobile-cta-bar" role="complementary" aria-label="Quick contact">
+        <a href="tel:5127107116" class="cta-call"><span aria-hidden="true">📞</span> Call Now</a>
+        <a href="/contact" class="cta-quote">Free Estimate</a>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+            // Sticky header
+            var stickyHeader = document.getElementById('sticky-header');
+            if (stickyHeader) {
+                var scrollThreshold = 200;
+                window.addEventListener('scroll', function() {
+                    if (window.scrollY > scrollThreshold) {
+                        stickyHeader.classList.add('visible');
+                    } else {
+                        stickyHeader.classList.remove('visible');
+                    }
+                }, { passive: true });
+            }
+            // Mobile menu
+            var menuButton = document.getElementById('mobile-menu-button');
+            var mobileMenu = document.getElementById('mobile-menu');
+            if (menuButton && mobileMenu) {
+                menuButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    var isOpen = mobileMenu.classList.contains('active');
+                    if (isOpen) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    } else {
+                        mobileMenu.classList.add('active');
+                        menuButton.setAttribute('aria-expanded', 'true');
+                        document.body.style.overflow = 'hidden';
+                    }
+                });
+                mobileMenu.querySelectorAll('a').forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    });
+                });
+                document.addEventListener('click', function(e) {
+                    if (!mobileMenu.contains(e.target) && !menuButton.contains(e.target) && mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                    }
+                });
+                document.addEventListener('keydown', function(e) {
+                    if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                        menuButton.focus();
+                    }
+                });
+            }
+            // Desktop dropdowns
+            document.querySelectorAll('.dropdown').forEach(function(dropdown) {
+                var btn = dropdown.querySelector('button');
+                var menu = dropdown.querySelector('.dropdown-menu');
+                if (!btn || !menu) return;
+                var menuItems = menu.querySelectorAll('[role="menuitem"]');
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    var isOpen = menu.classList.contains('active');
+                    closeAllDropdowns();
+                    if (!isOpen) {
+                        menu.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                    }
+                });
+                btn.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        var isOpen = menu.classList.contains('active');
+                        closeAllDropdowns();
+                        if (!isOpen) {
+                            menu.classList.add('active');
+                            btn.setAttribute('aria-expanded', 'true');
+                            if (menuItems.length) menuItems[0].focus();
+                        }
+                    }
+                    if (e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        menu.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                        if (menuItems.length) menuItems[0].focus();
+                    }
+                });
+                menuItems.forEach(function(item, index) {
+                    item.addEventListener('keydown', function(e) {
+                        if (e.key === 'ArrowDown') {
+                            e.preventDefault();
+                            if (index < menuItems.length - 1) menuItems[index + 1].focus();
+                        }
+                        if (e.key === 'ArrowUp') {
+                            e.preventDefault();
+                            if (index > 0) menuItems[index - 1].focus();
+                            else btn.focus();
+                        }
+                        if (e.key === 'Escape') {
+                            e.preventDefault();
+                            menu.classList.remove('active');
+                            btn.setAttribute('aria-expanded', 'false');
+                            btn.focus();
+                        }
+                        if (e.key === 'Tab') {
+                            menu.classList.remove('active');
+                            btn.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                });
+                document.addEventListener('click', function(e) {
+                    if (!dropdown.contains(e.target)) {
+                        menu.classList.remove('active');
+                        btn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            });
+            function closeAllDropdowns() {
+                document.querySelectorAll('.dropdown-menu.active').forEach(function(m) {
+                    m.classList.remove('active');
+                });
+                document.querySelectorAll('.dropdown button[aria-expanded="true"]').forEach(function(b) {
+                    b.setAttribute('aria-expanded', 'false');
+                });
+            }
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeAllDropdowns();
+            });
+        });
+    </script>
+  <!-- site-fix:start -->
+  <script>
+    /* Mobile menu: size the open menu to the screen and leave room for the bottom call bar */
+    (function () {
+      var btn = document.getElementById('mobile-menu-button') || document.querySelector('[aria-controls="mobile-menu"]');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      function fit() {
+        var open = menu.classList.contains('active') || (!menu.classList.contains('hidden') && window.getComputedStyle(menu).display !== 'none');
+        if (!open || window.innerWidth >= 768) {
+          menu.style.maxHeight = ''; menu.style.paddingBottom = ''; menu.style.overflowY = ''; return;
+        }
+        var top = Math.max(0, menu.getBoundingClientRect().top);
+        var bar = document.querySelector('.mobile-cta-bar');
+        var barH = bar && window.getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0;
+        menu.style.maxHeight = Math.max(240, window.innerHeight - top) + 'px';
+        menu.style.overflowY = 'auto';
+        menu.style.paddingBottom = (barH + 16) + 'px';
+      }
+      btn.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      menu.addEventListener('click', function () { setTimeout(fit, 0); setTimeout(fit, 350); });
+      window.addEventListener('resize', fit);
+      window.addEventListener('orientationchange', function () { setTimeout(fit, 250); });
+    })();
+  </script>
+  <!-- site-fix:end -->
+</body>
+</html>
