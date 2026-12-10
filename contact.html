@@ -357,6 +357,14 @@
 
     /* ===== SIDEBAR ===== */
     .sidebar { display: grid; gap: 1.5rem; }
+    .next-steps-list { margin: 1rem 0 0; padding-left: 1.25rem; color: #374151; line-height: 1.65; }
+    .next-steps-list li { margin-bottom: .75rem; padding-left: .25rem; }
+    .next-steps-sub { font-size: 1.125rem; font-weight: 700; color: #111827; margin: 1.25rem 0 .5rem; }
+    .next-steps-ready { margin: 0; padding-left: 1.25rem; list-style: disc; color: #374151; line-height: 1.65; }
+    .next-steps-note { margin-top: 1.25rem; color: #4b5563; font-size: .95rem; }
+    .next-steps a { color: #2563eb; text-decoration: underline; }
+    .sidebar-card .service-area-item a { color: inherit; text-decoration: none; }
+    .sidebar-card .service-area-item a:hover { color: #dc2626; text-decoration: underline; }
     .sidebar-card {
       background: #fff;
       border-radius: .75rem;
@@ -854,6 +862,25 @@
           <p class="form-success-message">We've received your request and will contact you within 24 hours.</p>
           <a href="/" class="form-success-btn">Return to Homepage</a>
         </div>
+
+        <!-- What happens next -->
+        <section class="form-card next-steps" aria-labelledby="next-steps-heading" style="margin-top:1.5rem;">
+          <h2 id="next-steps-heading" class="form-title" style="font-size:1.5rem;">What Happens After You Send the Form</h2>
+          <ol class="next-steps-list">
+            <li><strong>We call or text you within 24 hours</strong> — usually the same day — to set a time for your free estimate.</li>
+            <li><strong>William walks your property.</strong> We measure the fence line, look at slopes, rock, trees and gates, and talk through materials and your HOA's rules.</li>
+            <li><strong>You get a written estimate</strong> with the materials, linear footage, gate count and total price — usually the same day. No pressure and no obligation.</li>
+            <li><strong>We schedule your install.</strong> A crew builds about 100 feet of fence a day, so short runs take one day and most backyards take 1–2 days. We clean up and walk the finished fence with you before we leave.</li>
+          </ol>
+          <h3 class="next-steps-sub">Helpful to have ready</h3>
+          <ul class="next-steps-ready">
+            <li>Your HOA's fence rules (height, style, stain color), if you have an HOA</li>
+            <li>A property survey or plat showing your property lines, if you have one</li>
+            <li>Where you want gates, and how wide (mowers and trailers need a wider gate)</li>
+            <li>Anything we should know about pets, sprinklers or buried lines</li>
+          </ul>
+          <p class="next-steps-note">Prefer to talk first? Call or text <a href="tel:5127107116">(512) 710-7116</a>, Monday–Friday 7 AM–6 PM and Saturday 9 AM–2 PM. Want a ballpark before we visit? See our <a href="/blog/fence-installation-cost-austin">2026 fence cost guide</a>.</p>
+        </section>
       </div>
 
       <!-- Sidebar -->
@@ -902,30 +929,34 @@
           <div class="service-area-list">
             <div class="service-area-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>Buda, TX</span>
+              <span><a href="/service-areas/buda">Buda, TX</a></span>
             </div>
             <div class="service-area-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>Austin, TX</span>
+              <span><a href="/service-areas/austin">Austin, TX</a></span>
             </div>
             <div class="service-area-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>Kyle, TX</span>
+              <span><a href="/service-areas/kyle">Kyle, TX</a></span>
             </div>
             <div class="service-area-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>Dripping Springs, TX</span>
+              <span><a href="/service-areas/dripping-springs">Dripping Springs, TX</a></span>
             </div>
             <div class="service-area-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>Hays County</span>
+              <span>San Marcos, TX</span>
             </div>
             <div class="service-area-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>Travis County</span>
+              <span>Wimberley, TX</span>
+            </div>
+            <div class="service-area-item">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span>New Braunfels, TX</span>
             </div>
           </div>
-          <p style="font-size:0.875rem;color:#6b7280;margin-top:1rem;">Not sure if we serve your area? Give us a call!</p>
+          <p style="font-size:0.875rem;color:#6b7280;margin-top:1rem;">We're based in Buda and cover about 25 miles in every direction across Hays and Travis County. Not sure about your address? <a href="tel:5127107116" style="color:#dc2626;">Give us a call</a> or see <a href="/service-areas" style="color:#dc2626;">all service areas</a>.</p>
         </div>
 
         <!-- Why Choose Buda Fence -->
@@ -942,7 +973,7 @@
             </div>
             <div class="why-choose-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span style="color:#374151;"><strong>Same-Day Installation</strong> for projects under 100 linear feet</span>
+              <span style="color:#374151;"><strong>One-Day Installation</strong> for fences under about 100 feet</span>
             </div>
             <div class="why-choose-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
@@ -950,7 +981,11 @@
             </div>
             <div class="why-choose-item">
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span style="color:#374151;"><strong>Free Estimates</strong> with no obligation</span>
+              <span style="color:#374151;"><strong>Free Written Estimates</strong> with no obligation</span>
+            </div>
+            <div class="why-choose-item">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              <span style="color:#374151;"><strong>5-Year Workmanship Warranty</strong> on every install</span>
             </div>
           </div>
         </div>
