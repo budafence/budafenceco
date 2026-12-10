@@ -231,6 +231,13 @@
     .form-title { font-size: 1.5rem; font-weight: 700; color: #111827; margin-bottom: 0.5rem; }
     .form-subtitle { font-size: 1rem; color: #4b5563; margin-bottom: 1.5rem; }
     .form-group { margin-bottom: 1.25rem; }
+    .addr-wrap { position: relative; }
+    .addr-suggest { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 30; margin: 0; padding: .25rem 0; list-style: none; background: #fff; border: 1px solid #d1d5db; border-radius: .5rem; box-shadow: 0 10px 25px rgba(0,0,0,.12); max-height: 18rem; overflow-y: auto; }
+    .addr-suggest li[role="option"] { padding: .65rem 1rem; cursor: pointer; line-height: 1.3; }
+    .addr-suggest li[role="option"] strong { display: block; color: #111827; font-weight: 600; }
+    .addr-suggest li[role="option"] span { font-size: .8125rem; color: #6b7280; }
+    .addr-suggest li[aria-selected="true"], .addr-suggest li[role="option"]:hover { background: #fef2f2; }
+    .addr-suggest .addr-attr { padding: .35rem 1rem .2rem; font-size: .6875rem; color: #6b7280; text-align: right; border-top: 1px solid #f3f4f6; }
     .form-label {
       display: block;
       font-size: 0.875rem;
@@ -754,7 +761,10 @@
             <!-- Address Fields: separate street / city / ZIP so phone and browser autofill fill all three at once -->
             <div class="form-group">
               <label for="property-street" class="form-label">Property Street Address <span class="form-required">*</span></label>
-              <input type="text" id="property-street" name="property_street" required autocomplete="address-line1" placeholder="123 Main St" class="form-input">
+              <div class="addr-wrap">
+                <input type="text" id="property-street" name="property_street" required autocomplete="address-line1" placeholder="Start typing your address" class="form-input" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="addr-suggest">
+                <ul id="addr-suggest" class="addr-suggest" role="listbox" aria-label="Address suggestions" hidden></ul>
+              </div>
             </div>
             <div class="form-grid">
               <div class="form-group">
@@ -1248,5 +1258,107 @@
     })();
   </script>
   <!-- site-fix:end -->
+<script>
+// ===== LIVE ADDRESS AUTOCOMPLETE (Google Places API New) =====
+// Loads Google Maps only when someone starts typing in Street, shows suggestions near Buda,
+// and fills Street, City and ZIP from the address picked. If Google can't load, the form works as before.
+(function () {
+  var KEY = 'AIzaSyDnkQ8k6nWNzQE3ww3P_b9n-wCasmZVpUc';
+  var street = document.getElementById('property-street'), list = document.getElementById('addr-suggest');
+  var city = document.getElementById('property-city'), zip = document.getElementById('property-zip');
+  var stateEl = document.querySelector('input[name="property_state"]');
+  if (!street || !list) return;
+  var places = null, loading = null, token = null, items = [], active = -1, timer = null, seq = 0;
+
+  function load() {
+    if (loading) return loading;
+    loading = new Promise(function (resolve, reject) {
+      window.__budaPlacesReady = function () {
+        google.maps.importLibrary('places').then(function (lib) { places = lib; resolve(lib); }, reject);
+      };
+      var sc = document.createElement('script');
+      sc.src = 'https://maps.googleapis.com/maps/api/js?key=' + KEY + '&v=weekly&loading=async&callback=__budaPlacesReady';
+      sc.async = true; sc.onerror = reject;
+      document.head.appendChild(sc);
+    });
+    loading.catch(function () {});
+    return loading;
+  }
+  function close() { list.hidden = true; list.innerHTML = ''; items = []; active = -1; street.setAttribute('aria-expanded', 'false'); street.removeAttribute('aria-activedescendant'); }
+  function highlight(i) {
+    var opts = list.querySelectorAll('li[role="option"]');
+    for (var k = 0; k < opts.length; k++) opts[k].setAttribute('aria-selected', k === i ? 'true' : 'false');
+    active = i;
+    if (i >= 0 && opts[i]) { street.setAttribute('aria-activedescendant', opts[i].id); opts[i].scrollIntoView({ block: 'nearest' }); }
+  }
+  function render(suggestions) {
+    list.innerHTML = ''; items = [];
+    suggestions.forEach(function (s) {
+      var p = s.placePrediction; if (!p) return;
+      var idx = items.length;
+      var li = document.createElement('li');
+      li.setAttribute('role', 'option'); li.id = 'addr-opt-' + idx; li.setAttribute('aria-selected', 'false');
+      var main = document.createElement('strong'); main.textContent = p.mainText ? p.mainText.text : p.text.text;
+      var sub = document.createElement('span'); sub.textContent = p.secondaryText ? p.secondaryText.text : '';
+      li.appendChild(main); li.appendChild(sub);
+      li.addEventListener('mousedown', function (e) { e.preventDefault(); choose(idx); });
+      list.appendChild(li); items.push(p);
+    });
+    if (!items.length) { close(); return; }
+    var attr = document.createElement('li'); attr.className = 'addr-attr'; attr.setAttribute('aria-hidden', 'true'); attr.textContent = 'Suggestions from Google Maps';
+    list.appendChild(attr);
+    list.hidden = false; street.setAttribute('aria-expanded', 'true'); active = -1;
+  }
+  function suggest() {
+    var q = street.value.trim();
+    if (q.length < 3) { close(); return; }
+    var mine = ++seq;
+    load().then(function () {
+      if (!token) token = new places.AutocompleteSessionToken();
+      return places.AutocompleteSuggestion.fetchAutocompleteSuggestions({
+        input: q, sessionToken: token, includedRegionCodes: ['us'],
+        locationBias: { center: { lat: 30.0852, lng: -97.8403 }, radius: 50000 }
+      });
+    }).then(function (res) {
+      if (mine !== seq) return;
+      render((res && res.suggestions) || []);
+    }).catch(close);
+  }
+  function part(comps, type, short) {
+    for (var i = 0; i < comps.length; i++) if (comps[i].types.indexOf(type) > -1) return short ? comps[i].shortText : comps[i].longText;
+    return '';
+  }
+  function choose(i) {
+    var p = items[i]; if (!p) return;
+    var place = p.toPlace();
+    close();
+    place.fetchFields({ fields: ['addressComponents'] }).then(function () {
+      var c = place.addressComponents || [];
+      var line = [part(c, 'street_number', true), part(c, 'route', true)].filter(Boolean).join(' ');
+      var sub = part(c, 'subpremise', true);
+      if (line) street.value = line + (sub ? ' #' + sub : '');
+      var town = part(c, 'locality') || part(c, 'sublocality') || part(c, 'neighborhood');
+      if (city && town) city.value = town;
+      var z = part(c, 'postal_code');
+      if (zip && z) zip.value = z;
+      var st = part(c, 'administrative_area_level_1', true);
+      if (stateEl && st) stateEl.value = st;
+      token = null;
+      var next = (city && !city.value) ? city : (zip && !zip.value) ? zip : document.getElementById('project-type');
+      if (next) next.focus();
+    }).catch(function () { street.value = p.mainText ? p.mainText.text : street.value; token = null; });
+  }
+  street.addEventListener('focus', function () { load(); }, { once: true });
+  street.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(suggest, 220); });
+  street.addEventListener('keydown', function (e) {
+    if (list.hidden) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); highlight(Math.min(active + 1, items.length - 1)); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); highlight(Math.max(active - 1, 0)); }
+    else if (e.key === 'Enter' && active > -1) { e.preventDefault(); choose(active); }
+    else if (e.key === 'Escape') { close(); }
+  });
+  street.addEventListener('blur', function () { setTimeout(close, 150); });
+})();
+</script>
 </body>
 </html>
