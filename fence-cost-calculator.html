@@ -643,6 +643,7 @@
         .calc-mini b { font-size: 1.15rem; }
         .calc-mini span { color: #fca5a5; font-weight: 600; font-size: .9rem; white-space: nowrap; }
         @media (min-width: 960px) { .calc-mini { display: none; } }
+        .calc-help a, .calc-row small a, .calc-note a, .calc-fine a { color: #b91c1c; text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
         .calc-fine { padding: 3rem 0; }
         .calc-fine .container { max-width: 56rem; }
         .calc-fine ul { padding-left: 1.2rem; color: #374151; line-height: 1.7; }
@@ -808,10 +809,11 @@
                                 <label class="calc-opt is-on"><input type="radio" name="tier" value="better" checked><span class="t">Cedar: Better <span class="tag">Most popular · 5-yr warranty</span></span><span class="d">2-3/8" galvanized steel posts with brackets and caps, 3 rails, 5/8" Western Red Cedar pickets.</span></label>
                                 <label class="calc-opt"><input type="radio" name="tier" value="best"><span class="t">Cedar: Best <span class="tag">10-yr warranty</span></span><span class="d">Heavy-duty steel posts, Western Red Cedar rails, thick 3/4" Western Red Cedar pickets.</span></label>
                             </div>
+                            <p class="calc-help" style="margin:.75rem 0 0;">Not sure which? <a href="/blog/cedar-fence-good-better-best">Good, Better, Best compared</a> · <a href="/blog/cedar-vs-pine-fence-austin">Cedar vs. pine</a> · <a href="/services/wood-fence-installation">Wood fence prices &amp; photos</a></p>
                         </div>
                         <div class="calc-step">
                             <h2><span class="calc-num">2</span><label for="lf">How many feet of fence?</label></h2>
-                            <p class="calc-help">Measure along the fence line, gate openings included. Not sure? A typical backyard is 150–250 ft.</p>
+                            <p class="calc-help">Measure along the fence line, gate openings included. Not sure? A typical backyard is 150–250 ft. See <a href="/blog/fence-installation-cost-austin">real project costs</a>.</p>
                             <div class="calc-ft">
                                 <input type="number" id="lf" min="20" max="2000" step="1" value="150" inputmode="numeric" aria-describedby="lf-unit"> <span id="lf-unit">feet</span>
                                 <input type="range" id="lf-range" min="20" max="600" step="5" value="150" aria-label="Fence length slider">
@@ -819,10 +821,10 @@
                         </div>
                         <div class="calc-step">
                             <h2><span class="calc-num">3</span>Gates and extras</h2>
-                            <div class="calc-row"><span class="l">4 ft walk gates<small>Wood frame, hinges, latch and handle</small></span><span class="stepper"><button type="button" data-t="walk" data-d="-1" aria-label="Fewer walk gates">−</button><output id="walk" aria-live="polite">1</output><button type="button" data-t="walk" data-d="1" aria-label="More walk gates">+</button></span></div>
-                            <div class="calc-row"><span class="l">10 ft double drive gates<small>For trailers, boats and mowers</small></span><span class="stepper"><button type="button" data-t="drive" data-d="-1" aria-label="Fewer drive gates">−</button><output id="drive" aria-live="polite">0</output><button type="button" data-t="drive" data-d="1" aria-label="More drive gates">+</button></span></div>
-                            <div class="calc-row"><label class="l" for="stain">Stain &amp; seal<small>Ready Seal oil-based stain</small></label><select id="stain" style="max-width:12rem;padding:.5rem;border:2px solid #d1d5db;border-radius:.5rem;"><option value="0">No stain</option><option value="1">One side</option><option value="2">Both sides</option></select></div>
-                            <div class="calc-row"><label class="l" for="removal">Old fence to remove?<small>Tear-out and haul-off is usually included</small></label><select id="removal" style="max-width:12rem;padding:.5rem;border:2px solid #d1d5db;border-radius:.5rem;"><option value="No">No, new fence</option><option value="Yes">Yes, replace old fence</option></select></div>
+                            <div class="calc-row"><span class="l">4 ft walk gates<small>Wood frame, hinges, latch and handle · <a href="/services/gate-installation">Gate options</a></small></span><span class="stepper"><button type="button" data-t="walk" data-d="-1" aria-label="Fewer walk gates">−</button><output id="walk" aria-live="polite">1</output><button type="button" data-t="walk" data-d="1" aria-label="More walk gates">+</button></span></div>
+                            <div class="calc-row"><span class="l">10 ft double drive gates<small>For trailers, boats and mowers · <a href="/services/gate-installation">Drive gates</a></small></span><span class="stepper"><button type="button" data-t="drive" data-d="-1" aria-label="Fewer drive gates">−</button><output id="drive" aria-live="polite">0</output><button type="button" data-t="drive" data-d="1" aria-label="More drive gates">+</button></span></div>
+                            <div class="calc-row"><label class="l" for="stain">Stain &amp; seal<small>Ready Seal oil-based stain · <a href="/services/fence-staining">About staining</a></small></label><select id="stain" style="max-width:12rem;padding:.5rem;border:2px solid #d1d5db;border-radius:.5rem;"><option value="0">No stain</option><option value="1">One side</option><option value="2">Both sides</option></select></div>
+                            <div class="calc-row"><label class="l" for="removal">Old fence to remove?<small>Tear-out and haul-off is usually included · <a href="/blog/fence-repair-vs-replace">Repair or replace?</a></small></label><select id="removal" style="max-width:12rem;padding:.5rem;border:2px solid #d1d5db;border-radius:.5rem;"><option value="No">No, new fence</option><option value="Yes">Yes, replace old fence</option></select></div>
                             <a href="#price-card" class="calc-mini"><b id="mini">$0</b><span>Get exact price ↓</span></a>
                         </div>
                     </div>
@@ -832,7 +834,7 @@
                         <p class="calc-total" id="total">$0</p>
                         <p class="calc-perft" id="perft"></p>
                         <ul class="calc-lines" id="lines"></ul>
-                        <p class="calc-note">A ballpark from our current prices, not a quote. Rock, steep slopes, HOA requirements and access can change the price. Your written quote is based on your exact fence line, usually the same day we measure.</p>
+                        <p class="calc-note">A ballpark from our current prices, not a quote. <a href="/blog/fence-on-rocky-ground-hill-country">Rock</a>, steep slopes, <a href="/blog/hoa-fence-approval-tips">HOA requirements</a> and access can change the price. Your written quote is based on your exact fence line, usually the same day we measure.</p>
                         <div class="form-card" id="form-container">
           <h2 class="form-title" style="font-size:1.25rem;">Get Your Exact Price</h2>
           <p class="form-subtitle">Your estimate is sent with this form. We'll confirm the price, usually within one business day. No pressure, no obligation.</p>
@@ -972,9 +974,9 @@
             <div class="container">
                 <h2 id="how-heading" class="section-heading">How These Prices Work</h2>
                 <ul>
-                    <li><strong>Built from our real costs:</strong> material, labor, tax and haul-off from our own 2026 jobs in Buda, Kyle, Austin and Dripping Springs.</li>
+                    <li><strong>Built from our real costs:</strong> material, labor, tax and haul-off from our own 2026 jobs in <a href="/service-areas/buda">Buda</a>, <a href="/service-areas/kyle">Kyle</a>, <a href="/service-areas/austin">Austin</a> and <a href="/service-areas/dripping-springs">Dripping Springs</a>.</li>
                     <li><strong>Small jobs cost more per foot:</strong> a crew day costs about the same whether we build 60 ft or 100 ft, so short runs price higher per foot.</li>
-                    <li><strong>What can change it:</strong> rock that needs core drilling, steep slopes, retaining walls, HOA style rules, or board-on-board and horizontal styles (<a href="/contact">ask us</a>).</li>
+                    <li><strong>What can change it:</strong> <a href="/blog/fence-on-rocky-ground-hill-country">rock that needs core drilling</a>, steep slopes, retaining walls, <a href="/blog/hoa-fence-approval-tips">HOA style rules</a>, or board-on-board and horizontal styles (<a href="/contact">ask us</a>).</li>
                     <li><strong>Not on the calculator:</strong> chain link, metal and ranch fencing. See <a href="/services/chain-link-fence-installation">chain link</a>, <a href="/services/metal-fence-installation">metal</a> and our <a href="/blog/fence-installation-cost-austin">2026 cost guide</a>.</li>
                 </ul>
             </div>
