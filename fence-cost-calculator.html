@@ -646,6 +646,142 @@
         .calc-fine { padding: 3rem 0; }
         .calc-fine .container { max-width: 56rem; }
         .calc-fine ul { padding-left: 1.2rem; color: #374151; line-height: 1.7; }
+        /* ===== FORM SECTION ===== */
+        .form-card {
+          background: #fff;
+          border-radius: .75rem;
+          box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+          padding: 2rem;
+        }
+        @media(min-width:768px){ .form-card { padding: 2.5rem; } }
+        .form-title { font-size: 1.5rem; font-weight: 700; color: #111827; margin-bottom: 0.5rem; }
+        .form-subtitle { font-size: 1rem; color: #4b5563; margin-bottom: 1.5rem; }
+        .form-group { margin-bottom: 1.25rem; }
+        .addr-wrap { position: relative; }
+        .addr-suggest { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 30; margin: 0; padding: .25rem 0; list-style: none; background: #fff; border: 1px solid #d1d5db; border-radius: .5rem; box-shadow: 0 10px 25px rgba(0,0,0,.12); max-height: 18rem; overflow-y: auto; }
+        .addr-suggest li[role="option"] { padding: .65rem 1rem; cursor: pointer; line-height: 1.3; }
+        .addr-suggest li[role="option"] strong { display: block; color: #111827; font-weight: 600; }
+        .addr-suggest li[role="option"] span { font-size: .8125rem; color: #6b7280; }
+        .addr-suggest li[aria-selected="true"], .addr-suggest li[role="option"]:hover { background: #fef2f2; }
+        .addr-suggest .addr-attr { padding: .35rem 1rem .2rem; font-size: .6875rem; color: #6b7280; text-align: right; border-top: 1px solid #f3f4f6; }
+        .form-label {
+          display: block;
+          font-size: 0.875rem;
+          font-weight: 500;
+          color: #374151;
+          margin-bottom: 0.5rem;
+        }
+        .form-required { color: #dc2626; }
+        .form-input, .form-select, .form-textarea {
+          width: 100%;
+          padding: 0.75rem 1rem;
+          border: 1px solid #d1d5db;
+          border-radius: 0.375rem;
+          font-size: 1rem;
+          transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .form-input:focus, .form-select:focus, .form-textarea:focus {
+          outline: none;
+          border-color: #dc2626;
+          box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+        }
+        .form-textarea {
+          resize: vertical;
+          min-height: 120px;
+        }
+        .form-grid {
+          display: grid;
+          gap: 1rem;
+        }
+        @media(min-width:768px){ .form-grid { grid-template-columns: repeat(2, 1fr); } }
+        .form-helper { font-size: 0.75rem; color: #9ca3af; margin-top: 0.25rem; }
+        
+        .form-submit {
+          width: 100%;
+          background: #dc2626;
+          color: #fff;
+          padding: 0.875rem 1.5rem;
+          min-height: 52px;
+          border-radius: 0.5rem;
+          font-weight: 600;
+          font-size: 1.125rem;
+          border: none;
+          cursor: pointer;
+          transition: background 0.2s;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 0.5rem;
+        }
+        .form-submit:hover { background: #b91c1c; }
+        .form-submit:disabled {
+          background: #9ca3af;
+          cursor: not-allowed;
+        }
+    
+        .form-footer {
+          text-align: center;
+          margin-top: 1rem;
+          padding: 1rem;
+          background: #fef2f2;
+          border-radius: 0.5rem;
+        }
+        .form-footer-title {
+          font-size: 0.9375rem;
+          color: #4b5563;
+          margin-bottom: 0.5rem;
+          font-weight: 600;
+        }
+        .form-footer-phone {
+          font-size: 1.25rem;
+          color: #dc2626;
+          font-weight: 700;
+          text-decoration: none;
+        }
+        .form-footer-phone:hover {
+          text-decoration: underline;
+        }
+    
+        /* Form Success Message */
+        .form-success {
+          display: none;
+          text-align: center;
+          padding: 3rem 1.5rem;
+          background: #f0fdf4;
+          border: 2px solid #22c55e;
+          border-radius: 0.75rem;
+        }
+        .form-success-icon {
+          width: 4rem;
+          height: 4rem;
+          color: #22c55e;
+          margin: 0 auto 1rem;
+        }
+        .form-success-title {
+          font-size: 1.5rem;
+          font-weight: 700;
+          color: #1e293b;
+          margin-bottom: 0.5rem;
+        }
+        .form-success-message {
+          font-size: 1.125rem;
+          color: #4b5563;
+          margin-bottom: 1.5rem;
+        }
+        .form-success-btn {
+          background: #dc2626;
+          color: #fff;
+          padding: 0.75rem 2rem;
+          border-radius: 0.5rem;
+          font-weight: 600;
+          text-decoration: none;
+          display: inline-block;
+        }
+        .form-success-btn:hover {
+          background: #b91c1c;
+        }
+        .calc-result .form-textarea { font-family: inherit; }
+        .calc-result .form-card { border: 0; padding: 0; box-shadow: none; background: none; }
         </style>
         <section class="hero-bg" aria-label="Fence cost calculator">
             <div class="hero-inner" style="grid-template-columns:1fr;">
@@ -697,30 +833,136 @@
                         <p class="calc-perft" id="perft"></p>
                         <ul class="calc-lines" id="lines"></ul>
                         <p class="calc-note">A ballpark from our current prices, not a quote. Rock, steep slopes, HOA requirements and access can change the price. Your written quote is based on your exact fence line, usually the same day we measure.</p>
-                        <div class="calc-form" id="calc-form-wrap">
-                            <h3>Get your exact price</h3>
-                            <p class="sub">We'll confirm this estimate, usually within one business day. No pressure, no obligation.</p>
-                            <form action="https://formspree.io/f/xdkdgqlg" method="POST" id="calc-form">
-                                <input type="hidden" name="_subject" value="Calculator estimate — budafenceco.com">
-                                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
-                                <input type="hidden" name="form_source" value="Fence cost calculator">
-                                <input type="hidden" name="calculator_estimate" id="f-est" value="">
-                                <div class="two">
-                                    <div class="fg"><label for="c-first">First name *</label><input id="c-first" name="first_name" required autocomplete="given-name"></div>
-                                    <div class="fg"><label for="c-last">Last name *</label><input id="c-last" name="last_name" required autocomplete="family-name"></div>
-                                </div>
-                                <div class="fg"><label for="c-phone">Phone *</label><input id="c-phone" type="tel" name="phone" required autocomplete="tel" placeholder="(512) 555-0123"></div>
-                                <div class="fg"><label for="c-email">Email *</label><input id="c-email" type="email" name="email" required autocomplete="email"></div>
-                                <div class="two">
-                                    <div class="fg"><label for="c-city">City *</label><input id="c-city" name="property_city" required autocomplete="address-level2" list="calc-cities" placeholder="Buda"><datalist id="calc-cities"><option value="Buda"><option value="Kyle"><option value="Austin"><option value="Dripping Springs"><option value="San Marcos"><option value="Wimberley"><option value="New Braunfels"><option value="Driftwood"></datalist></div>
-                                    <div class="fg"><label for="c-zip">ZIP *</label><input id="c-zip" name="property_zip" required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="78610"></div>
-                                </div>
-                                <div class="fg"><label for="c-src">How did you find us? (optional)</label><select id="c-src" name="lead_source"><option value="">Select one</option><option>Google search</option><option>Google Maps / Google reviews</option><option>AI assistant (ChatGPT, Gemini, etc.)</option><option>Facebook</option><option>Nextdoor</option><option>Friend, neighbor or referral</option><option>Saw a yard sign or our truck</option><option>Past customer</option><option>Other</option></select></div>
-                                <div class="fg"><label for="c-notes">Anything we should know? (optional)</label><textarea id="c-notes" name="message" rows="2" placeholder="Dogs, slope, HOA, timing..."></textarea></div>
-                                <button type="submit" class="calc-submit" id="calc-submit">Send My Estimate →</button>
-                            </form>
-                        </div>
-                        <div class="calc-thanks" id="calc-thanks" role="status"><strong>Got it, thank you!</strong>We'll call or text you within one business day to confirm your price and set up a free measure. Need it sooner? Call <a href="tel:5127107116">(512) 710-7116</a>.</div>
+                        <div class="form-card" id="form-container">
+          <h2 class="form-title" style="font-size:1.25rem;">Get Your Exact Price</h2>
+          <p class="form-subtitle">Your estimate is sent with this form. We'll confirm the price, usually within one business day. No pressure, no obligation.</p>
+          
+          <form action="https://formspree.io/f/xdkdgqlg" method="POST" id="estimate-form">
+            <input type="hidden" name="_subject" value="Calculator estimate — budafenceco.com">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+            
+            <!-- Name Fields -->
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="first-name" class="form-label">First Name <span class="form-required">*</span></label>
+                <input type="text" id="first-name" name="first_name" required autocomplete="given-name" placeholder="First name" class="form-input">
+              </div>
+              <div class="form-group">
+                <label for="last-name" class="form-label">Last Name <span class="form-required">*</span></label>
+                <input type="text" id="last-name" name="last_name" required autocomplete="family-name" placeholder="Last name" class="form-input">
+              </div>
+            </div>
+
+            <!-- Contact Fields -->
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number <span class="form-required">*</span></label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="(512) 555-0123" class="form-input">
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address <span class="form-required">*</span></label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com" class="form-input">
+              </div>
+            </div>
+
+            <!-- Address Fields: separate street / city / ZIP so phone and browser autofill fill all three at once -->
+            <div class="form-group">
+              <label for="property-street" class="form-label">Property Street Address <span class="form-required">*</span></label>
+              <div class="addr-wrap">
+                <input type="text" id="property-street" name="property_street" required autocomplete="address-line1" placeholder="Start typing your address" class="form-input" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="addr-suggest">
+                <ul id="addr-suggest" class="addr-suggest" role="listbox" aria-label="Address suggestions" hidden></ul>
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="property-city" class="form-label">City <span class="form-required">*</span></label>
+                <input type="text" id="property-city" name="property_city" required autocomplete="address-level2" list="service-cities" placeholder="Buda" class="form-input">
+                <datalist id="service-cities"><option value="Buda"><option value="Austin"><option value="Kyle"><option value="Dripping Springs"><option value="Driftwood"><option value="San Marcos"><option value="Wimberley"><option value="Manchaca"><option value="Bee Cave"><option value="Lakeway"><option value="West Lake Hills"><option value="Sunset Valley"></datalist>
+              </div>
+              <div class="form-group">
+                <label for="property-zip" class="form-label">ZIP Code <span class="form-required">*</span></label>
+                <input type="text" id="property-zip" name="property_zip" required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="78610" class="form-input">
+              </div>
+            </div>
+            <input type="hidden" name="property_state" value="TX">
+            <input type="hidden" name="form_source" value="Fence cost calculator">
+            <input type="hidden" name="calculator_estimate" id="f-est" value="">
+            <input type="hidden" id="property-address" name="property_address" value="">
+
+            <!-- Project Type -->
+            <div class="form-group">
+              <label for="project-type" class="form-label">Type of Project <span class="form-required">*</span></label>
+              <select id="project-type" name="project_type" required class="form-select">
+                <option value="">Select a project type</option>
+                <optgroup label="New Installation">
+                  <option value="Wood / Cedar Privacy Fence" selected>Wood / Cedar Privacy Fence</option>
+                  <option value="Horizontal Cedar Fence">Horizontal Cedar Fence</option>
+                  <option value="Ornamental Iron Fence">Ornamental Iron Fence</option>
+                  <option value="Metal Fence">Metal Fence</option>
+                  <option value="Chain Link Fence">Chain Link Fence</option>
+                  <option value="Ranch / Agricultural Fence">Ranch / Agricultural Fence</option>
+                  <option value="Split Rail Cedar Fence">Split Rail Cedar Fence</option>
+                  <option value="Commercial Fence">Commercial Fence</option>
+                  <option value="Gate Installation">Gate Installation</option>
+                </optgroup>
+                <optgroup label="Repair & Other">
+                  <option value="Fence Repair">Fence Repair</option>
+                  <option value="Fence Replacement">Fence Replacement</option>
+                  <option value="Not Sure - Need Advice">Not Sure — Need Advice</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <!-- How They Found Us -->
+            <div class="form-group">
+              <label for="lead-source" class="form-label">How did you find us? <span style="font-weight:400;color:#9ca3af;">(optional)</span></label>
+              <select id="lead-source" name="lead_source" class="form-select">
+                <option value="">Select one</option>
+                <option value="Google search">Google search</option>
+                <option value="Google Maps / Google reviews">Google Maps / Google reviews</option>
+                <option value="AI assistant (ChatGPT, Gemini, etc.)">AI assistant (ChatGPT, Gemini, etc.)</option>
+                <option value="Facebook">Facebook</option>
+                <option value="Nextdoor">Nextdoor</option>
+                <option value="Friend, neighbor or referral">Friend, neighbor or referral</option>
+                <option value="Saw a yard sign or our truck">Saw a yard sign or our truck</option>
+                <option value="Past customer">Past customer</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <!-- Additional Details -->
+            <div class="form-group">
+              <label for="details" class="form-label">Anything else we should know? <span style="font-weight:400;color:#9ca3af;">(optional)</span></label>
+              <textarea id="details" name="details" placeholder="Tell us about your project — approximate footage, height, HOA requirements, timeline, or any questions you have..." class="form-textarea"></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div>
+              <button type="submit" class="form-submit" id="form-submit-btn">
+                <svg style="width:1.25rem;height:1.25rem;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Send My Estimate
+              </button>
+              <p style="text-align:center;font-size:0.875rem;color:#9ca3af;margin-top:0.5rem;">We'll respond within 24 hours — no spam, ever.</p>
+            </div>
+
+            <!-- Fallback Phone Number -->
+            <div class="form-footer">
+              <p class="form-footer-title">Having trouble with the form?</p>
+              <p>Call us directly: <a href="tel:5127107116" class="form-footer-phone">(512) 710-7116</a></p>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- Success Message (hidden by default) -->
+        <div class="form-success" id="form-success">
+          <svg class="form-success-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+          <h3 class="form-success-title">Thank You!</h3>
+          <p class="form-success-message">We've received your estimate and will call or text you within one business day to confirm your price and set up a free measure.</p>
+          <a href="/" class="form-success-btn">Return to Homepage</a>
+        </div>
                     </div>
                 </div>
             </div>
@@ -788,7 +1030,7 @@
     $('mini').textContent = money(lo) + ' – ' + money(hi);
     $('perft').textContent = 'About ' + money(lo / lf) + '–' + money(hi / lf) + ' per foot, all in';
     $('lines').innerHTML = lines.map(function (l) { return '<li><span>' + l[0] + '</span><span>' + l[1] + '</span></li>'; }).join('');
-    $('f-est').value = P.tierName[t] + ' | ' + lf + ' ft | walk gates: ' + cnt.walk + ' | drive gates: ' + cnt.drive + ' | stain sides: ' + sides + ' | remove old fence: ' + $('removal').value + ' | ballpark ' + money(lo) + '–' + money(hi);
+    if ($('f-est')) $('f-est').value = P.tierName[t] + ' | ' + lf + ' ft | walk gates: ' + cnt.walk + ' | drive gates: ' + cnt.drive + ' | stain sides: ' + sides + ' | remove old fence: ' + $('removal').value + ' | ballpark ' + money(lo) + '–' + money(hi);
   }
   document.querySelectorAll('input[name=tier]').forEach(function (r) {
     r.addEventListener('change', function () {
@@ -804,18 +1046,168 @@
   $('stain').addEventListener('change', calc); $('removal').addEventListener('change', calc);
   calc();
 
-  var form = $('calc-form'), btn = $('calc-submit'), sending = false;
-  if (form && window.fetch && window.FormData) form.addEventListener('submit', function (e) {
-    e.preventDefault(); if (sending) return; sending = true; calc();
-    btn.disabled = true; btn.textContent = 'Sending...';
-    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
-      .then(function (res) {
-        if (!res.ok) throw new Error(res.status);
-        $('calc-form-wrap').style.display = 'none'; $('calc-thanks').style.display = 'block';
-        if (typeof gtag === 'function') { var s = $('c-src'); gtag('event', 'generate_lead', { form_name: 'fence_calculator', lead_source: s && s.value ? s.value : 'not given' }); }
-      })
-      .catch(function () { form.submit(); });
+})();
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+      // ===== FORM SUBMISSION =====
+      var form = document.getElementById('estimate-form');
+      var formContainer = document.getElementById('form-container');
+      var formSuccess = document.getElementById('form-success');
+      
+      // ===== ADDRESS HELPERS =====
+      // ZIP fills the city (and a one-ZIP city fills the ZIP) when the other box is still empty,
+      // and the full address is joined into one line for the estimate email.
+      var zipCity = {'78610':'Buda','78640':'Kyle','78620':'Dripping Springs','78619':'Driftwood','78666':'San Marcos','78676':'Wimberley','78652':'Manchaca','78738':'Bee Cave','78734':'Lakeway','78746':'West Lake Hills',
+        '78701':'Austin','78702':'Austin','78703':'Austin','78704':'Austin','78705':'Austin','78721':'Austin','78722':'Austin','78723':'Austin','78724':'Austin','78725':'Austin','78733':'Austin','78735':'Austin','78736':'Austin','78737':'Austin','78739':'Austin','78741':'Austin','78742':'Austin','78744':'Austin','78745':'Austin','78747':'Austin','78748':'Austin','78749':'Austin'};
+      var cityZip = {'buda':'78610','kyle':'78640','dripping springs':'78620','driftwood':'78619','wimberley':'78676','manchaca':'78652'};
+      var streetEl = document.getElementById('property-street'), cityEl = document.getElementById('property-city'),
+          zipEl = document.getElementById('property-zip'), fullEl = document.getElementById('property-address');
+      if (zipEl && cityEl) {
+        zipEl.addEventListener('input', function() {
+          var z = zipEl.value.replace(/\D/g, '').slice(0, 5);
+          if (z !== zipEl.value) zipEl.value = z;
+          if (z.length === 5 && !cityEl.value.trim() && zipCity[z]) cityEl.value = zipCity[z];
+        });
+        cityEl.addEventListener('change', function() {
+          var z = cityZip[cityEl.value.trim().toLowerCase()];
+          if (z && !zipEl.value.trim()) zipEl.value = z;
+        });
+      }
+      function joinAddress() {
+        if (!fullEl || !streetEl) return;
+        fullEl.value = [streetEl.value.trim(), cityEl ? cityEl.value.trim() : '', 'TX ' + (zipEl ? zipEl.value.trim() : '')].filter(Boolean).join(', ');
+      }
+      if (form) form.addEventListener('submit', joinAddress, true);
+
+      if (form && formContainer && formSuccess && window.fetch && window.FormData) {
+        var submitBtn = document.getElementById('form-submit-btn');
+        var sending = false;
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          if (sending) return;
+          sending = true;
+          if (submitBtn) { submitBtn.disabled = true; submitBtn.style.opacity = '0.7'; submitBtn.lastChild.textContent = ' Sending...'; }
+          fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+            .then(function(res) {
+              if (!res.ok) throw new Error('Form service returned ' + res.status);
+              // Confirmed received: show the thank-you message and record the lead
+              formContainer.style.display = 'none';
+              formSuccess.style.display = 'block';
+              formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              if (typeof gtag === 'function') {
+                var src = document.getElementById('lead-source');
+                gtag('event', 'generate_lead', { form_name: 'fence_calculator', lead_source: src && src.value ? src.value : 'not given' });
+              }
+            })
+            .catch(function() {
+              // Anything unexpected: send the form the normal way so the request is never lost
+              form.submit();
+            });
+        });
+      }
+});
+</script>
+<script>
+// ===== LIVE ADDRESS AUTOCOMPLETE (Google Places API New) =====
+// Loads Google Maps only when someone starts typing in Street, shows suggestions near Buda,
+// and fills Street, City and ZIP from the address picked. If Google can't load, the form works as before.
+(function () {
+  var KEY = 'AIzaSyDnkQ8k6nWNzQE3ww3P_b9n-wCasmZVpUc';
+  var street = document.getElementById('property-street'), list = document.getElementById('addr-suggest');
+  var city = document.getElementById('property-city'), zip = document.getElementById('property-zip');
+  var stateEl = document.querySelector('input[name="property_state"]');
+  if (!street || !list) return;
+  var places = null, loading = null, token = null, items = [], active = -1, timer = null, seq = 0;
+
+  function load() {
+    if (loading) return loading;
+    loading = new Promise(function (resolve, reject) {
+      window.__budaPlacesReady = function () {
+        google.maps.importLibrary('places').then(function (lib) { places = lib; resolve(lib); }, reject);
+      };
+      var sc = document.createElement('script');
+      sc.src = 'https://maps.googleapis.com/maps/api/js?key=' + KEY + '&v=weekly&loading=async&callback=__budaPlacesReady';
+      sc.async = true; sc.onerror = reject;
+      document.head.appendChild(sc);
+    });
+    loading.catch(function () {});
+    return loading;
+  }
+  function close() { list.hidden = true; list.innerHTML = ''; items = []; active = -1; street.setAttribute('aria-expanded', 'false'); street.removeAttribute('aria-activedescendant'); }
+  function highlight(i) {
+    var opts = list.querySelectorAll('li[role="option"]');
+    for (var k = 0; k < opts.length; k++) opts[k].setAttribute('aria-selected', k === i ? 'true' : 'false');
+    active = i;
+    if (i >= 0 && opts[i]) { street.setAttribute('aria-activedescendant', opts[i].id); opts[i].scrollIntoView({ block: 'nearest' }); }
+  }
+  function render(suggestions) {
+    list.innerHTML = ''; items = [];
+    suggestions.forEach(function (s) {
+      var p = s.placePrediction; if (!p) return;
+      var idx = items.length;
+      var li = document.createElement('li');
+      li.setAttribute('role', 'option'); li.id = 'addr-opt-' + idx; li.setAttribute('aria-selected', 'false');
+      var main = document.createElement('strong'); main.textContent = p.mainText ? p.mainText.text : p.text.text;
+      var sub = document.createElement('span'); sub.textContent = p.secondaryText ? p.secondaryText.text : '';
+      li.appendChild(main); li.appendChild(sub);
+      li.addEventListener('mousedown', function (e) { e.preventDefault(); choose(idx); });
+      list.appendChild(li); items.push(p);
+    });
+    if (!items.length) { close(); return; }
+    var attr = document.createElement('li'); attr.className = 'addr-attr'; attr.setAttribute('aria-hidden', 'true'); attr.textContent = 'Suggestions from Google Maps';
+    list.appendChild(attr);
+    list.hidden = false; street.setAttribute('aria-expanded', 'true'); active = -1;
+  }
+  function suggest() {
+    var q = street.value.trim();
+    if (q.length < 3) { close(); return; }
+    var mine = ++seq;
+    load().then(function () {
+      if (!token) token = new places.AutocompleteSessionToken();
+      return places.AutocompleteSuggestion.fetchAutocompleteSuggestions({
+        input: q, sessionToken: token, includedRegionCodes: ['us'],
+        locationBias: { center: { lat: 30.0852, lng: -97.8403 }, radius: 50000 }
+      });
+    }).then(function (res) {
+      if (mine !== seq) return;
+      render((res && res.suggestions) || []);
+    }).catch(close);
+  }
+  function part(comps, type, short) {
+    for (var i = 0; i < comps.length; i++) if (comps[i].types.indexOf(type) > -1) return short ? comps[i].shortText : comps[i].longText;
+    return '';
+  }
+  function choose(i) {
+    var p = items[i]; if (!p) return;
+    var place = p.toPlace();
+    close();
+    place.fetchFields({ fields: ['addressComponents'] }).then(function () {
+      var c = place.addressComponents || [];
+      var line = [part(c, 'street_number', true), part(c, 'route', true)].filter(Boolean).join(' ');
+      var sub = part(c, 'subpremise', true);
+      if (line) street.value = line + (sub ? ' #' + sub : '');
+      var town = part(c, 'locality') || part(c, 'sublocality') || part(c, 'neighborhood');
+      if (city && town) city.value = town;
+      var z = part(c, 'postal_code');
+      if (zip && z) zip.value = z;
+      var st = part(c, 'administrative_area_level_1', true);
+      if (stateEl && st) stateEl.value = st;
+      token = null;
+      var next = (city && !city.value) ? city : (zip && !zip.value) ? zip : document.getElementById('project-type');
+      if (next) next.focus();
+    }).catch(function () { street.value = p.mainText ? p.mainText.text : street.value; token = null; });
+  }
+  street.addEventListener('focus', function () { load(); }, { once: true });
+  street.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(suggest, 220); });
+  street.addEventListener('keydown', function (e) {
+    if (list.hidden) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); highlight(Math.min(active + 1, items.length - 1)); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); highlight(Math.max(active - 1, 0)); }
+    else if (e.key === 'Enter' && active > -1) { e.preventDefault(); choose(active); }
+    else if (e.key === 'Escape') { close(); }
   });
+  street.addEventListener('blur', function () { setTimeout(close, 150); });
 })();
 </script>
     <!-- Footer -->
