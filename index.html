@@ -306,6 +306,7 @@
         .areas-section { background: #f9fafb; padding: 5rem 0; }
         .areas-grid { display: grid; gap: 1.25rem; margin-top: 2.5rem; }
         @media(min-width:640px){ .areas-grid { grid-template-columns: repeat(2,1fr); } }
+        @media(min-width:640px) and (max-width:1023px){ .areas-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
         @media(min-width:1024px){ .areas-grid { grid-template-columns: repeat(4,1fr); } }
         .area-card { background: #fff; border-radius: .625rem; box-shadow: 0 2px 8px rgba(0,0,0,.07); padding: 1.5rem; text-align: center; display: block; text-decoration: none; transition: box-shadow .2s, transform .2s; }
         .area-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.12); transform: translateY(-2px); }
@@ -479,6 +480,7 @@
                         <a href="/services/fence-repair" role="menuitem">Fence Repair</a>
                         <a href="/services/gate-installation" role="menuitem">Gate Installation</a>
                         <a href="/services/fence-staining" role="menuitem">Fence Staining</a>
+                        <a href="/services/commercial-fencing" role="menuitem">Commercial Fencing</a>
                         <a href="/fence-cost-calculator" role="menuitem" style="color:#dc2626;font-weight:600;">Fence Cost Calculator</a>
                     </div>
                 </div>
@@ -490,6 +492,9 @@
                         <a href="/service-areas/buda" role="menuitem">Buda</a>
                         <a href="/service-areas/kyle" role="menuitem">Kyle</a>
                         <a href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+                        <a href="/service-areas/new-braunfels" role="menuitem">New Braunfels</a>
+                        <a href="/service-areas/san-marcos" role="menuitem">San Marcos</a>
+                        <a href="/service-areas/wimberley" role="menuitem">Wimberley</a>
                     </div>
                 </div>
                 <a style="color:#374151;font-weight:500;transition:color .2s;" href="/gallery">Gallery</a>
@@ -521,6 +526,7 @@
                     <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/fence-repair" role="menuitem">Fence Repair</a>
                     <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/gate-installation" role="menuitem">Gates</a>
                     <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/fence-staining" role="menuitem">Fence Staining</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/services/commercial-fencing" role="menuitem">Commercial</a>
                     <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#dc2626;font-weight:600;" href="/fence-cost-calculator" role="menuitem">Fence Cost Calculator</a>
                 </div>
                 <div style="padding:0.5rem 0.75rem;" role="group" aria-label="Service Areas">
@@ -530,6 +536,9 @@
                     <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/buda" role="menuitem">Buda</a>
                     <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/kyle" role="menuitem">Kyle</a>
                     <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/dripping-springs" role="menuitem">Dripping Springs</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/new-braunfels" role="menuitem">New Braunfels</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/san-marcos" role="menuitem">San Marcos</a>
+                    <a style="display:block;padding:0.25rem 0 0.25rem 1rem;font-size:0.875rem;color:#4b5563;" href="/service-areas/wimberley" role="menuitem">Wimberley</a>
                 </div>
                 <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/gallery" role="menuitem">Gallery</a>
                 <a style="display:block;padding:0.5rem 0.75rem;color:#374151;font-weight:500;" href="/blog" role="menuitem">Blog</a>
@@ -804,7 +813,7 @@
             <div class="container">
                 <div style="text-align:center;">
                     <h2 id="areas-heading" class="section-heading">Serving Central Texas</h2>
-                    <p class="section-sub" style="margin:0 auto;">Professional fence installation & repair within 25 miles of Buda, TX — same crew, same standards, every job.</p>
+                    <p class="section-sub" style="margin:0 auto;">Professional fence installation & repair across Central Texas from our Buda base — same crew, same standards, every job.</p>
                 </div>
                 <div class="areas-grid">
                     <a href="/service-areas/austin" class="area-card">
@@ -827,9 +836,24 @@
                         <p>Hill Country homes, ranches & all Dripping Springs neighborhoods</p>
                         <span>Explore Dripping Springs →</span>
                     </a>
+                    <a href="/service-areas/san-marcos" class="area-card">
+                        <h3>San Marcos, TX</h3>
+                        <p>Blanco Vista, Trace, Kissing Tree & all of San Marcos — permits pulled</p>
+                        <span>Explore San Marcos →</span>
+                    </a>
+                    <a href="/service-areas/wimberley" class="area-card">
+                        <h3>Wimberley, TX</h3>
+                        <p>Woodcreek, Hill Country homes, deer fencing & acreage</p>
+                        <span>Explore Wimberley →</span>
+                    </a>
+                    <a href="/service-areas/new-braunfels" class="area-card">
+                        <h3>New Braunfels, TX</h3>
+                        <p>Veramendi, Mayfair, Gruene & Hill Country acreage</p>
+                        <span>Explore New Braunfels →</span>
+                    </a>
                 </div>
                 <div class="area-note">
-                    <p><strong>Also serving:</strong> San Marcos, Wimberley, Driftwood, Westlake Hills, New Braunfels & all communities within 25 miles of Buda. <a href="/contact">Not sure if we cover your area? Contact us →</a></p>
+                    <p><strong>Also serving:</strong> Driftwood, Woodcreek, Westlake Hills, Bee Cave, Lakeway & nearby Central Texas communities. <a href="/contact">Not sure if we cover your area? Contact us →</a></p>
                 </div>
             </div>
         </section>
@@ -988,6 +1012,7 @@
                         <li><a href="/services/fence-repair">Fence Repair</a></li>
                         <li><a href="/services/gate-installation">Gates</a></li>
                         <li><a href="/services/fence-staining">Fence Staining</a></li>
+                        <li><a href="/services/commercial-fencing">Commercial Fencing</a></li>
                         <li><a href="/services/deck-construction">Deck Construction</a></li>
                         <li><a href="/services">View All Services</a></li>
                     </ul>
@@ -1000,6 +1025,9 @@
                         <li><a href="/service-areas/buda">Buda, TX</a></li>
                         <li><a href="/service-areas/kyle">Kyle, TX</a></li>
                         <li><a href="/service-areas/dripping-springs">Dripping Springs, TX</a></li>
+                        <li><a href="/service-areas/new-braunfels">New Braunfels, TX</a></li>
+                        <li><a href="/service-areas/san-marcos">San Marcos, TX</a></li>
+                        <li><a href="/service-areas/wimberley">Wimberley, TX</a></li>
                     </ul>
                     <h3 class="font-bold" style="margin-top:1.5rem;margin-bottom:.5rem;">Business Hours</h3>
                     <p style="color:#9ca3af;font-size:0.875rem;">Mon–Fri: 7 AM – 6 PM<br>Saturday: 9 AM – 2 PM<br><span style="font-size:0.75rem;">(Emergency service available)</span></p>
