@@ -1,0 +1,6 @@
+name: indexnow
+inputs:
+  - name: key
+    description: IndexNow key (the key file /<key>.txt is in the site root)
+  - name: host
+    description: Live site host name

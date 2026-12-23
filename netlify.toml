@@ -1,0 +1,9 @@
+# Netlify settings for budafenceco.com
+# The site has no build step; this file only adds the IndexNow plugin,
+# which tells Bing (and other engines that use IndexNow) about changed pages after each deploy.
+
+[[plugins]]
+  package = "/plugins/indexnow"
+  [plugins.inputs]
+    key = "8b8a695c669e3a88a9aacda04c03c476"
+    host = "budafenceco.com"
