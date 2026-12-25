@@ -840,7 +840,7 @@
                             <div class="calc-row"><span class="l">4 ft walk gates<small>Wood frame, hinges, latch and handle · <a href="/services/gate-installation">Gate options</a></small></span><span class="stepper"><button type="button" data-t="walk" data-d="-1" aria-label="Fewer walk gates">−</button><output id="walk" aria-live="polite">1</output><button type="button" data-t="walk" data-d="1" aria-label="More walk gates">+</button></span></div>
                             <div class="calc-row"><span class="l">10 ft double drive gates<small>For trailers, boats and mowers · <a href="/services/gate-installation">Drive gates</a></small></span><span class="stepper"><button type="button" data-t="drive" data-d="-1" aria-label="Fewer drive gates">−</button><output id="drive" aria-live="polite">0</output><button type="button" data-t="drive" data-d="1" aria-label="More drive gates">+</button></span></div>
                             <div class="calc-row"><label class="l" for="stain">Stain &amp; seal<small>Ready Seal oil-based stain · <a href="/services/fence-staining">About staining</a></small></label><select id="stain" style="max-width:12rem;padding:.5rem;border:2px solid #d1d5db;border-radius:.5rem;"><option value="0">No stain</option><option value="1">One side</option><option value="2">Both sides</option></select></div>
-                            <div class="calc-row"><label class="l" for="removal">Old fence to remove?<small>Tear-out and haul-off is usually included · <a href="/blog/fence-repair-vs-replace">Repair or replace?</a></small></label><select id="removal" style="max-width:12rem;padding:.5rem;border:2px solid #d1d5db;border-radius:.5rem;"><option value="No">No, new fence</option><option value="Yes">Yes, replace old fence</option></select></div>
+                            <div class="calc-row"><label class="l" for="removal">Old fence to remove?<small>Tear-out and haul-off is quoted with your project · <a href="/blog/fence-repair-vs-replace">Repair or replace?</a></small></label><select id="removal" style="max-width:12rem;padding:.5rem;border:2px solid #d1d5db;border-radius:.5rem;"><option value="No">No, new fence</option><option value="Yes">Yes, replace old fence</option></select></div>
                             <a href="#price-card" class="calc-mini"><b id="mini">$0</b><span>Get exact price ↓</span></a>
                         </div>
                     </div>
@@ -990,7 +990,7 @@
             <div class="container">
                 <h2 id="how-heading" class="section-heading">How These Prices Work</h2>
                 <ul>
-                    <li><strong>Built from our real costs:</strong> material, labor, tax and haul-off from our own 2026 jobs in <a href="/service-areas/buda">Buda</a>, <a href="/service-areas/kyle">Kyle</a>, <a href="/service-areas/austin">Austin</a> and <a href="/service-areas/dripping-springs">Dripping Springs</a>.</li>
+                    <li><strong>Built from our real costs:</strong> material, labor, tax and job-site cleanup from our own 2026 jobs in <a href="/service-areas/buda">Buda</a>, <a href="/service-areas/kyle">Kyle</a>, <a href="/service-areas/austin">Austin</a> and <a href="/service-areas/dripping-springs">Dripping Springs</a>.</li>
                     <li><strong>Small jobs cost more per foot:</strong> a crew day costs about the same whether we build 60 ft or 100 ft, so short runs price higher per foot.</li>
                     <li><strong>What can change it:</strong> <a href="/blog/fence-on-rocky-ground-hill-country">rock that needs core drilling</a>, steep slopes, retaining walls, <a href="/blog/hoa-fence-approval-tips">HOA style rules</a>, or board-on-board and horizontal styles (<a href="/contact">ask us</a>).</li>
                     <li><strong>Not on the calculator:</strong> chain link, metal and ranch fencing. See <a href="/services/chain-link-fence-installation">chain link</a>, <a href="/services/metal-fence-installation">metal</a> and our <a href="/blog/fence-installation-cost-austin">2026 cost guide</a>.</li>
@@ -1042,7 +1042,7 @@
     if (cnt.drive) { lo += cnt.drive * P.driveGate[0]; hi += cnt.drive * P.driveGate[1]; lines.push([cnt.drive + ' double drive gate' + (cnt.drive > 1 ? 's' : ''), money(cnt.drive * P.driveGate[0]) + '–' + money(cnt.drive * P.driveGate[1])]); }
     var sides = +$('stain').value;
     if (sides) { var sl = Math.max(P.stainMin, lf * sides * P.stainPerSide[0]), sh = Math.max(P.stainMin, lf * sides * P.stainPerSide[1]); lo += sl; hi += sh; lines.push(['Stain, ' + (sides === 2 ? 'both sides' : 'one side'), money(sl) + '–' + money(sh)]); }
-    if ($('removal').value === 'Yes') lines.push(['Old fence removal', 'Usually included']);
+    if ($('removal').value === 'Yes') lines.push(['Old fence removal', 'Quoted with your project']);
     lo = Math.max(P.minJob, r50(lo, false)); hi = Math.max(lo + 50, r50(hi, true));
     $('total').textContent = money(lo) + ' – ' + money(hi);
     $('mini').textContent = money(lo) + ' – ' + money(hi);
