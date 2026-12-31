@@ -1,0 +1,21 @@
+SLUG = "chain-link-fence-installation"
+CITY = "Chain Link"
+CRUMB = "Chain Link Fence Installation"
+NAV_DESKTOP = "Chain Link Fence Installation"
+NAV_MOBILE = "Chain Link"
+TITLE = "Chain Link Fence Installation in Austin &amp; Buda, TX"
+DESC = "Galvanized and black vinyl chain link fences in Austin, Buda and Kyle. Galvanized from about $21 per foot, 6-ft black $32–$35. Call (512) 710-7116."
+OG_TITLE = "Chain Link Fence Installation in Austin &amp; Buda, TX | Buda Fence Company"
+OG_DESC = "Galvanized and black vinyl-coated chain link for homes, pets and commercial properties. Heavy posts, tight mesh, up to a 10-year warranty."
+OG_IMAGE = "https://budafenceco.com/images/chainlink-og.webp"
+OG_ALT = "Chain link fence installation by Buda Fence Company"
+PLACE = "Austin"
+SERVICE_NAME = "Chain link fence installation"
+SERVICE_TYPE = "Chain link fence installation"
+CATALOG = "Chain link fence services"
+FAQ = [["How long does a chain link fence last?", "Galvanized chain link commonly lasts 20–30 years in Central Texas. Black vinyl-coated chain link can last longer thanks to the extra protective layer."], ["Galvanized or black vinyl chain link?", "Galvanized costs less per foot and is ideal for long runs and commercial lots. Black vinyl-coated looks cleaner, blends into landscaping and adds corrosion protection, which is why it's popular for homes and HOAs."], ["What heights do you install?", "We install chain link from 4 to 10 feet. Residential fences are usually 4–6 feet; commercial and security fences are often 8–10 feet. Local rules apply — for example, Kyle limits front-yard fences to 3 feet."], ["What posts do you use?", "Typical residential chain link uses 2-3/8&quot; end, corner and gate posts and 1-7/8&quot; line posts, set in concrete. Commercial jobs often use heavier posts — we size them to the fence height and gates."], ["How fast can you install chain link?", "Our crew installs about 100 feet of fence a day. Most backyard chain link jobs are finished in one or two days, and a 400-foot rural property line takes about four days. Rock, slopes and extra gates can add time."], ["Is chain link good for dogs?", "Yes. It's strong, durable and hard for dogs to chew or climb. For small dogs or diggers we can add a bottom tension wire or other options. See <a href=\"/blog/best-fence-for-dogs-texas\">best fence for dogs</a>."], ["Can you add privacy slats?", "Yes — privacy slats or windscreen fabric are great for backyards, pools and trash enclosures where you want screening."], ["How much does chain link cost?", "Galvanized chain link 4–5 feet tall runs about <strong>$21–$24 per linear foot</strong>, and 6-foot black vinyl-coated chain link about <strong>$32–$35 per foot</strong>. Walk gates are $150 each. For example, 150 feet of 6-foot black chain link with two walk gates comes to about $5,165. <a href=\"#chain-link-prices\">See all chain link prices</a> or call <a href=\"tel:5127107116\">(512) 710-7116</a> for a free written quote."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Galvanized chain link fence installation (4–5 ft)"}, "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "21.00", "maxPrice": "24.00", "priceCurrency": "USD", "unitText": "linear foot"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Black vinyl-coated chain link fence installation (6 ft)"}, "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "32.00", "maxPrice": "35.00", "priceCurrency": "USD", "unitText": "linear foot"}}]
+AREAS = [{"@type": "City", "name": n} for n in ["Austin", "Buda", "Kyle", "Dripping Springs", "Sunset Valley", "West Lake Hills", "Bee Cave", "Driftwood"]]
+MAIN_FILE = "/home/claude/work/gen/chain-link-fence-installation_svc_main.html"
+IMAGES = []

@@ -1,0 +1,35 @@
+{
+  "_note": "Confirmed business facts. Every page is checked against these. Change a fact here first, then on the pages.",
+  "site_url": "https://budafenceco.com",
+  "business_name": "Buda Fence Company",
+  "phone_display": "(512) 710-7116",
+  "phone_tel": "+1-512-710-7116",
+  "founded_year": 2016,
+  "hours": "Mon-Fri 7 AM-6 PM, Sat 9 AM-2 PM",
+  "service_area": [
+    "Buda",
+    "Austin",
+    "Kyle",
+    "Dripping Springs",
+    "San Marcos",
+    "New Braunfels",
+    "Wimberley"
+  ],
+  "required_on_every_page": [
+    "G-HNRJYMYZ44",
+    "zxluato8x6"
+  ],
+  "banned_phrases": [
+    "25 miles",
+    "25-mile",
+    "licensed fence contractor",
+    "Verify licensing",
+    "Most fences in one day",
+    "wood posts last 3",
+    "posts rot in 3"
+  ],
+  "in_trade_since": 2011,
+  "other_phones_allowed": {
+    "(512) 858-4725": "City of Dripping Springs Building Department (cited on the Dripping Springs page)"
+  }
+}

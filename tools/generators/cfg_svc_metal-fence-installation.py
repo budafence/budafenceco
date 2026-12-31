@@ -1,0 +1,21 @@
+SLUG = "metal-fence-installation"
+CITY = "Metal Fence"
+CRUMB = "Metal Fence Installation"
+NAV_DESKTOP = "Metal Fence Installation"
+NAV_MOBILE = "Metal Fence"
+TITLE = "Metal Fence Company in Buda &amp; Austin, TX | Iron &amp; Aluminum"
+DESC = "Buda metal fence company installing wrought iron and aluminum fences across Austin, Kyle and Bee Cave: pool fences, gates, slopes and retaining walls."
+OG_TITLE = "Metal Fence Company in Buda &amp; Austin, TX | Iron &amp; Aluminum Fences"
+OG_DESC = "Iron and aluminum fences, pool fences and gates for Central Texas homes. Free written estimates."
+OG_IMAGE = "https://budafenceco.com/images/black-metal-fence-6ft-tall.webp"
+OG_ALT = "Six-foot black metal fence by Buda Fence Company"
+PLACE = "Austin"
+SERVICE_NAME = "Metal, wrought iron and aluminum fence installation"
+SERVICE_TYPE = "Metal fence installation"
+CATALOG = "Metal fence services"
+FAQ = [["How long does a metal fence last in Texas?", "A professionally installed metal fence commonly lasts 30–50 years in Central Texas. Aluminum and powder-coated steel won't rot or warp, and we back every installation with up to a 10-year warranty."], ["What's the difference between wrought iron and aluminum?", "Wrought iron is heavier, stronger and more expensive, and needs occasional touch-ups to prevent rust. Aluminum is lighter, rust-proof and maintenance-free, and modern aluminum looks nearly identical to iron."], ["Are your metal pool fences up to code?", "Yes. We build pool fences at least 4 feet tall with self-closing hinges and self-latching gates positioned out of children's reach, following Austin's pool code and Texas pool-yard rules."], ["Can you install a metal fence on a slope or retaining wall?", "Yes. Rackable panels follow grade changes, and we mount fences on stone and block retaining walls — common on sloped lots around Austin and Dripping Springs."], ["Do metal fences meet Austin's Safe Fencing rule?", "They can. For residential fences built since July 31, 2023, Austin prohibits spikes above the top rail and pickets above the rail spaced between 2 and 9 inches apart. We build flat-top or compliant designs in Austin."], ["What colors are available?", "Black is the most popular, and custom powder-coated colors such as bronze and white are available."], ["How much does a metal fence cost?", "Metal fence prices depend on iron vs. aluminum, height, style, gates and terrain, so we quote every metal fence on site for free. Call <a href=\"tel:5127107116\">(512) 710-7116</a> to schedule."], ["Do you install aluminum fences in Austin and Bee Cave?", "Yes. We install ornamental aluminum fences across Austin, including Westlake, Bee Cave and Lakeway. Aluminum looks like wrought iron, won't rust and racks to follow sloped lots. See our <a href=\"/service-areas/austin\">Austin fence page</a> for the areas we cover."], ["How long does metal fence installation take?", "Shorter metal fence runs are installed in one day; most yards take 1–2 days. Large properties or difficult terrain may take an extra day."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal, wrought iron and aluminum fence installation"}}]
+AREAS = [{"@type": "City", "name": n} for n in ["Austin", "Buda", "Kyle", "Dripping Springs", "Sunset Valley", "West Lake Hills", "Bee Cave", "Driftwood"]]
+MAIN_FILE = "/home/claude/work/gen/metal-fence-installation_svc_main.html"
+IMAGES = []

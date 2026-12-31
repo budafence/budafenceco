@@ -1,0 +1,19 @@
+SLUG = "index"
+CITY = "Service Areas"
+SECTION = "service-areas"
+HUB = True
+CRUMB = "Service Areas"
+TITLE = "Fence Company Near Buda, Austin &amp; Kyle, TX | Service Areas"
+DESC = "Buda Fence Company serves about 25 miles around Buda: Austin, Kyle, Dripping Springs, Sunset Valley, Westlake, Bee Cave and more. Same prices everywhere."
+OG_TITLE = "Fence Company Near Buda, Austin & Kyle, TX | Service Areas"
+OG_DESC = "Fence installation and repair about 25 miles around Buda, TX — Austin, Kyle, Dripping Springs and nearby cities."
+OG_IMAGE = "https://budafenceco.com/images/hero-section-1440.webp"
+OG_ALT = "Fence built by Buda Fence Company in Central Texas"
+PLACE = "Buda"
+SERVICE_NAME = "Fence installation"
+OFFERS = []
+AREAS = [{"@type": "City", "name": "Buda"}, {"@type": "City", "name": "Austin"}, {"@type": "City", "name": "Kyle"}, {"@type": "City", "name": "Dripping Springs"}, {"@type": "City", "name": "Sunset Valley"}, {"@type": "City", "name": "West Lake Hills"}, {"@type": "City", "name": "Rollingwood"}, {"@type": "City", "name": "Bee Cave"}, {"@type": "City", "name": "Lakeway"}, {"@type": "City", "name": "Driftwood"}, {"@type": "City", "name": "San Marcos"}, {"@type": "City", "name": "Wimberley"}]
+IMAGES = []
+EXTRA_SCHEMA = [{"@context": "https://schema.org", "@type": "ItemList", "name": "Buda Fence Company service areas", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Buda, TX", "url": "https://budafenceco.com/service-areas/buda"}, {"@type": "ListItem", "position": 2, "name": "Austin, TX", "url": "https://budafenceco.com/service-areas/austin"}, {"@type": "ListItem", "position": 3, "name": "Kyle, TX", "url": "https://budafenceco.com/service-areas/kyle"}, {"@type": "ListItem", "position": 4, "name": "Dripping Springs, TX", "url": "https://budafenceco.com/service-areas/dripping-springs"}]}]
+FAQ = [["What areas does Buda Fence Company serve?", "We serve about 25 miles around Buda, TX: <a href=\"/service-areas/buda\">Buda</a>, <a href=\"/service-areas/austin\">Austin</a>, <a href=\"/service-areas/kyle\">Kyle</a> and <a href=\"/service-areas/dripping-springs\">Dripping Springs</a>, plus Sunset Valley, West Lake Hills, Rollingwood, Bee Cave, Lakeway, Driftwood, San Marcos and Wimberley."], ["Do you work in North Austin?", "No. In Austin we work in South, Southwest, Central, East and West Austin, including Sunset Valley, Westlake, Rollingwood, Bee Cave and Lakeway."], ["Are prices different in Austin than in Buda?", "No. Our prices are the same in every city we serve — for example, cedar privacy fencing is $30 per linear foot with wood posts or $33 with steel posts. Rock, slopes and old-fence removal are quoted per job."], ["Do you pull fence permits in every city?", "Yes. When the city requires a permit for your fence, we pull it. Rules differ: Buda requires permits for new or moved fences inside city limits, Austin for fences over 7 feet or in a floodplain, and Kyle for fences over 7 feet and pool enclosures."], ["Can you build on rocky Hill Country ground?", "Yes. In West Austin, Dripping Springs and other rocky areas we drill or jackhammer post holes so posts are set properly in concrete."], ["Where is Buda Fence Company located?", "We are based in Buda, TX 78610 and come to you. Call <a href=\"tel:5127107116\">(512) 710-7116</a> to schedule a free estimate at your property."]]
+MAIN_FILE = "/home/claude/work/gen/service-areas_hub_main.html"

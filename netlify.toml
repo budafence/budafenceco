@@ -7,3 +7,14 @@
   [plugins.inputs]
     key = "8b8a695c669e3a88a9aacda04c03c476"
     host = "budafenceco.com"
+
+# Basic security headers for every page (added 12/30 from the free SEO audit).
+# A full Content-Security-Policy is left out on purpose: a wrong one could block
+# Google Analytics, Microsoft Clarity, the address lookup or the contact form.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+    Permissions-Policy = "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)"

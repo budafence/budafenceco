@@ -1,0 +1,21 @@
+SLUG = "wood-fence-installation"
+CITY = "Wood Fence"
+CRUMB = "Wood Fence Installation"
+NAV_DESKTOP = "Wood Fence Installation"
+NAV_MOBILE = "Wood Fence"
+TITLE = "Wood Fence Installation in Austin &amp; Buda, TX | Cedar Fences"
+DESC = "Cedar privacy, board-on-board and horizontal wood fences in Austin, Buda and Kyle on steel posts. From $30/ft, up to 10-year warranty. Call (512) 710-7116."
+OG_TITLE = "Wood &amp; Cedar Fence Installation in Austin &amp; Buda, TX | Buda Fence Company"
+OG_DESC = "Western Red Cedar privacy, board-on-board and horizontal fences on steel posts. Free written estimates, up to a 10-year warranty."
+OG_IMAGE = "https://budafenceco.com/images/stained-cedar-fence.webp"
+OG_ALT = "Stained cedar privacy fence by Buda Fence Company"
+PLACE = "Austin"
+SERVICE_NAME = "Wood and cedar fence installation"
+SERVICE_TYPE = "Wood fence installation"
+CATALOG = "Wood fence services"
+FAQ = [["How much does a wood fence cost in Austin?", "A Western Red Cedar privacy fence costs <strong>$30 per linear foot with wood posts or $33 with steel posts</strong>. Board-on-board is $42 and horizontal cedar is $39 per foot with steel posts. A typical 150-foot backyard with steel posts and one walk gate runs about $5,100–$5,250. Prices are the same in Austin, Buda, Kyle and Dripping Springs."], ["How long does a cedar fence last in Texas?", "A well-built cedar fence typically lasts 20–25 years in Central Texas. The biggest factors are the posts and stain: steel posts eliminate ground-line rot, and a Ready Seal stain every 2–3 years protects the pickets from sun and moisture."], ["Are steel posts worth it on a wood fence?", "Yes. Steel posts add about $3 per linear foot (about $450 on a 150-foot fence) and eliminate the most common cause of fence failure here: wood posts rotting at the ground. We install PostMaster and 2-3/8&quot; round galvanized steel posts set in concrete."], ["Cedar or pressure-treated pine?", "Western Red Cedar is our recommended picket because it naturally resists rot and insects, stays straighter and takes stain better. Pressure-treated pine costs less up front but is more likely to warp and crack as it dries; we build it on request. Sugi (import) cedar is our lower-cost cedar option, about $1 per foot less. More in <a href=\"/blog/cedar-vs-pine-fence-austin\">cedar vs. pine</a>."], ["How long does wood fence installation take?", "Most wood fence projects under 100 linear feet are completed in one day. Larger projects can take 2–3 days depending on terrain, rock and gates. We give you the timeline with your quote."], ["Do I need to stain my wood fence?", "It isn't required, but staining protects cedar from UV and moisture and keeps it from graying. We use Ready Seal, starting at $5 per linear foot per side of the fence ($550 minimum) and recommend recoating every 2–3 years. See <a href=\"/services/fence-staining\">fence staining</a>."], ["Do you remove the old fence?", "Yes. We tear out and haul away your old fence; removal is quoted with your project based on its length and material."], ["Do you handle permits and HOA approval?", "Yes. We pull permits when your city requires one and supply your HOA with the style, height and material details for approval."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cedar privacy fence installation"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "30.00", "priceCurrency": "USD", "unitText": "linear foot"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cedar privacy fence with steel posts"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "33.00", "priceCurrency": "USD", "unitText": "linear foot"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence staining"}, "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "5.00", "priceCurrency": "USD", "unitText": "linear foot per side"}}]
+AREAS = [{"@type": "City", "name": n} for n in ["Austin", "Buda", "Kyle", "Dripping Springs", "Sunset Valley", "West Lake Hills", "Bee Cave", "Driftwood"]]
+MAIN_FILE = "/home/claude/work/gen/wood-fence-installation_svc_main.html"
+IMAGES = []

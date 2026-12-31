@@ -1,0 +1,21 @@
+SLUG = "fence-staining"
+CITY = "Fence Staining"
+CRUMB = "Fence Staining"
+NAV_DESKTOP = "Fence Staining"
+NAV_MOBILE = "Fence Staining"
+TITLE = "Fence Staining in Buda &amp; Austin, TX | Buda Fence Company"
+DESC = "Fence staining in Buda, Austin and Kyle with Ready Seal oil-based stain, from $5 per linear foot per side ($550 minimum). Protects cedar from Texas sun."
+OG_TITLE = "Fence Staining in Buda &amp; Austin, TX | Buda Fence Company"
+OG_DESC = "We stain new and existing cedar fences with Ready Seal Natural Cedar — from $5 per linear foot per side, labor and material included."
+OG_IMAGE = "https://budafenceco.com/images/stained-cedar-fence.webp"
+OG_ALT = "Freshly stained cedar fence on steel posts by Buda Fence Company"
+PLACE = "Buda"
+SERVICE_NAME = "Fence staining"
+SERVICE_TYPE = "Fence staining"
+CATALOG = "Fence staining services"
+FAQ = [["How much does fence staining cost?", "Fence staining starts at <strong>$5 per linear foot per side</strong> of the fence, including labor and material, with a <strong>$550 minimum</strong>. Staining both sides starts at $10 per foot, so both sides of a 150-foot fence start around $1,500. The minimum covers prep and setup, which are the same on a short fence as on a long one."], ["What stain do you use?", "Ready Seal Natural Cedar, an oil-based stain. It soaks into cedar instead of sitting on top, protects the wood from UV and moisture, and goes on without lap marks. Our <a href=\"/blog/how-to-stain-wood-fence\">staining guide</a> explains why oil-based stain holds up better in Texas."], ["How often should a fence be stained in Texas?", "Every 2–3 years. Central Texas sun and humidity break stain down faster than most climates, and cedar left unprotected fades, grays and starts to crack within 2–3 years."], ["How soon can a new fence be stained?", "New cedar typically needs 2–4 weeks of dry weather before stain will soak in properly. We can schedule your staining when the fence is ready."], ["Do you stain fences you didn't build?", "Yes. We stain new and existing cedar fences. If posts or boards are failing, we'll recommend fixing them first so the stain isn't wasted on wood that needs replacing."], ["What areas do you stain fences in?", "Buda, Austin (South, Southwest, Central, East and West Austin), Kyle, Dripping Springs and nearby areas within about 25 miles of Buda."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence staining with Ready Seal (labor and material)"}, "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "5.00", "priceCurrency": "USD", "unitText": "linear foot per side"}}]
+AREAS = [{"@type": "City", "name": n} for n in ["Austin", "Buda", "Kyle", "Dripping Springs", "Sunset Valley", "West Lake Hills", "Bee Cave", "Driftwood"]]
+MAIN_FILE = "/home/claude/work/gen/fence-staining_svc_main.html"
+IMAGES = []

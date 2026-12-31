@@ -1,0 +1,21 @@
+SLUG = "fence-repair"
+CITY = "Fence Repair"
+CRUMB = "Fence Repair"
+NAV_DESKTOP = "Fence Repair"
+NAV_MOBILE = "Fence Repair"
+TITLE = "Fence Repair in Austin, Buda &amp; Kyle, TX | Buda Fence Company"
+DESC = "Fence repair in Austin, Buda and Kyle: rotted posts ($175 each), leaning fences, storm damage and sagging gates. Most repairs within 48 hours."
+OG_TITLE = "Fence Repair in Austin, Buda &amp; Kyle, TX | Buda Fence Company"
+OG_DESC = "Post replacement, storm damage, leaning fences and gate repair on wood, metal and chain link fences. Honest repair-or-replace advice."
+OG_IMAGE = "https://budafenceco.com/images/fence-repair-completed.webp"
+OG_ALT = "Completed fence repair by Buda Fence Company"
+PLACE = "Austin"
+SERVICE_NAME = "Fence repair"
+SERVICE_TYPE = "Fence repair"
+CATALOG = "Fence repair services"
+FAQ = [["How much does fence repair cost?", "Fence post replacement is <strong>$175 per post</strong>, with discounts when several posts are replaced at once. Picket, panel, hardware and metal repairs are quoted on site for free. A new wood-frame walk gate is $150 and a welded metal frame gate is about $200 — see <a href=\"/services/gate-installation\">gate installation and repair</a>."], ["How quickly can you repair my fence?", "Most small and medium repairs are completed within 48 hours of your call. Same-day emergency repairs are available with notice. Larger repairs are scheduled based on the scope of work."], ["Who does fence repair in Austin?", "Buda Fence Company repairs fences across Austin — South, Southwest, Central and East Austin, Sunset Valley and Westlake — as well as Buda, Kyle and Dripping Springs."], ["Can you repair a fence another company installed?", "Yes. We repair wood, metal, chain link and welded fences regardless of who built them, and match the existing materials as closely as possible."], ["What is the most common fence repair?", "Post replacement. Wood posts rot at ground level or break in high wind. We replace them with new posts set properly in concrete — and recommend steel posts so it doesn't happen again."], ["My gate is sagging. Can it be fixed?", "Usually, yes. Sagging comes from loose hinges, a settling post or a frame out of square. We reinforce the gate, replace hardware or reset the post — or build a welded metal frame gate that won't sag."], ["Should I repair or replace my fence?", "If less than about 25% is damaged and the posts are mostly solid, repair is usually the better value. If posts are failing all along the line or the fence is 15–20+ years old, replacement costs less over time. We'll give you an honest answer at the estimate."], ["Do you offer emergency fence repair?", "Yes. After storms or when a broken fence leaves pets or your home unsecured, call <a href=\"tel:5127107116\">(512) 710-7116</a>. Same-day emergency repairs are available with notice."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fence post replacement"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "175.00", "priceCurrency": "USD", "unitText": "post"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gate repair and replacement"}}]
+AREAS = [{"@type": "City", "name": n} for n in ["Austin", "Buda", "Kyle", "Dripping Springs", "Sunset Valley", "West Lake Hills", "Bee Cave", "Driftwood"]]
+MAIN_FILE = "/home/claude/work/gen/fence-repair_svc_main.html"
+IMAGES = []

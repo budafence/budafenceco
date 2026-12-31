@@ -4,6 +4,9 @@
 # Netlify reads this file top to bottom and uses the FIRST rule that matches,
 # so specific rules must stay above the catch-all at the bottom.
 
+# Internal tools folder (pre-publish checker) is not part of the website
+/tools/*                                     /404.html                               404!
+
 # Homepage duplicate fix (Google Search Console "alternate page" issue)
 /index.html                                  /                                       301!
 /index                                       /                                       301!

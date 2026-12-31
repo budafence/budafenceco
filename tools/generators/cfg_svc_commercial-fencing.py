@@ -1,0 +1,21 @@
+SLUG = "commercial-fencing"
+CITY = "Commercial"
+CRUMB = "Commercial Fencing"
+NAV_DESKTOP = "Commercial Fencing"
+NAV_MOBILE = "Commercial"
+TITLE = "Commercial Fence Contractor in Austin, TX | Buda Fence Co."
+DESC = "Commercial fence contractor: security chain link, perimeter, ornamental metal and builder fencing plus gates in Austin and Central Texas. Bids from your plans."
+OG_TITLE = "Commercial Fence Contractor in Austin &amp; Central Texas | Buda Fence Company"
+OG_DESC = "Security and perimeter chain link, ornamental metal, builder fencing and gates. Written bids from your plans, $1M insured."
+OG_IMAGE = "https://budafenceco.com/images/galvanized-commercial-chainlink.webp"
+OG_ALT = "Commercial chain link fence by Buda Fence Company"
+PLACE = "Austin"
+SERVICE_NAME = "Commercial fence installation"
+SERVICE_TYPE = "Commercial fence installation"
+CATALOG = "Commercial fence services"
+FAQ = [["Do you bid commercial fence jobs from plans?", "Yes. Send your site plan or plan set and we do our own takeoff, then send a written bid broken out by fence type, gates and options. If something on the plans doesn't add up, we ask before we bid."], ["Do you work as a subcontractor for general contractors and builders?", "Yes. We build fencing for general contractors, home builders and property managers, and schedule around your build and other trades. We can send proof of insurance with the bid."], ["How tall can a commercial security fence be?", "Commercial chain link is commonly 6 to 10 feet tall, often with barbed wire on top. Allowed heights and barbed wire depend on the city and zoning, so we check the local rules for your site before we build."], ["How is commercial fencing priced?", "Per project. Commercial work depends on footage, height, gauge, gates, site conditions and current material prices, so we quote it from your plans rather than a per-foot list price."], ["Are you insured?", "Yes. Buda Fence Company carries $1 million in liability insurance, and we can send proof of insurance on request."], ["Do you pull permits for commercial fences?", "When the city requires a fence permit for your site, we pull it as part of the job."], ["What areas do you cover for commercial work?", "We're based in Buda and build commercial fencing across Austin, Buda, Kyle, San Marcos, New Braunfels, Dripping Springs and Wimberley. For larger projects outside that area, <a href=\"/contact\">send us the details</a>."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial security chain link fence"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Perimeter fencing"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ornamental aluminum and iron fence"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Builder and multi-home fencing"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dumpster and equipment enclosures"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial gates and automatic openers"}}]
+AREAS = [{"@type": "City", "name": "Austin"}, {"@type": "City", "name": "Buda"}, {"@type": "City", "name": "Kyle"}, {"@type": "City", "name": "San Marcos"}, {"@type": "City", "name": "New Braunfels"}, {"@type": "City", "name": "Dripping Springs"}, {"@type": "City", "name": "Wimberley"}]
+MAIN_FILE = "/home/claude/work/gen/commercial-fencing_svc_main.html"
+IMAGES = []

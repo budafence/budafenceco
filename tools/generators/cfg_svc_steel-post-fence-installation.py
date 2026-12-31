@@ -1,0 +1,21 @@
+SLUG = "steel-post-fence-installation"
+CITY = "Steel Post Fences"
+CRUMB = "Steel Post Fences"
+NAV_DESKTOP = "Steel Post Fences"
+NAV_MOBILE = "Steel Post Fence"
+TITLE = "Steel Post Fence Installation in Buda &amp; Austin, TX | Buda Fence Co."
+DESC = "Cedar fences on 2-3/8&quot; galvanized steel posts in Buda, Austin, Kyle and Bee Cave. From $33 per foot, about $3 more than wood posts. Up to a 10-year warranty."
+OG_TITLE = "Steel Post Fence Installation in Buda &amp; Austin, TX | Buda Fence Company"
+OG_DESC = "Cedar privacy fences on galvanized steel posts that won't rot at the ground. From $33 per foot."
+OG_IMAGE = "https://budafenceco.com/images/south-austin-horizontal-cedar-fence-800.webp"
+OG_ALT = "Horizontal cedar fence on steel posts by Buda Fence Company"
+PLACE = "Austin"
+SERVICE_NAME = "Steel post fence installation"
+SERVICE_TYPE = "Fence installation"
+CATALOG = "Steel post fence services"
+FAQ = [["Are steel fence posts worth it?", "For most wood fences, yes. Steel posts add about $3 per foot (about $450 on a 150-foot backyard) and remove the most common reason wood fences fail: posts rotting at the ground line. The fence stays straight and the cedar lasts its full 20–25 years."], ["How much does a steel post fence cost?", "A 6-foot cedar privacy fence on steel posts is $33 per linear foot. Board-on-board is $42 and horizontal cedar is $39 per foot. A 150-foot backyard with one walk gate is about $5,100–$5,250."], ["Do galvanized steel fence posts rust?", "Galvanized posts are coated with zinc to resist rust, and setting them in concrete keeps the base protected. In normal Central Texas conditions they hold up for decades."], ["What size steel posts do you use?", "2-3/8\" galvanized steel posts, set in concrete. We use PostMaster posts on most backyard fences and Master Halco line posts on horizontal builds."], ["Can you see the steel posts?", "PostMaster posts fasten directly to the wood rails, so from the yard the fence looks like a normal wood fence."], ["Can you install steel posts on rocky ground?", "Yes. When we hit limestone, we drill or jackhammer post holes to full depth and set the posts in concrete. See <a href=\"/blog/fence-on-rocky-ground-hill-country\">fences on rocky ground</a>."], ["Where do you install steel post fences?", "Across Austin, Buda, Kyle, Bee Cave, Dripping Springs, San Marcos, New Braunfels and Wimberley, at the same prices. See our <a href=\"/service-areas\">service areas</a>."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "6-ft cedar privacy fence on steel posts"}, "price": "33", "priceCurrency": "USD", "unitText": "linear foot"}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Board-on-board cedar fence on steel posts"}, "price": "42", "priceCurrency": "USD", "unitText": "linear foot"}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Horizontal cedar fence on steel posts"}, "price": "39", "priceCurrency": "USD", "unitText": "linear foot"}]
+AREAS = [{"@type": "City", "name": "Austin"}, {"@type": "City", "name": "Buda"}, {"@type": "City", "name": "Kyle"}, {"@type": "City", "name": "Bee Cave"}, {"@type": "City", "name": "Dripping Springs"}, {"@type": "City", "name": "San Marcos"}, {"@type": "City", "name": "New Braunfels"}, {"@type": "City", "name": "Wimberley"}]
+MAIN_FILE = "/home/claude/work/gen/steel-post-fence-installation_svc_main.html"
+IMAGES = []

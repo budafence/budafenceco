@@ -1,0 +1,21 @@
+SLUG = "gate-installation"
+CITY = "Gates"
+CRUMB = "Gate Installation"
+NAV_DESKTOP = "Gate Installation"
+NAV_MOBILE = "Gates"
+TITLE = "Fence Gate Installation &amp; Repair in Buda &amp; Austin, TX"
+DESC = "Fence gates in Buda, Austin and Kyle: walk gates from $150, welded metal frames about $200, 10-ft double drive gates $450–$600. Gate repair too."
+OG_TITLE = "Fence Gate Installation &amp; Repair in Buda &amp; Austin, TX | Buda Fence Company"
+OG_DESC = "New walk and drive gates, sagging gate repair and gate replacement on wood, metal and chain link fences. Free written estimates."
+OG_IMAGE = "https://budafenceco.com/images/black-metal-gate.webp"
+OG_ALT = "Black metal walk gate installed by Buda Fence Company"
+PLACE = "Buda"
+SERVICE_NAME = "Fence gate installation and repair"
+SERVICE_TYPE = "Fence gate installation"
+CATALOG = "Gate services"
+FAQ = [["How much does a fence gate cost?", "A wood-frame walk gate (4–5 ft) is <strong>$150</strong>, a welded metal frame walk gate is about <strong>$200</strong>, and a manual 10-foot double drive gate runs <strong>$450–$600</strong>. Chain link walk gates are $150 each. Wider drive gates, iron and aluminum gates and solar automatic openers are quoted per project."], ["Is a welded metal frame gate worth it?", "For most wood fences, yes. It costs about $50 more than a wood frame, but the welded steel frame holds its shape through Texas heat and humidity, so the gate keeps closing and latching instead of sagging and dragging."], ["Can you fix my sagging gate?", "Yes. Most sagging gates come from a leaning or rotted gate post, loose hinges or a wood frame that has racked out of square. We replace gate posts ($175 per post), rehang and re-brace gates, or replace the gate with a welded metal frame when the old one is worn out. See <a href=\"/services/fence-repair\">fence repair</a>."], ["Do you install drive gates?", "Yes. Manual 10-foot double drive gates run $450–$600. Wider openings, sloped driveways and chain link drive gates are priced by width and post size."], ["Do you install automatic gate openers?", "Yes. We install automatic openers on drive gates and prefer solar-powered models like Ghost Controls, which run off a small solar panel instead of a power line run to the gate. Openers are quoted per gate based on the gate's size and weight."], ["Do you build gates for chain link and metal fences?", "Yes. We hang black or galvanized <a href=\"/services/chain-link-fence-installation\">chain link</a> walk and drive gates and matching iron and aluminum gates on <a href=\"/services/metal-fence-installation\">metal fences</a>."], ["What areas do you install gates in?", "Buda, Austin (South, Southwest, Central, East and West Austin), Kyle, Dripping Springs and nearby areas within about 25 miles of Buda."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Walk gate, wood frame (4–5 ft)"}, "price": "150.00", "priceCurrency": "USD"}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Walk gate, welded metal frame (4 ft)"}, "price": "200.00", "priceCurrency": "USD"}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Double drive gate (10 ft, manual)"}, "priceSpecification": {"@type": "PriceSpecification", "minPrice": "450.00", "maxPrice": "600.00", "priceCurrency": "USD"}}]
+AREAS = [{"@type": "City", "name": n} for n in ["Austin", "Buda", "Kyle", "Dripping Springs", "Sunset Valley", "West Lake Hills", "Bee Cave", "Driftwood"]]
+MAIN_FILE = "/home/claude/work/gen/gate-installation_svc_main.html"
+IMAGES = []

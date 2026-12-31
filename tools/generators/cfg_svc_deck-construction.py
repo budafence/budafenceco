@@ -1,0 +1,21 @@
+SLUG = "deck-construction"
+CITY = "Deck"
+CRUMB = "Deck Construction"
+NAV_DESKTOP = "Deck Construction"
+NAV_MOBILE = "Deck Construction"
+TITLE = "Deck Builder in Austin &amp; Buda, TX | Buda Fence Company"
+DESC = "Deck builder in Austin, Buda and Kyle: pressure-treated, cedar, composite and ipe decks with railings, stairs and pergolas. Permits pulled, 10-year warranty."
+OG_TITLE = "Deck Builder in Austin &amp; Buda, TX | Buda Fence Company"
+OG_DESC = "Pine, cedar, composite and hardwood decks with railings, stairs and pergolas, built by Buda's owner-run fence crew. 10-year warranty, free written quotes."
+OG_IMAGE = "https://budafenceco.com/images/deck-builder-austin-hero-1280.webp"
+OG_ALT = "Stained wood deck with black metal railings built by Buda Fence Company"
+PLACE = "Austin"
+SERVICE_NAME = "Deck construction"
+SERVICE_TYPE = "Deck construction"
+CATALOG = "Deck services"
+FAQ = [["How much does a deck cost?", "Every deck is priced per project. Decking prices change often and vary a lot between brands, and size, height, stairs and railings all change the price. We measure your yard and give you a free written quote with current material prices. Call <a href=\"tel:5127107116\">(512) 710-7116</a>."], ["What kind of decks do you build?", "Ground-level and raised decks on a pressure-treated frame, with your choice of pressure-treated pine, cedar, composite (Trex, TimberTech/Azek, Deckorators) or hardwood like ipe decking. We add stairs, wood, black metal or cable railings and pergolas, and we repair and stain existing decks."], ["Do you build composite decks?", "Yes. We install composite decking from Trex, TimberTech/Azek and Deckorators, framed in pressure-treated lumber to the manufacturer's spacing and fastening specs so the board warranty stays valid."], ["Do you stain decks?", "Yes. We stain new and existing wood decks to protect them from the Texas sun. See <a href=\"/services/fence-staining\">our staining service</a>."], ["Do I need a permit for a deck in Austin?", "Usually. In Austin, a deck is exempt from a building permit only if it is no more than 200 square feet, no more than 30 inches above grade at any point, not attached to the house, does not provide an exit from the house and is not in a flood hazard area. Otherwise it needs a permit. We pull all necessary permits. Other cities have their own rules; we check them for your address."], ["Do you warranty your decks?", "Yes. Every deck we build comes with a 10-year warranty. If something isn't right because of our work, we come back and fix it at no charge."], ["Can you build a fence and a deck together?", "Yes. We're a fence company first, so we can build your deck and a new cedar or metal fence on one schedule. See our <a href=\"/services\">fence services</a>."], ["What areas do you build decks in?", "Austin (South, Southwest, Central, East and West Austin), Buda, Kyle, Dripping Springs and nearby areas within about 25 miles of Buda."]]
+SECTION = "services"
+OFFERS = [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Wood deck construction"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Composite deck construction"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deck railings, stairs and pergolas"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deck repair and staining"}}]
+AREAS = [{"@type": "City", "name": n} for n in ["Austin", "Buda", "Kyle", "Dripping Springs", "Sunset Valley", "West Lake Hills", "Bee Cave", "Driftwood"]]
+MAIN_FILE = "/home/claude/work/gen/deck-construction_svc_main.html"
+IMAGES = []
