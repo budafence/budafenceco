@@ -163,6 +163,8 @@ for rel in pages:
     for m in re.finditer(r'(?<!fences )(?<!fencing )(?:since|founded in|established in|est\.)\s+(19|20)(\d\d)', text, re.I):
         if m.group(1) + m.group(2) == str(FACTS.get('in_trade_since')): continue
         if m.group(1) + m.group(2) != str(FACTS['founded_year']): err(rel, f'fact-founded: says {m.group(0)} (founded {FACTS["founded_year"]})')
+    for y in re.findall(r'(?:©|&copy;)\s*(20\d\d)', src):
+        if int(y) != YEAR: err(rel, f'copyright-year: footer says {y}, should be {YEAR}')
     for bad in FACTS.get('banned_phrases', []):
         if bad.lower() in text.lower(): err(rel, f'fact-banned: "{bad}"')
 
